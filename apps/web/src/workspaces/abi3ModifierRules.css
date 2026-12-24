@@ -1,0 +1,36 @@
+.abi3-combinations {container-type:inline-size}
+.abi3-combinations>.abi3-rule-scroll {max-height:18rem;overflow:auto}
+.abi3-combinations .abi3-rule-table thead th {position:sticky;top:0;background:var(--raised);z-index:1}
+.abi3-combinations tr[aria-current=true],.abi3-stick-effects tr[data-picked=true] {background:var(--selected)}
+.abi3-combinations>.controller-layout-options {align-items:center;margin-block:.6rem}
+.abi3-combinations .abi3-modifier-work {
+  display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:start;gap:1rem;
+}
+.abi3-combinations .abi3-modifier-options,
+.abi3-combinations .abi3-rule-routing {display:grid;min-width:0;gap:.65rem}
+.abi3-combinations .abi3-modifier-options>label {display:grid;gap:.25rem;font-size:.86rem}
+.abi3-combinations .abi3-modifier-options .controller-layout-options {margin:0}
+.abi3-combinations .abi3-modifier-options fieldset {border-radius:.5rem;border:1px solid var(--edge);margin:0;padding:.65rem}
+.abi3-combinations .abi3-modifier-options legend {font-size:.87rem;font-weight:600;padding:0 .25rem}
+.abi3-combinations .abi3-modifier-options button {font-size:.84rem;padding:.38rem .55rem}
+.abi3-combinations .abi3-modifier-options small {display:block;color:var(--secondary);margin-block:.35rem}
+.abi3-modifier-preview {position:sticky;top:.7rem;display:grid;gap:.7rem;align-self:start;padding:.8rem;border:1px solid var(--edge);border-radius:.5rem}
+.abi3-modifier-preview>button {justify-self:start}
+.abi3-combinations .abi3-modifier-preview p,.abi3-combinations .abi3-modifier-preview h4 {margin:0}
+.abi3-modifier-preview [role=status] {color:var(--accent);font-weight:650}
+@container(max-width:48rem) {
+  .abi3-combinations .abi3-modifier-work {grid-template-columns:minmax(0,1fr)}
+  .abi3-modifier-preview {position:static}
+}
+.abi3-stick-effects .abi3-priority-actions {display:flex;flex-wrap:wrap;align-items:center;gap:.45rem;margin-block:.6rem}
+.abi3-stick-effects .abi3-priority-actions button {font-size:.83rem;padding:.35rem .5rem}
+.abi3-stick-effects .abi3-priority-actions span {font-size:.88rem;color:var(--secondary)}
+.abi3-stick-effects > section > label,
+.abi3-stick-effects > section > div > label {display:grid;gap:.35rem;width:min(100%,26rem)}
+.abi3-stick-effects :is(select,input[type=search]) {border-radius:.35rem;padding:.45rem .6rem;border:1px solid var(--control-edge);background:var(--field);color:var(--ink);font:inherit}
+.abi3-stick-effects .abi3-rule-table td > button {margin-inline:.35rem 0}
+.abi3-stick-effects .abi3-rule-table > tbody > tr > th {min-width:9rem}
+.abi3-stick-effects .abi3-priority-pick {display:flex;align-items:center;gap:.35rem;cursor:pointer;white-space:nowrap;min-width:3rem}
+.abi3-stick-effects .abi3-priority-pick input {width:1rem;height:1rem;cursor:pointer}
+.abi3-stick-effects .abi3-rule-table td:last-child>.controller-layout-options {align-items:center;gap:.3rem}
+.abi3-stick-effects .abi3-rule-table td:last-child>.controller-layout-options button {white-space:nowrap}

@@ -1,0 +1,36 @@
+.abi3-scenario { container-type: inline-size; min-width: 0; }
+.abi3-scenario .scenario-columns { display: grid; align-items: start; gap: .75rem 1rem; }
+.abi3-scenario .scenario-columns > * { min-width: 0; }
+.abi3-scenario .abi3-scenario-plate { width: 100%; max-width: none; }
+.abi3-scenario .abi3-scenario-plate .controller-plate-scroll { margin: 0; }
+@container (min-width: 46rem) {
+  .abi3-scenario .scenario-columns:has(.abi3-scenario-plate) { grid-template-columns: minmax(500px, 1.65fr) minmax(0, 1fr); }
+}
+.abi3-scenario .scenario-output { min-width: 0; }
+.abi3-scenario .scenario-output label { display: grid; gap: .3rem; margin-block: .6rem; }
+.abi3-scenario table { width: 100%; border-collapse: collapse; text-align: left; }
+.abi3-scenario table caption { margin: 0 0 .4rem; text-align: left; font-weight: 650; color: var(--ink); }
+.abi3-scenario table :is(th,td) { padding: .3rem .55rem; border-bottom: 1px solid var(--edge); vertical-align: middle; }
+.abi3-scenario table th { color: var(--secondary); font-size: .85rem; }
+.abi3-scenario table td { color: var(--ink); font-variant-numeric: tabular-nums; overflow-wrap: anywhere; }
+.ide-test-layout > button:first-child { margin-bottom: .65rem; }
+.ide .abi3-scenario td button {
+  background: var(--raised);
+  border: 1px solid var(--control-edge);
+  padding: .3rem .5rem;
+  font-size: .85rem;
+  min-height: 2rem;
+}
+.ide .abi3-scenario td button:hover { border-color: var(--accent); }
+.abi3-scenario table td small { display: block; color: var(--secondary); }
+.abi3-scenario .scenario-readings { table-layout: fixed; }
+.abi3-scenario .scenario-readings th { width: 38%; }
+.abi3-scenario .scenario-live-readings td { padding-block: .2rem; background: var(--field); }
+.abi3-scenario .scenario-live-readings .scenario-reading {
+  align-content: safe center; line-height: 1.25rem; height: 2.5rem; overflow: auto;
+  scrollbar-color: var(--edge) transparent; scrollbar-width: thin;
+}
+.abi3-scenario .scenario-details { margin-block: 1rem; }
+.abi3-scenario .scenario-details summary { font-weight: 650; cursor: pointer; }
+.abi3-scenario .scenario-details table { margin-block: .8rem 1.25rem; }
+.abi3-scenario .scenario-table-scroll { overflow-x: auto; }

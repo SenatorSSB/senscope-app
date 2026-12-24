@@ -1,0 +1,18 @@
+{
+  "note": "Checked all 12 chapters and 30 illustrations in the production reader, including search, narrow screens and unsaved edits. Clarified starting layouts, B-Hop, profile backups and recovery.",
+  "sources": {
+    "apps/web/src": "ff4dae05c363d5a4742935fa214cba4a7ea4e8c736bbfb0325a2b835bdcfa4ae",
+    "packages/controller-targets/src": "c1f7beb73e80d801ae369251e03ff635be136d70022d48c6b0306c9ca5a6f2ca",
+    "packages/dataset/src": "2a4ce4de5e911f704283561b11807e65dde27a201bb2c1fdd0e00e8bf60737b3",
+    "packages/domain/src": "8bdcb8fae068117b076770ec7f3c811ae9ab9280f9f2deff97af9e44cad77fbe",
+    "packages/export-adapters/src": "8e06e6cf944bd2b47b94b424b7508e84b13dfb3ab156db53f2541ce721e23df8",
+    "packages/glyph-device/src": "4b9cbfe845ab21befb0f38f202d04470eab1d49fa6a769731180b75381d7d41a",
+    "packages/glyph-native/src": "39ab0939314fe4de068accff887ece29859d5d18677fc3ba4d03a0713cc4bea0",
+    "packages/glyph-project/src": "77d28fdf018f879008216afc95d5a1e6a8b1aa71b9f58dee97911f09b4f2b5ba",
+    "packages/glyph-protocol/src": "6c7633183ff99e3e902bcef812d08bfa5405211f1c0c59eae6a3da7d0f06a341",
+    "packages/modifier-assets/src": "12125e4cd52a114e139418616c5a1c307f439ffbb2fe51af01278703d2cfe356",
+    "packages/realization-solvers/src": "a25c749cf82b8a20c034775d28439b5e3aa2c48a70b66669866a169e3758d020",
+    "packages/solver/src": "7367a5f65083a4e72f324e64af8fb09bd2adf51f997fc72f915e71d0fd2217d5",
+    "packages/target-generators/src": "b52b45d648ea00faf618f625d8bddd85967031948b41ec0cc321fa7fbf7732e9"
+  }
+}

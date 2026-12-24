@@ -1,0 +1,6 @@
+/site/
+*.syso
+/Senscope
+/Senscope.exe
+/launcher
+/launcher.exe

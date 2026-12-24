@@ -1,0 +1,1437 @@
+{
+  "artifact_version": "m0.semantic_source_candidates.v1",
+  "dataset_id": "ssbu-13.0.1-gc-left-stick",
+  "input_source": "LEFT_STICK",
+  "semantic_source_candidates": [
+    {
+      "candidate_id": "candidate.grounded_movements.standing.ground.tap_jump_off.v1",
+      "candidate_status": "unreviewed",
+      "context": {
+        "input_family": "MOVEMENT",
+        "movement_surface": "GROUND",
+        "source_state": "Standing",
+        "state_group": "GROUNDED",
+        "tap_jump": "OFF"
+      },
+      "fixture_result_summary": {
+        "compared_pixels": 65536,
+        "deterministic_by_output_id": true,
+        "mismatched_pixels": 0,
+        "raw_override_count": 1,
+        "semantic_extraction_allowed": true,
+        "strategy": "FIXTURE_EXTRACTED"
+      },
+      "input_source": "LEFT_STICK",
+      "map_family_id": "grounded_movements",
+      "map_variant_id": "grounded_movements.standing.ground.tap_jump_off",
+      "map_variant_label": "Grounded Movements / Standing / Ground (Tap Jump Off)",
+      "notes": [
+        "Candidate inventory is review-only and non-promoting.",
+        "Already promoted semantic source included as current baseline reference only."
+      ],
+      "png_role": "semantic_source",
+      "promoted_source_reference": {
+        "registry_id": "standing_grounded_movement_ground_tap_jump_off_left_stick",
+        "source_id": "ssbu_left_stick_grounded_movement_standing_ground_tap_jump_off_v0"
+      },
+      "promotion_status": "currently_promoted_reference",
+      "resolved_lookup_available": true,
+      "semantic_lookup_policy": "allowed",
+      "source_authority_observed": "AUTHORITATIVE_WORKBOOK"
+    },
+    {
+      "candidate_id": "candidate.grounded_movements.standing.platform.tap_jump_off.v1",
+      "candidate_status": "unreviewed",
+      "context": {
+        "input_family": "MOVEMENT",
+        "movement_surface": "PLATFORM",
+        "source_state": "Standing",
+        "state_group": "GROUNDED",
+        "tap_jump": "OFF"
+      },
+      "fixture_result_summary": {
+        "compared_pixels": 65536,
+        "deterministic_by_output_id": true,
+        "mismatched_pixels": 0,
+        "raw_override_count": 1,
+        "semantic_extraction_allowed": true,
+        "strategy": "FIXTURE_EXTRACTED"
+      },
+      "input_source": "LEFT_STICK",
+      "map_family_id": "grounded_movements",
+      "map_variant_id": "grounded_movements.standing.platform.tap_jump_off",
+      "map_variant_label": "Grounded Movements / Standing / Platform (Tap Jump Off)",
+      "notes": [
+        "Candidate inventory is review-only and non-promoting.",
+        "Already promoted semantic source included as current baseline reference only."
+      ],
+      "png_role": "semantic_source",
+      "promoted_source_reference": {
+        "registry_id": "standing_grounded_movement_platform_tap_jump_off_left_stick",
+        "source_id": "ssbu_left_stick_grounded_movement_standing_platform_tap_jump_off_v0"
+      },
+      "promotion_status": "currently_promoted_reference",
+      "resolved_lookup_available": true,
+      "semantic_lookup_policy": "allowed",
+      "source_authority_observed": "AUTHORITATIVE_WORKBOOK"
+    },
+    {
+      "candidate_id": "candidate.grounded_movements.standing.teeter.tap_jump_off.v1",
+      "candidate_status": "unreviewed",
+      "context": {
+        "edge_context": "TEETER",
+        "input_family": "MOVEMENT",
+        "source_state": "Standing",
+        "state_group": "GROUNDED",
+        "tap_jump": "OFF"
+      },
+      "fixture_result_summary": {
+        "compared_pixels": 65536,
+        "deterministic_by_output_id": true,
+        "mismatched_pixels": 0,
+        "raw_override_count": 1,
+        "semantic_extraction_allowed": true,
+        "strategy": "FIXTURE_EXTRACTED"
+      },
+      "input_source": "LEFT_STICK",
+      "map_family_id": "grounded_movements",
+      "map_variant_id": "grounded_movements.standing.teeter.tap_jump_off",
+      "map_variant_label": "Grounded Movements / Standing / Teeter (Tap Jump Off)",
+      "notes": [
+        "Candidate inventory is review-only and non-promoting.",
+        "Already promoted semantic source included as current baseline reference only."
+      ],
+      "png_role": "semantic_source",
+      "promoted_source_reference": {
+        "registry_id": "standing_grounded_movement_teeter_tap_jump_off_left_stick",
+        "source_id": "ssbu_left_stick_grounded_movement_standing_teeter_tap_jump_off_v0"
+      },
+      "promotion_status": "currently_promoted_reference",
+      "resolved_lookup_available": true,
+      "semantic_lookup_policy": "allowed",
+      "source_authority_observed": "AUTHORITATIVE_WORKBOOK"
+    },
+    {
+      "candidate_id": "candidate.grounded_movements.standing.ground.tap_jump_on.v1",
+      "candidate_status": "unreviewed",
+      "context": {
+        "input_family": "MOVEMENT",
+        "movement_surface": "GROUND",
+        "source_state": "Standing",
+        "state_group": "GROUNDED",
+        "tap_jump": "ON"
+      },
+      "fixture_result_summary": {
+        "compared_pixels": 65536,
+        "deterministic_by_output_id": true,
+        "mismatched_pixels": 0,
+        "raw_override_count": 1,
+        "semantic_extraction_allowed": true,
+        "strategy": "FIXTURE_EXTRACTED"
+      },
+      "input_source": "LEFT_STICK",
+      "map_family_id": "grounded_movements",
+      "map_variant_id": "grounded_movements.standing.ground.tap_jump_on",
+      "map_variant_label": "Grounded Movements / Standing / Ground",
+      "notes": [
+        "Candidate inventory is review-only and non-promoting.",
+        "Already promoted semantic source included as current baseline reference only."
+      ],
+      "png_role": "semantic_source",
+      "promoted_source_reference": {
+        "registry_id": "standing_grounded_movement_ground_tap_jump_on_left_stick",
+        "source_id": "ssbu_left_stick_grounded_movement_standing_ground_tap_jump_on_v0"
+      },
+      "promotion_status": "currently_promoted_reference",
+      "resolved_lookup_available": true,
+      "semantic_lookup_policy": "allowed",
+      "source_authority_observed": "AUTHORITATIVE_WORKBOOK"
+    },
+    {
+      "candidate_id": "candidate.grounded_movements.standing.platform.tap_jump_on.v1",
+      "candidate_status": "unreviewed",
+      "context": {
+        "input_family": "MOVEMENT",
+        "movement_surface": "PLATFORM",
+        "source_state": "Standing",
+        "state_group": "GROUNDED",
+        "tap_jump": "ON"
+      },
+      "fixture_result_summary": {
+        "compared_pixels": 65536,
+        "deterministic_by_output_id": true,
+        "mismatched_pixels": 0,
+        "raw_override_count": 1,
+        "semantic_extraction_allowed": true,
+        "strategy": "FIXTURE_EXTRACTED"
+      },
+      "input_source": "LEFT_STICK",
+      "map_family_id": "grounded_movements",
+      "map_variant_id": "grounded_movements.standing.platform.tap_jump_on",
+      "map_variant_label": "Grounded Movements / Standing / Platform",
+      "notes": [
+        "Candidate inventory is review-only and non-promoting.",
+        "Already promoted semantic source included as current baseline reference only."
+      ],
+      "png_role": "semantic_source",
+      "promoted_source_reference": {
+        "registry_id": "standing_grounded_movement_platform_tap_jump_on_left_stick",
+        "source_id": "ssbu_left_stick_grounded_movement_standing_platform_tap_jump_on_v0"
+      },
+      "promotion_status": "currently_promoted_reference",
+      "resolved_lookup_available": true,
+      "semantic_lookup_policy": "allowed",
+      "source_authority_observed": "AUTHORITATIVE_WORKBOOK"
+    },
+    {
+      "candidate_id": "candidate.grounded_movements.standing.teeter.tap_jump_on.v1",
+      "candidate_status": "unreviewed",
+      "context": {
+        "edge_context": "TEETER",
+        "input_family": "MOVEMENT",
+        "source_state": "Standing",
+        "state_group": "GROUNDED",
+        "tap_jump": "ON"
+      },
+      "fixture_result_summary": {
+        "compared_pixels": 65536,
+        "deterministic_by_output_id": true,
+        "mismatched_pixels": 0,
+        "raw_override_count": 1,
+        "semantic_extraction_allowed": true,
+        "strategy": "FIXTURE_EXTRACTED"
+      },
+      "input_source": "LEFT_STICK",
+      "map_family_id": "grounded_movements",
+      "map_variant_id": "grounded_movements.standing.teeter.tap_jump_on",
+      "map_variant_label": "Grounded Movements / Standing / Teeter",
+      "notes": [
+        "Candidate inventory is review-only and non-promoting.",
+        "Already promoted semantic source included as current baseline reference only."
+      ],
+      "png_role": "semantic_source",
+      "promoted_source_reference": {
+        "registry_id": "standing_grounded_movement_teeter_tap_jump_on_left_stick",
+        "source_id": "ssbu_left_stick_grounded_movement_standing_teeter_tap_jump_on_v0"
+      },
+      "promotion_status": "currently_promoted_reference",
+      "resolved_lookup_available": true,
+      "semantic_lookup_policy": "allowed",
+      "source_authority_observed": "AUTHORITATIVE_WORKBOOK"
+    },
+    {
+      "candidate_id": "candidate.grounded_movements.walking.ground.tap_jump_off.v1",
+      "candidate_status": "unreviewed",
+      "context": {
+        "input_family": "MOVEMENT",
+        "movement_surface": "GROUND",
+        "source_state": "Walking",
+        "state_group": "GROUNDED",
+        "tap_jump": "OFF"
+      },
+      "fixture_result_summary": {
+        "compared_pixels": 65536,
+        "deterministic_by_output_id": true,
+        "mismatched_pixels": 0,
+        "raw_override_count": 1,
+        "semantic_extraction_allowed": true,
+        "strategy": "FIXTURE_EXTRACTED"
+      },
+      "input_source": "LEFT_STICK",
+      "map_family_id": "grounded_movements",
+      "map_variant_id": "grounded_movements.walking.ground.tap_jump_off",
+      "map_variant_label": "Grounded Movements / Walking / Ground (Tap Jump Off)",
+      "notes": [
+        "Candidate inventory is review-only and non-promoting.",
+        "Already promoted semantic source included as current baseline reference only."
+      ],
+      "png_role": "semantic_source",
+      "promoted_source_reference": {
+        "registry_id": "walking_grounded_movement_ground_tap_jump_off_left_stick",
+        "source_id": "ssbu_left_stick_grounded_movement_walking_ground_tap_jump_off_v0"
+      },
+      "promotion_status": "currently_promoted_reference",
+      "resolved_lookup_available": true,
+      "semantic_lookup_policy": "allowed",
+      "source_authority_observed": "AUTHORITATIVE_WORKBOOK"
+    },
+    {
+      "candidate_id": "candidate.grounded_movements.walking.platform.tap_jump_off.v1",
+      "candidate_status": "unreviewed",
+      "context": {
+        "input_family": "MOVEMENT",
+        "movement_surface": "PLATFORM",
+        "source_state": "Walking",
+        "state_group": "GROUNDED",
+        "tap_jump": "OFF"
+      },
+      "fixture_result_summary": {
+        "compared_pixels": 65536,
+        "deterministic_by_output_id": true,
+        "mismatched_pixels": 0,
+        "raw_override_count": 1,
+        "semantic_extraction_allowed": true,
+        "strategy": "FIXTURE_EXTRACTED"
+      },
+      "input_source": "LEFT_STICK",
+      "map_family_id": "grounded_movements",
+      "map_variant_id": "grounded_movements.walking.platform.tap_jump_off",
+      "map_variant_label": "Grounded Movements / Walking / Platform (Tap Jump Off)",
+      "notes": [
+        "Candidate inventory is review-only and non-promoting.",
+        "Already promoted semantic source included as current baseline reference only."
+      ],
+      "png_role": "semantic_source",
+      "promoted_source_reference": {
+        "registry_id": "walking_grounded_movement_platform_tap_jump_off_left_stick",
+        "source_id": "ssbu_left_stick_grounded_movement_walking_platform_tap_jump_off_v0"
+      },
+      "promotion_status": "currently_promoted_reference",
+      "resolved_lookup_available": true,
+      "semantic_lookup_policy": "allowed",
+      "source_authority_observed": "AUTHORITATIVE_WORKBOOK"
+    },
+    {
+      "candidate_id": "candidate.grounded_movements.walking.ground.tap_jump_on.v1",
+      "candidate_status": "unreviewed",
+      "context": {
+        "input_family": "MOVEMENT",
+        "movement_surface": "GROUND",
+        "source_state": "Walking",
+        "state_group": "GROUNDED",
+        "tap_jump": "ON"
+      },
+      "fixture_result_summary": {
+        "compared_pixels": 65536,
+        "deterministic_by_output_id": true,
+        "mismatched_pixels": 0,
+        "raw_override_count": 1,
+        "semantic_extraction_allowed": true,
+        "strategy": "FIXTURE_EXTRACTED"
+      },
+      "input_source": "LEFT_STICK",
+      "map_family_id": "grounded_movements",
+      "map_variant_id": "grounded_movements.walking.ground.tap_jump_on",
+      "map_variant_label": "Grounded Movements / Walking / Ground",
+      "notes": [
+        "Candidate inventory is review-only and non-promoting.",
+        "Already promoted semantic source included as current baseline reference only."
+      ],
+      "png_role": "semantic_source",
+      "promoted_source_reference": {
+        "registry_id": "walking_grounded_movement_ground_tap_jump_on_left_stick",
+        "source_id": "ssbu_left_stick_grounded_movement_walking_ground_tap_jump_on_v0"
+      },
+      "promotion_status": "currently_promoted_reference",
+      "resolved_lookup_available": true,
+      "semantic_lookup_policy": "allowed",
+      "source_authority_observed": "AUTHORITATIVE_WORKBOOK"
+    },
+    {
+      "candidate_id": "candidate.grounded_movements.walking.ground.at_edge.tap_jump_on.v1",
+      "candidate_status": "unreviewed",
+      "context": {
+        "edge_context": "AT_EDGE",
+        "input_family": "MOVEMENT",
+        "movement_surface": "GROUND",
+        "source_state": "Walking",
+        "state_group": "GROUNDED",
+        "tap_jump": "ON"
+      },
+      "fixture_result_summary": {
+        "compared_pixels": 65536,
+        "deterministic_by_output_id": true,
+        "mismatched_pixels": 0,
+        "raw_override_count": 1,
+        "semantic_extraction_allowed": true,
+        "strategy": "FIXTURE_EXTRACTED"
+      },
+      "input_source": "LEFT_STICK",
+      "map_family_id": "grounded_movements",
+      "map_variant_id": "grounded_movements.walking.ground.at_edge.tap_jump_on",
+      "map_variant_label": "Grounded Movements / Walking / Ground - At The Edge",
+      "notes": [
+        "Candidate inventory is review-only and non-promoting.",
+        "Already promoted semantic source included as current baseline reference only."
+      ],
+      "png_role": "semantic_source",
+      "promoted_source_reference": {
+        "registry_id": "walking_grounded_movement_ground_at_edge_left_stick",
+        "source_id": "ssbu_left_stick_grounded_movement_walking_ground_at_edge_v0"
+      },
+      "promotion_status": "currently_promoted_reference",
+      "resolved_lookup_available": true,
+      "semantic_lookup_policy": "allowed",
+      "source_authority_observed": "AUTHORITATIVE_WORKBOOK"
+    },
+    {
+      "candidate_id": "candidate.grounded_movements.walking.platform.tap_jump_on.v1",
+      "candidate_status": "unreviewed",
+      "context": {
+        "input_family": "MOVEMENT",
+        "movement_surface": "PLATFORM",
+        "source_state": "Walking",
+        "state_group": "GROUNDED",
+        "tap_jump": "ON"
+      },
+      "fixture_result_summary": {
+        "compared_pixels": 65536,
+        "deterministic_by_output_id": true,
+        "mismatched_pixels": 0,
+        "raw_override_count": 1,
+        "semantic_extraction_allowed": true,
+        "strategy": "FIXTURE_EXTRACTED"
+      },
+      "input_source": "LEFT_STICK",
+      "map_family_id": "grounded_movements",
+      "map_variant_id": "grounded_movements.walking.platform.tap_jump_on",
+      "map_variant_label": "Grounded Movements / Walking / Platform",
+      "notes": [
+        "Candidate inventory is review-only and non-promoting.",
+        "Already promoted semantic source included as current baseline reference only."
+      ],
+      "png_role": "semantic_source",
+      "promoted_source_reference": {
+        "registry_id": "walking_grounded_movement_platform_tap_jump_on_left_stick",
+        "source_id": "ssbu_left_stick_grounded_movement_walking_platform_tap_jump_on_v0"
+      },
+      "promotion_status": "currently_promoted_reference",
+      "resolved_lookup_available": true,
+      "semantic_lookup_policy": "allowed",
+      "source_authority_observed": "AUTHORITATIVE_WORKBOOK"
+    },
+    {
+      "candidate_id": "candidate.grounded_movements.walking.platform.at_edge.tap_jump_on.v1",
+      "candidate_status": "unreviewed",
+      "context": {
+        "edge_context": "AT_EDGE",
+        "input_family": "MOVEMENT",
+        "movement_surface": "PLATFORM",
+        "source_state": "Walking",
+        "state_group": "GROUNDED",
+        "tap_jump": "ON"
+      },
+      "fixture_result_summary": {
+        "compared_pixels": 65536,
+        "deterministic_by_output_id": true,
+        "mismatched_pixels": 0,
+        "raw_override_count": 1,
+        "semantic_extraction_allowed": true,
+        "strategy": "FIXTURE_EXTRACTED"
+      },
+      "input_source": "LEFT_STICK",
+      "map_family_id": "grounded_movements",
+      "map_variant_id": "grounded_movements.walking.platform.at_edge.tap_jump_on",
+      "map_variant_label": "Grounded Movements / Walking / Platform - At The Edge",
+      "notes": [
+        "Candidate inventory is review-only and non-promoting.",
+        "Already promoted semantic source included as current baseline reference only."
+      ],
+      "png_role": "semantic_source",
+      "promoted_source_reference": {
+        "registry_id": "walking_grounded_movement_platform_at_edge_left_stick",
+        "source_id": "ssbu_left_stick_grounded_movement_walking_platform_at_edge_v0"
+      },
+      "promotion_status": "currently_promoted_reference",
+      "resolved_lookup_available": true,
+      "semantic_lookup_policy": "allowed",
+      "source_authority_observed": "AUTHORITATIVE_WORKBOOK"
+    },
+    {
+      "candidate_id": "candidate.grounded_movements.running.general.tap_jump_off.v1",
+      "candidate_status": "unreviewed",
+      "context": {
+        "input_family": "MOVEMENT",
+        "source_state": "Running",
+        "state_group": "GROUNDED",
+        "tap_jump": "OFF"
+      },
+      "fixture_result_summary": {
+        "compared_pixels": 65536,
+        "deterministic_by_output_id": true,
+        "mismatched_pixels": 0,
+        "raw_override_count": 1,
+        "semantic_extraction_allowed": true,
+        "strategy": "FIXTURE_EXTRACTED"
+      },
+      "input_source": "LEFT_STICK",
+      "map_family_id": "grounded_movements",
+      "map_variant_id": "grounded_movements.running.general.tap_jump_off",
+      "map_variant_label": "Grounded Movements / Running / General (Tap Jump Off)",
+      "notes": [
+        "Candidate inventory is review-only and non-promoting.",
+        "Already promoted semantic source included as current baseline reference only."
+      ],
+      "png_role": "semantic_source",
+      "promoted_source_reference": {
+        "registry_id": "running_grounded_movement_general_tap_jump_off_left_stick",
+        "source_id": "ssbu_left_stick_grounded_movement_running_general_tap_jump_off_v0"
+      },
+      "promotion_status": "currently_promoted_reference",
+      "resolved_lookup_available": true,
+      "semantic_lookup_policy": "allowed",
+      "source_authority_observed": "AUTHORITATIVE_WORKBOOK"
+    },
+    {
+      "candidate_id": "candidate.grounded_movements.running.general.tap_jump_on.v1",
+      "candidate_status": "unreviewed",
+      "context": {
+        "input_family": "MOVEMENT",
+        "source_state": "Running",
+        "state_group": "GROUNDED",
+        "tap_jump": "ON"
+      },
+      "fixture_result_summary": {
+        "compared_pixels": 65536,
+        "deterministic_by_output_id": true,
+        "mismatched_pixels": 0,
+        "raw_override_count": 1,
+        "semantic_extraction_allowed": true,
+        "strategy": "FIXTURE_EXTRACTED"
+      },
+      "input_source": "LEFT_STICK",
+      "map_family_id": "grounded_movements",
+      "map_variant_id": "grounded_movements.running.general.tap_jump_on",
+      "map_variant_label": "Grounded Movements / Running / General",
+      "notes": [
+        "Candidate inventory is review-only and non-promoting.",
+        "Already promoted semantic source included as current baseline reference only."
+      ],
+      "png_role": "semantic_source",
+      "promoted_source_reference": {
+        "registry_id": "running_grounded_movement_general_tap_jump_on_left_stick",
+        "source_id": "ssbu_left_stick_grounded_movement_running_general_tap_jump_on_v0"
+      },
+      "promotion_status": "currently_promoted_reference",
+      "resolved_lookup_available": true,
+      "semantic_lookup_policy": "allowed",
+      "source_authority_observed": "AUTHORITATIVE_WORKBOOK"
+    },
+    {
+      "candidate_id": "candidate.grounded_movements.running.general.at_edge.tap_jump_on.v1",
+      "candidate_status": "unreviewed",
+      "context": {
+        "edge_context": "AT_EDGE",
+        "input_family": "MOVEMENT",
+        "source_state": "Running",
+        "state_group": "GROUNDED",
+        "tap_jump": "ON"
+      },
+      "fixture_result_summary": {
+        "compared_pixels": 65536,
+        "deterministic_by_output_id": true,
+        "mismatched_pixels": 0,
+        "raw_override_count": 1,
+        "semantic_extraction_allowed": true,
+        "strategy": "FIXTURE_EXTRACTED"
+      },
+      "input_source": "LEFT_STICK",
+      "map_family_id": "grounded_movements",
+      "map_variant_id": "grounded_movements.running.general.at_edge.tap_jump_on",
+      "map_variant_label": "Grounded Movements / Running / General (At The Edge)",
+      "notes": [
+        "Candidate inventory is review-only and non-promoting.",
+        "Already promoted semantic source included as current baseline reference only."
+      ],
+      "png_role": "semantic_source",
+      "promoted_source_reference": {
+        "registry_id": "running_grounded_movement_general_at_edge_left_stick",
+        "source_id": "ssbu_left_stick_grounded_movement_running_general_at_edge_v0"
+      },
+      "promotion_status": "currently_promoted_reference",
+      "resolved_lookup_available": true,
+      "semantic_lookup_policy": "allowed",
+      "source_authority_observed": "AUTHORITATIVE_WORKBOOK"
+    },
+    {
+      "candidate_id": "candidate.grounded_movements.dashing.dash.f15.tap_jump_off.v1",
+      "candidate_status": "unreviewed",
+      "context": {
+        "dash_context": "DASH",
+        "edge_context": "NONE",
+        "frame_window": "F15",
+        "input_family": "MOVEMENT",
+        "source_state": "Dashing",
+        "state_group": "GROUNDED",
+        "tap_jump": "OFF"
+      },
+      "fixture_result_summary": {
+        "compared_pixels": 65536,
+        "deterministic_by_output_id": true,
+        "mismatched_pixels": 0,
+        "raw_override_count": 1,
+        "semantic_extraction_allowed": true,
+        "strategy": "FIXTURE_EXTRACTED"
+      },
+      "input_source": "LEFT_STICK",
+      "map_family_id": "grounded_movements",
+      "map_variant_id": "grounded_movements.dashing.dash.f15.tap_jump_off",
+      "map_variant_label": "Grounded Movements / Dashing / Dash / F15 (No Tap Jump)",
+      "notes": [
+        "Candidate inventory is review-only and non-promoting.",
+        "Already promoted semantic source included as current baseline reference only."
+      ],
+      "png_role": "semantic_source",
+      "promoted_source_reference": {
+        "registry_id": "dashing_grounded_movement_dash_f15_tap_jump_off_left_stick",
+        "source_id": "ssbu_left_stick_grounded_movement_dashing_dash_f15_tap_jump_off_v0"
+      },
+      "promotion_status": "currently_promoted_reference",
+      "resolved_lookup_available": true,
+      "semantic_lookup_policy": "allowed",
+      "source_authority_observed": "AUTHORITATIVE_WORKBOOK"
+    },
+    {
+      "candidate_id": "candidate.grounded_movements.dashing.dash.f16_onward.tap_jump_off.v1",
+      "candidate_status": "unreviewed",
+      "context": {
+        "dash_context": "DASH",
+        "edge_context": "NONE",
+        "frame_window": "F16_ONWARD",
+        "input_family": "MOVEMENT",
+        "source_state": "Dashing",
+        "state_group": "GROUNDED",
+        "tap_jump": "OFF"
+      },
+      "fixture_result_summary": {
+        "compared_pixels": 65536,
+        "deterministic_by_output_id": true,
+        "mismatched_pixels": 0,
+        "raw_override_count": 1,
+        "semantic_extraction_allowed": true,
+        "strategy": "FIXTURE_EXTRACTED"
+      },
+      "input_source": "LEFT_STICK",
+      "map_family_id": "grounded_movements",
+      "map_variant_id": "grounded_movements.dashing.dash.f16_onward.tap_jump_off",
+      "map_variant_label": "Grounded Movements / Dashing / Dash / F16 Onward (No Tap Jump)",
+      "notes": [
+        "Candidate inventory is review-only and non-promoting.",
+        "Already promoted semantic source included as current baseline reference only."
+      ],
+      "png_role": "semantic_source",
+      "promoted_source_reference": {
+        "registry_id": "dashing_grounded_movement_dash_f16_onward_tap_jump_off_left_stick",
+        "source_id": "ssbu_left_stick_grounded_movement_dashing_dash_f16_onward_tap_jump_off_v0"
+      },
+      "promotion_status": "currently_promoted_reference",
+      "resolved_lookup_available": true,
+      "semantic_lookup_policy": "allowed",
+      "source_authority_observed": "AUTHORITATIVE_WORKBOOK"
+    },
+    {
+      "candidate_id": "candidate.grounded_movements.dashing.dash.f15.tap_jump_on.v1",
+      "candidate_status": "unreviewed",
+      "context": {
+        "dash_context": "DASH",
+        "edge_context": "NONE",
+        "frame_window": "F15",
+        "input_family": "MOVEMENT",
+        "source_state": "Dashing",
+        "state_group": "GROUNDED",
+        "tap_jump": "ON"
+      },
+      "fixture_result_summary": {
+        "compared_pixels": 65536,
+        "deterministic_by_output_id": true,
+        "mismatched_pixels": 0,
+        "raw_override_count": 1,
+        "semantic_extraction_allowed": true,
+        "strategy": "FIXTURE_EXTRACTED"
+      },
+      "input_source": "LEFT_STICK",
+      "map_family_id": "grounded_movements",
+      "map_variant_id": "grounded_movements.dashing.dash.f15.tap_jump_on",
+      "map_variant_label": "Grounded Movements / Dashing / Dash / F15",
+      "notes": [
+        "Candidate inventory is review-only and non-promoting.",
+        "Already promoted semantic source included as current baseline reference only."
+      ],
+      "png_role": "semantic_source",
+      "promoted_source_reference": {
+        "registry_id": "dashing_grounded_movement_dash_f15_tap_jump_on_left_stick",
+        "source_id": "ssbu_left_stick_grounded_movement_dashing_dash_f15_tap_jump_on_v0"
+      },
+      "promotion_status": "currently_promoted_reference",
+      "resolved_lookup_available": true,
+      "semantic_lookup_policy": "allowed",
+      "source_authority_observed": "AUTHORITATIVE_WORKBOOK"
+    },
+    {
+      "candidate_id": "candidate.grounded_movements.dashing.dash.f15.at_edge.tap_jump_on.v1",
+      "candidate_status": "unreviewed",
+      "context": {
+        "dash_context": "DASH",
+        "edge_context": "AT_EDGE",
+        "frame_window": "F15",
+        "input_family": "MOVEMENT",
+        "source_state": "Dashing",
+        "state_group": "GROUNDED",
+        "tap_jump": "ON"
+      },
+      "fixture_result_summary": {
+        "compared_pixels": 65536,
+        "deterministic_by_output_id": true,
+        "mismatched_pixels": 0,
+        "raw_override_count": 1,
+        "semantic_extraction_allowed": true,
+        "strategy": "FIXTURE_EXTRACTED"
+      },
+      "input_source": "LEFT_STICK",
+      "map_family_id": "grounded_movements",
+      "map_variant_id": "grounded_movements.dashing.dash.f15.at_edge.tap_jump_on",
+      "map_variant_label": "Grounded Movements / Dashing / Dash / F15 (At The Edge)",
+      "notes": [
+        "Candidate inventory is review-only and non-promoting.",
+        "Already promoted semantic source included as current baseline reference only."
+      ],
+      "png_role": "semantic_source",
+      "promoted_source_reference": {
+        "registry_id": "dashing_grounded_movement_dash_f15_at_edge_tap_jump_on_left_stick",
+        "source_id": "ssbu_left_stick_grounded_movement_dashing_dash_f15_at_edge_tap_jump_on_v0"
+      },
+      "promotion_status": "currently_promoted_reference",
+      "resolved_lookup_available": true,
+      "semantic_lookup_policy": "allowed",
+      "source_authority_observed": "AUTHORITATIVE_WORKBOOK"
+    },
+    {
+      "candidate_id": "candidate.grounded_movements.dashing.dash.f16_onward.tap_jump_on.v1",
+      "candidate_status": "unreviewed",
+      "context": {
+        "dash_context": "DASH",
+        "edge_context": "NONE",
+        "frame_window": "F16_ONWARD",
+        "input_family": "MOVEMENT",
+        "source_state": "Dashing",
+        "state_group": "GROUNDED",
+        "tap_jump": "ON"
+      },
+      "fixture_result_summary": {
+        "compared_pixels": 65536,
+        "deterministic_by_output_id": true,
+        "mismatched_pixels": 0,
+        "raw_override_count": 1,
+        "semantic_extraction_allowed": true,
+        "strategy": "FIXTURE_EXTRACTED"
+      },
+      "input_source": "LEFT_STICK",
+      "map_family_id": "grounded_movements",
+      "map_variant_id": "grounded_movements.dashing.dash.f16_onward.tap_jump_on",
+      "map_variant_label": "Grounded Movements / Dashing / Dash / F16 Onward",
+      "notes": [
+        "Candidate inventory is review-only and non-promoting.",
+        "Already promoted semantic source included as current baseline reference only."
+      ],
+      "png_role": "semantic_source",
+      "promoted_source_reference": {
+        "registry_id": "dashing_grounded_movement_dash_f16_onward_tap_jump_on_left_stick",
+        "source_id": "ssbu_left_stick_grounded_movement_dashing_dash_f16_onward_tap_jump_on_v0"
+      },
+      "promotion_status": "currently_promoted_reference",
+      "resolved_lookup_available": true,
+      "semantic_lookup_policy": "allowed",
+      "source_authority_observed": "AUTHORITATIVE_WORKBOOK"
+    },
+    {
+      "candidate_id": "candidate.grounded_movements.dashing.dash.f16_onward.at_edge.tap_jump_on.v1",
+      "candidate_status": "unreviewed",
+      "context": {
+        "dash_context": "DASH",
+        "edge_context": "AT_EDGE",
+        "frame_window": "F16_ONWARD",
+        "input_family": "MOVEMENT",
+        "source_state": "Dashing",
+        "state_group": "GROUNDED",
+        "tap_jump": "ON"
+      },
+      "fixture_result_summary": {
+        "compared_pixels": 65536,
+        "deterministic_by_output_id": true,
+        "mismatched_pixels": 0,
+        "raw_override_count": 1,
+        "semantic_extraction_allowed": true,
+        "strategy": "FIXTURE_EXTRACTED"
+      },
+      "input_source": "LEFT_STICK",
+      "map_family_id": "grounded_movements",
+      "map_variant_id": "grounded_movements.dashing.dash.f16_onward.at_edge.tap_jump_on",
+      "map_variant_label": "Grounded Movements / Dashing / Dash / F16 Onward (At The Edge)",
+      "notes": [
+        "Candidate inventory is review-only and non-promoting.",
+        "Already promoted semantic source included as current baseline reference only."
+      ],
+      "png_role": "semantic_source",
+      "promoted_source_reference": {
+        "registry_id": "dashing_grounded_movement_dash_f16_onward_at_edge_tap_jump_on_left_stick",
+        "source_id": "ssbu_left_stick_grounded_movement_dashing_dash_f16_onward_at_edge_tap_jump_on_v0"
+      },
+      "promotion_status": "currently_promoted_reference",
+      "resolved_lookup_available": true,
+      "semantic_lookup_policy": "allowed",
+      "source_authority_observed": "AUTHORITATIVE_WORKBOOK"
+    },
+    {
+      "candidate_id": "candidate.grounded_movements.dashing.dash_to_run.f2_to_f6.tap_jump_off.v1",
+      "candidate_status": "unreviewed",
+      "context": {
+        "dash_context": "DASH_TO_RUN",
+        "edge_context": "NONE",
+        "frame_window": "F2_TO_F6",
+        "input_family": "MOVEMENT",
+        "source_state": "Dashing",
+        "state_group": "GROUNDED",
+        "tap_jump": "OFF"
+      },
+      "fixture_result_summary": {
+        "compared_pixels": 65536,
+        "deterministic_by_output_id": true,
+        "mismatched_pixels": 0,
+        "raw_override_count": 1,
+        "semantic_extraction_allowed": true,
+        "strategy": "FIXTURE_EXTRACTED"
+      },
+      "input_source": "LEFT_STICK",
+      "map_family_id": "grounded_movements",
+      "map_variant_id": "grounded_movements.dashing.dash_to_run.f2_to_f6.tap_jump_off",
+      "map_variant_label": "Grounded Movements / Dashing / Dash to Run / F2 to F6 (No Tap Jump)",
+      "notes": [
+        "Candidate inventory is review-only and non-promoting.",
+        "Already promoted semantic source included as current baseline reference only."
+      ],
+      "png_role": "semantic_source",
+      "promoted_source_reference": {
+        "registry_id": "dashing_grounded_movement_dash_to_run_f2_to_f6_tap_jump_off_left_stick",
+        "source_id": "ssbu_left_stick_grounded_movement_dashing_dash_to_run_f2_to_f6_tap_jump_off_v0"
+      },
+      "promotion_status": "currently_promoted_reference",
+      "resolved_lookup_available": true,
+      "semantic_lookup_policy": "allowed",
+      "source_authority_observed": "AUTHORITATIVE_WORKBOOK"
+    },
+    {
+      "candidate_id": "candidate.grounded_movements.dashing.dash_to_run.f7_to_run_transition_1.tap_jump_off.v1",
+      "candidate_status": "unreviewed",
+      "context": {
+        "dash_context": "DASH_TO_RUN",
+        "edge_context": "NONE",
+        "frame_window": "F7_TO_RUN_TRANSITION_1",
+        "input_family": "MOVEMENT",
+        "source_state": "Dashing",
+        "state_group": "GROUNDED",
+        "tap_jump": "OFF"
+      },
+      "fixture_result_summary": {
+        "compared_pixels": 65536,
+        "deterministic_by_output_id": true,
+        "mismatched_pixels": 0,
+        "raw_override_count": 1,
+        "semantic_extraction_allowed": true,
+        "strategy": "FIXTURE_EXTRACTED"
+      },
+      "input_source": "LEFT_STICK",
+      "map_family_id": "grounded_movements",
+      "map_variant_id": "grounded_movements.dashing.dash_to_run.f7_to_run_transition_1.tap_jump_off",
+      "map_variant_label": "Grounded Movements / Dashing / Dash to Run / F7 to Run Transition-1 (No Tap Jump)",
+      "notes": [
+        "Candidate inventory is review-only and non-promoting.",
+        "Already promoted semantic source included as current baseline reference only."
+      ],
+      "png_role": "semantic_source",
+      "promoted_source_reference": {
+        "registry_id": "dashing_grounded_movement_dash_to_run_f7_to_run_transition_1_tap_jump_off_left_stick",
+        "source_id": "ssbu_left_stick_grounded_movement_dashing_dash_to_run_f7_to_run_transition_1_tap_jump_off_v0"
+      },
+      "promotion_status": "currently_promoted_reference",
+      "resolved_lookup_available": true,
+      "semantic_lookup_policy": "allowed",
+      "source_authority_observed": "AUTHORITATIVE_WORKBOOK"
+    },
+    {
+      "candidate_id": "candidate.grounded_movements.dashing.dash_to_run.run_transition.tap_jump_off.v1",
+      "candidate_status": "unreviewed",
+      "context": {
+        "dash_context": "DASH_TO_RUN",
+        "edge_context": "NONE",
+        "frame_window": "RUN_TRANSITION",
+        "input_family": "MOVEMENT",
+        "source_state": "Dashing",
+        "state_group": "GROUNDED",
+        "tap_jump": "OFF"
+      },
+      "fixture_result_summary": {
+        "compared_pixels": 65536,
+        "deterministic_by_output_id": true,
+        "mismatched_pixels": 0,
+        "raw_override_count": 1,
+        "semantic_extraction_allowed": true,
+        "strategy": "FIXTURE_EXTRACTED"
+      },
+      "input_source": "LEFT_STICK",
+      "map_family_id": "grounded_movements",
+      "map_variant_id": "grounded_movements.dashing.dash_to_run.run_transition.tap_jump_off",
+      "map_variant_label": "Grounded Movements / Dashing / Dash to Run / Run Transition (No Tap Jump)",
+      "notes": [
+        "Candidate inventory is review-only and non-promoting.",
+        "Already promoted semantic source included as current baseline reference only."
+      ],
+      "png_role": "semantic_source",
+      "promoted_source_reference": {
+        "registry_id": "dashing_grounded_movement_dash_to_run_run_transition_tap_jump_off_left_stick",
+        "source_id": "ssbu_left_stick_grounded_movement_dashing_dash_to_run_run_transition_tap_jump_off_v0"
+      },
+      "promotion_status": "currently_promoted_reference",
+      "resolved_lookup_available": true,
+      "semantic_lookup_policy": "allowed",
+      "source_authority_observed": "AUTHORITATIVE_WORKBOOK"
+    },
+    {
+      "candidate_id": "candidate.grounded_movements.dashing.dash_to_run.f2_to_f6.tap_jump_on.v1",
+      "candidate_status": "unreviewed",
+      "context": {
+        "dash_context": "DASH_TO_RUN",
+        "edge_context": "NONE",
+        "frame_window": "F2_TO_F6",
+        "input_family": "MOVEMENT",
+        "source_state": "Dashing",
+        "state_group": "GROUNDED",
+        "tap_jump": "ON"
+      },
+      "fixture_result_summary": {
+        "compared_pixels": 65536,
+        "deterministic_by_output_id": true,
+        "mismatched_pixels": 0,
+        "raw_override_count": 1,
+        "semantic_extraction_allowed": true,
+        "strategy": "FIXTURE_EXTRACTED"
+      },
+      "input_source": "LEFT_STICK",
+      "map_family_id": "grounded_movements",
+      "map_variant_id": "grounded_movements.dashing.dash_to_run.f2_to_f6.tap_jump_on",
+      "map_variant_label": "Grounded Movements / Dashing / Dash to Run / F2 to F6",
+      "notes": [
+        "Candidate inventory is review-only and non-promoting.",
+        "Already promoted semantic source included as current baseline reference only."
+      ],
+      "png_role": "semantic_source",
+      "promoted_source_reference": {
+        "registry_id": "dashing_grounded_movement_dash_to_run_f2_to_f6_tap_jump_on_left_stick",
+        "source_id": "ssbu_left_stick_grounded_movement_dashing_dash_to_run_f2_to_f6_tap_jump_on_v0"
+      },
+      "promotion_status": "currently_promoted_reference",
+      "resolved_lookup_available": true,
+      "semantic_lookup_policy": "allowed",
+      "source_authority_observed": "AUTHORITATIVE_WORKBOOK"
+    },
+    {
+      "candidate_id": "candidate.grounded_movements.dashing.dash_to_run.f2_to_f6.at_edge.tap_jump_on.v1",
+      "candidate_status": "unreviewed",
+      "context": {
+        "dash_context": "DASH_TO_RUN",
+        "edge_context": "AT_EDGE",
+        "frame_window": "F2_TO_F6",
+        "input_family": "MOVEMENT",
+        "source_state": "Dashing",
+        "state_group": "GROUNDED",
+        "tap_jump": "ON"
+      },
+      "fixture_result_summary": {
+        "compared_pixels": 65536,
+        "deterministic_by_output_id": true,
+        "mismatched_pixels": 0,
+        "raw_override_count": 1,
+        "semantic_extraction_allowed": true,
+        "strategy": "FIXTURE_EXTRACTED"
+      },
+      "input_source": "LEFT_STICK",
+      "map_family_id": "grounded_movements",
+      "map_variant_id": "grounded_movements.dashing.dash_to_run.f2_to_f6.at_edge.tap_jump_on",
+      "map_variant_label": "Grounded Movements / Dashing / Dash to Run / F2 to F6 (At The Edge)",
+      "notes": [
+        "Candidate inventory is review-only and non-promoting.",
+        "Already promoted semantic source included as current baseline reference only."
+      ],
+      "png_role": "semantic_source",
+      "promoted_source_reference": {
+        "registry_id": "dashing_grounded_movement_dash_to_run_f2_to_f6_at_edge_tap_jump_on_left_stick",
+        "source_id": "ssbu_left_stick_grounded_movement_dashing_dash_to_run_f2_to_f6_at_edge_tap_jump_on_v0"
+      },
+      "promotion_status": "currently_promoted_reference",
+      "resolved_lookup_available": true,
+      "semantic_lookup_policy": "allowed",
+      "source_authority_observed": "AUTHORITATIVE_WORKBOOK"
+    },
+    {
+      "candidate_id": "candidate.grounded_movements.dashing.dash_to_run.f7_to_run_transition_1.tap_jump_on.v1",
+      "candidate_status": "unreviewed",
+      "context": {
+        "dash_context": "DASH_TO_RUN",
+        "edge_context": "NONE",
+        "frame_window": "F7_TO_RUN_TRANSITION_1",
+        "input_family": "MOVEMENT",
+        "source_state": "Dashing",
+        "state_group": "GROUNDED",
+        "tap_jump": "ON"
+      },
+      "fixture_result_summary": {
+        "compared_pixels": 65536,
+        "deterministic_by_output_id": true,
+        "mismatched_pixels": 0,
+        "raw_override_count": 1,
+        "semantic_extraction_allowed": true,
+        "strategy": "FIXTURE_EXTRACTED"
+      },
+      "input_source": "LEFT_STICK",
+      "map_family_id": "grounded_movements",
+      "map_variant_id": "grounded_movements.dashing.dash_to_run.f7_to_run_transition_1.tap_jump_on",
+      "map_variant_label": "Grounded Movements / Dashing / Dash to Run / F7 to Run Transition-1",
+      "notes": [
+        "Candidate inventory is review-only and non-promoting.",
+        "Already promoted semantic source included as current baseline reference only."
+      ],
+      "png_role": "semantic_source",
+      "promoted_source_reference": {
+        "registry_id": "dashing_grounded_movement_dash_to_run_f7_to_run_transition_1_tap_jump_on_left_stick",
+        "source_id": "ssbu_left_stick_grounded_movement_dashing_dash_to_run_f7_to_run_transition_1_tap_jump_on_v0"
+      },
+      "promotion_status": "currently_promoted_reference",
+      "resolved_lookup_available": true,
+      "semantic_lookup_policy": "allowed",
+      "source_authority_observed": "AUTHORITATIVE_WORKBOOK"
+    },
+    {
+      "candidate_id": "candidate.grounded_movements.dashing.dash_to_run.f7_to_run_transition_1.at_edge.tap_jump_on.v1",
+      "candidate_status": "unreviewed",
+      "context": {
+        "dash_context": "DASH_TO_RUN",
+        "edge_context": "AT_EDGE",
+        "frame_window": "F7_TO_RUN_TRANSITION_1",
+        "input_family": "MOVEMENT",
+        "source_state": "Dashing",
+        "state_group": "GROUNDED",
+        "tap_jump": "ON"
+      },
+      "fixture_result_summary": {
+        "compared_pixels": 65536,
+        "deterministic_by_output_id": true,
+        "mismatched_pixels": 0,
+        "raw_override_count": 1,
+        "semantic_extraction_allowed": true,
+        "strategy": "FIXTURE_EXTRACTED"
+      },
+      "input_source": "LEFT_STICK",
+      "map_family_id": "grounded_movements",
+      "map_variant_id": "grounded_movements.dashing.dash_to_run.f7_to_run_transition_1.at_edge.tap_jump_on",
+      "map_variant_label": "Grounded Movements / Dashing / Dash to Run / F7 to Run Transition-1 (At The Edge)",
+      "notes": [
+        "Candidate inventory is review-only and non-promoting.",
+        "Already promoted semantic source included as current baseline reference only."
+      ],
+      "png_role": "semantic_source",
+      "promoted_source_reference": {
+        "registry_id": "dashing_grounded_movement_dash_to_run_f7_to_run_transition_1_at_edge_tap_jump_on_left_stick",
+        "source_id": "ssbu_left_stick_grounded_movement_dashing_dash_to_run_f7_to_run_transition_1_at_edge_tap_jump_on_v0"
+      },
+      "promotion_status": "currently_promoted_reference",
+      "resolved_lookup_available": true,
+      "semantic_lookup_policy": "allowed",
+      "source_authority_observed": "AUTHORITATIVE_WORKBOOK"
+    },
+    {
+      "candidate_id": "candidate.grounded_movements.dashing.dash_to_run.run_transition.tap_jump_on.v1",
+      "candidate_status": "unreviewed",
+      "context": {
+        "dash_context": "DASH_TO_RUN",
+        "edge_context": "NONE",
+        "frame_window": "RUN_TRANSITION",
+        "input_family": "MOVEMENT",
+        "source_state": "Dashing",
+        "state_group": "GROUNDED",
+        "tap_jump": "ON"
+      },
+      "fixture_result_summary": {
+        "compared_pixels": 65536,
+        "deterministic_by_output_id": true,
+        "mismatched_pixels": 0,
+        "raw_override_count": 1,
+        "semantic_extraction_allowed": true,
+        "strategy": "FIXTURE_EXTRACTED"
+      },
+      "input_source": "LEFT_STICK",
+      "map_family_id": "grounded_movements",
+      "map_variant_id": "grounded_movements.dashing.dash_to_run.run_transition.tap_jump_on",
+      "map_variant_label": "Grounded Movements / Dashing / Dash to Run / Run Transition",
+      "notes": [
+        "Candidate inventory is review-only and non-promoting.",
+        "Already promoted semantic source included as current baseline reference only."
+      ],
+      "png_role": "semantic_source",
+      "promoted_source_reference": {
+        "registry_id": "dashing_grounded_movement_dash_to_run_run_transition_tap_jump_on_left_stick",
+        "source_id": "ssbu_left_stick_grounded_movement_dashing_dash_to_run_run_transition_tap_jump_on_v0"
+      },
+      "promotion_status": "currently_promoted_reference",
+      "resolved_lookup_available": true,
+      "semantic_lookup_policy": "allowed",
+      "source_authority_observed": "AUTHORITATIVE_WORKBOOK"
+    },
+    {
+      "candidate_id": "candidate.grounded_movements.dashing.dash_to_run.run_transition.at_edge.tap_jump_on.v1",
+      "candidate_status": "unreviewed",
+      "context": {
+        "dash_context": "DASH_TO_RUN",
+        "edge_context": "AT_EDGE",
+        "frame_window": "RUN_TRANSITION",
+        "input_family": "MOVEMENT",
+        "source_state": "Dashing",
+        "state_group": "GROUNDED",
+        "tap_jump": "ON"
+      },
+      "fixture_result_summary": {
+        "compared_pixels": 65536,
+        "deterministic_by_output_id": true,
+        "mismatched_pixels": 0,
+        "raw_override_count": 1,
+        "semantic_extraction_allowed": true,
+        "strategy": "FIXTURE_EXTRACTED"
+      },
+      "input_source": "LEFT_STICK",
+      "map_family_id": "grounded_movements",
+      "map_variant_id": "grounded_movements.dashing.dash_to_run.run_transition.at_edge.tap_jump_on",
+      "map_variant_label": "Grounded Movements / Dashing / Dash to Run / Run Transition (At The Edge)",
+      "notes": [
+        "Candidate inventory is review-only and non-promoting.",
+        "Already promoted semantic source included as current baseline reference only."
+      ],
+      "png_role": "semantic_source",
+      "promoted_source_reference": {
+        "registry_id": "dashing_grounded_movement_dash_to_run_run_transition_at_edge_tap_jump_on_left_stick",
+        "source_id": "ssbu_left_stick_grounded_movement_dashing_dash_to_run_run_transition_at_edge_tap_jump_on_v0"
+      },
+      "promotion_status": "currently_promoted_reference",
+      "resolved_lookup_available": true,
+      "semantic_lookup_policy": "allowed",
+      "source_authority_observed": "AUTHORITATIVE_WORKBOOK"
+    },
+    {
+      "candidate_id": "candidate.grounded_movements.crouching.general.tap_jump_off.v1",
+      "candidate_status": "unreviewed",
+      "context": {
+        "input_family": "MOVEMENT",
+        "source_state": "Crouching",
+        "state_group": "GROUNDED",
+        "tap_jump": "OFF"
+      },
+      "fixture_result_summary": {
+        "compared_pixels": 65536,
+        "deterministic_by_output_id": true,
+        "mismatched_pixels": 0,
+        "raw_override_count": 1,
+        "semantic_extraction_allowed": true,
+        "strategy": "FIXTURE_EXTRACTED"
+      },
+      "input_source": "LEFT_STICK",
+      "map_family_id": "grounded_movements",
+      "map_variant_id": "grounded_movements.crouching.general.tap_jump_off",
+      "map_variant_label": "Grounded Movements / Crouching / General (Tap Jump Off)",
+      "notes": [
+        "Candidate inventory is review-only and non-promoting.",
+        "Already promoted semantic source included as current baseline reference only."
+      ],
+      "png_role": "semantic_source",
+      "promoted_source_reference": {
+        "registry_id": "crouching_grounded_movement_general_tap_jump_off_left_stick",
+        "source_id": "ssbu_left_stick_grounded_movement_crouching_general_tap_jump_off_v0"
+      },
+      "promotion_status": "currently_promoted_reference",
+      "resolved_lookup_available": true,
+      "semantic_lookup_policy": "allowed",
+      "source_authority_observed": "AUTHORITATIVE_WORKBOOK"
+    },
+    {
+      "candidate_id": "candidate.grounded_movements.crouching.general.tap_jump_on.v1",
+      "candidate_status": "unreviewed",
+      "context": {
+        "input_family": "MOVEMENT",
+        "source_state": "Crouching",
+        "state_group": "GROUNDED",
+        "tap_jump": "ON"
+      },
+      "fixture_result_summary": {
+        "compared_pixels": 65536,
+        "deterministic_by_output_id": true,
+        "mismatched_pixels": 0,
+        "raw_override_count": 1,
+        "semantic_extraction_allowed": true,
+        "strategy": "FIXTURE_EXTRACTED"
+      },
+      "input_source": "LEFT_STICK",
+      "map_family_id": "grounded_movements",
+      "map_variant_id": "grounded_movements.crouching.general.tap_jump_on",
+      "map_variant_label": "Grounded Movements / Crouching / General",
+      "notes": [
+        "Candidate inventory is review-only and non-promoting.",
+        "Already promoted semantic source included as current baseline reference only."
+      ],
+      "png_role": "semantic_source",
+      "promoted_source_reference": {
+        "registry_id": "crouching_grounded_movement_general_tap_jump_on_left_stick",
+        "source_id": "ssbu_left_stick_grounded_movement_crouching_general_tap_jump_on_v0"
+      },
+      "promotion_status": "currently_promoted_reference",
+      "resolved_lookup_available": true,
+      "semantic_lookup_policy": "allowed",
+      "source_authority_observed": "AUTHORITATIVE_WORKBOOK"
+    },
+    {
+      "candidate_id": "candidate.aerial_movements.general.tap_jump_off.v1",
+      "candidate_status": "unreviewed",
+      "context": {
+        "input_family": "MOVEMENT",
+        "source_state": "Airborne",
+        "state_group": "AIRBORNE",
+        "tap_jump": "OFF"
+      },
+      "fixture_result_summary": {
+        "compared_pixels": 65536,
+        "deterministic_by_output_id": true,
+        "mismatched_pixels": 0,
+        "raw_override_count": 1,
+        "semantic_extraction_allowed": true,
+        "strategy": "FIXTURE_EXTRACTED"
+      },
+      "input_source": "LEFT_STICK",
+      "map_family_id": "aerial_movements",
+      "map_variant_id": "aerial_movements.general.tap_jump_off",
+      "map_variant_label": "Aerial Movements / General (Tap Jump Off)",
+      "notes": [
+        "Candidate inventory is review-only and non-promoting.",
+        "Already promoted semantic source included as current baseline reference only."
+      ],
+      "png_role": "semantic_source",
+      "promoted_source_reference": {
+        "registry_id": "aerial_movement_general_tap_jump_off_left_stick",
+        "source_id": "ssbu_left_stick_aerial_movement_general_tap_jump_off_v0"
+      },
+      "promotion_status": "currently_promoted_reference",
+      "resolved_lookup_available": true,
+      "semantic_lookup_policy": "allowed",
+      "source_authority_observed": "AUTHORITATIVE_WORKBOOK"
+    },
+    {
+      "candidate_id": "candidate.aerial_movements.general.tap_jump_on.v1",
+      "candidate_status": "unreviewed",
+      "context": {
+        "input_family": "MOVEMENT",
+        "source_state": "Airborne",
+        "state_group": "AIRBORNE",
+        "tap_jump": "ON"
+      },
+      "fixture_result_summary": {
+        "compared_pixels": 65536,
+        "deterministic_by_output_id": true,
+        "mismatched_pixels": 0,
+        "raw_override_count": 1,
+        "semantic_extraction_allowed": true,
+        "strategy": "FIXTURE_EXTRACTED"
+      },
+      "input_source": "LEFT_STICK",
+      "map_family_id": "aerial_movements",
+      "map_variant_id": "aerial_movements.general.tap_jump_on",
+      "map_variant_label": "Aerial Movements / General",
+      "notes": [
+        "Candidate inventory is review-only and non-promoting.",
+        "Already promoted semantic source included as current baseline reference only."
+      ],
+      "png_role": "semantic_source",
+      "promoted_source_reference": {
+        "registry_id": "aerial_movement_general_tap_jump_on_left_stick",
+        "source_id": "ssbu_left_stick_aerial_movement_general_tap_jump_on_v0"
+      },
+      "promotion_status": "currently_promoted_reference",
+      "resolved_lookup_available": true,
+      "semantic_lookup_policy": "allowed",
+      "source_authority_observed": "AUTHORITATIVE_WORKBOOK"
+    },
+    {
+      "candidate_id": "candidate.aerial_movements.airborne.run_off_first_4f.v1",
+      "candidate_status": "unreviewed",
+      "context": {
+        "air_context": "RUN_OFF_FIRST_4F",
+        "input_family": "MOVEMENT",
+        "source_state": "Airborne",
+        "state_group": "AIRBORNE"
+      },
+      "fixture_result_summary": {
+        "compared_pixels": 65536,
+        "deterministic_by_output_id": true,
+        "mismatched_pixels": 0,
+        "raw_override_count": 1,
+        "semantic_extraction_allowed": true,
+        "strategy": "FIXTURE_EXTRACTED"
+      },
+      "input_source": "LEFT_STICK",
+      "map_family_id": "aerial_movements",
+      "map_variant_id": "aerial_movements.airborne.run_off_first_4f",
+      "map_variant_label": "Airborne / 3 - Run Off First 4F",
+      "notes": [
+        "Candidate inventory is review-only and non-promoting.",
+        "Already promoted semantic source included as current baseline reference only."
+      ],
+      "png_role": "semantic_source",
+      "promoted_source_reference": {
+        "registry_id": "aerial_movement_airborne_run_off_first_4f_left_stick",
+        "source_id": "ssbu_left_stick_aerial_movement_airborne_run_off_first_4f_v0"
+      },
+      "promotion_status": "currently_promoted_reference",
+      "resolved_lookup_available": true,
+      "semantic_lookup_policy": "allowed",
+      "source_authority_observed": "AUTHORITATIVE_WORKBOOK"
+    },
+    {
+      "candidate_id": "candidate.grounded_attacks.standing.neutral.v1",
+      "candidate_status": "unreviewed",
+      "context": {
+        "input_family": "ATTACK",
+        "source_state": "Standing",
+        "state_group": "GROUNDED"
+      },
+      "fixture_result_summary": {
+        "compared_pixels": 65536,
+        "deterministic_by_output_id": true,
+        "mismatched_pixels": 0,
+        "raw_override_count": 1,
+        "semantic_extraction_allowed": true,
+        "strategy": "FIXTURE_EXTRACTED"
+      },
+      "input_source": "LEFT_STICK",
+      "map_family_id": "grounded_attacks",
+      "map_variant_id": "grounded_attacks.standing.neutral",
+      "map_variant_label": "Grounded Attacks / Standing / Neutral",
+      "notes": [
+        "Candidate inventory is review-only and non-promoting.",
+        "Already promoted semantic source included as current baseline reference only."
+      ],
+      "png_role": "semantic_source",
+      "promoted_source_reference": {
+        "membership_id": "no_smash_grounded_attacks_standing_neutral_left_stick.excluded_smash_output_ids.v1",
+        "registry_id": "no_smash_grounded_attacks_standing_neutral_left_stick",
+        "source_id": "ssbu_left_stick_grounded_attack_standing_neutral_smash_outcomes_v0"
+      },
+      "promotion_status": "currently_promoted_reference",
+      "resolved_lookup_available": true,
+      "semantic_lookup_policy": "allowed",
+      "source_authority_observed": "AUTHORITATIVE_WORKBOOK"
+    },
+    {
+      "candidate_id": "candidate.grounded_attacks.standing.forward.v1",
+      "candidate_status": "unreviewed",
+      "context": {
+        "facing": "RIGHT",
+        "input_family": "ATTACK",
+        "source_state": "Standing",
+        "state_group": "GROUNDED"
+      },
+      "fixture_result_summary": {
+        "compared_pixels": 65536,
+        "deterministic_by_output_id": true,
+        "mismatched_pixels": 0,
+        "raw_override_count": 1,
+        "semantic_extraction_allowed": true,
+        "strategy": "FIXTURE_EXTRACTED"
+      },
+      "input_source": "LEFT_STICK",
+      "map_family_id": "grounded_attacks",
+      "map_variant_id": "grounded_attacks.standing.forward",
+      "map_variant_label": "Grounded Attacks / Standing / Forward",
+      "notes": [
+        "Candidate inventory is review-only and non-promoting.",
+        "Already promoted semantic source included as current baseline reference only."
+      ],
+      "png_role": "semantic_source",
+      "promoted_source_reference": {
+        "registry_id": "grounded_attacks_standing_forward_left_stick",
+        "source_id": "ssbu_left_stick_grounded_attack_standing_forward_outcomes_v0"
+      },
+      "promotion_status": "currently_promoted_reference",
+      "resolved_lookup_available": true,
+      "semantic_lookup_policy": "allowed",
+      "source_authority_observed": "AUTHORITATIVE_WORKBOOK"
+    },
+    {
+      "candidate_id": "candidate.special_action_selection.standing.frame_one.v1",
+      "candidate_status": "unreviewed",
+      "context": {
+        "input_family": "SPECIAL",
+        "source_state": "Standing",
+        "special_input_frame": 1,
+        "state_group": "GROUNDED"
+      },
+      "input_source": "LEFT_STICK",
+      "map_family_id": "special_action_selection",
+      "map_variant_id": "special_action_selection.standing.frame_one",
+      "map_variant_label": "Standing / Frame one",
+      "notes": [
+        "Candidate inventory is review-only and non-promoting.",
+        "Already promoted semantic source included as current baseline reference only."
+      ],
+      "promoted_source_reference": {
+        "registry_id": "special_action_selection_standing_frame_one_left_stick",
+        "source_id": "ssbu_left_stick_special_action_selection_standing_frame_one_v1"
+      },
+      "promotion_status": "currently_promoted_reference",
+      "resolved_lookup_available": true,
+      "source_authority_observed": "OWNER_APPROVED_RULE"
+    },
+    {
+      "candidate_id": "candidate.special_action_selection.crouching.frame_one.v1",
+      "candidate_status": "unreviewed",
+      "context": {
+        "input_family": "SPECIAL",
+        "source_state": "Crouching",
+        "special_input_frame": 1,
+        "state_group": "GROUNDED"
+      },
+      "input_source": "LEFT_STICK",
+      "map_family_id": "special_action_selection",
+      "map_variant_id": "special_action_selection.crouching.frame_one",
+      "map_variant_label": "Crouching / Frame one",
+      "notes": [
+        "Candidate inventory is review-only and non-promoting.",
+        "Already promoted semantic source included as current baseline reference only."
+      ],
+      "promoted_source_reference": {
+        "registry_id": "special_action_selection_crouching_frame_one_left_stick",
+        "source_id": "ssbu_left_stick_special_action_selection_crouching_frame_one_v1"
+      },
+      "promotion_status": "currently_promoted_reference",
+      "resolved_lookup_available": true,
+      "source_authority_observed": "OWNER_APPROVED_RULE"
+    },
+    {
+      "candidate_id": "candidate.special_action_selection.airborne.frame_one.v1",
+      "candidate_status": "unreviewed",
+      "context": {
+        "input_family": "SPECIAL",
+        "source_state": "Airborne",
+        "special_input_frame": 1,
+        "state_group": "AIRBORNE"
+      },
+      "input_source": "LEFT_STICK",
+      "map_family_id": "special_action_selection",
+      "map_variant_id": "special_action_selection.airborne.frame_one",
+      "map_variant_label": "Airborne / Frame one",
+      "notes": [
+        "Candidate inventory is review-only and non-promoting.",
+        "Already promoted semantic source included as current baseline reference only."
+      ],
+      "promoted_source_reference": {
+        "registry_id": "special_action_selection_airborne_frame_one_left_stick",
+        "source_id": "ssbu_left_stick_special_action_selection_airborne_frame_one_v1"
+      },
+      "promotion_status": "currently_promoted_reference",
+      "resolved_lookup_available": true,
+      "source_authority_observed": "OWNER_APPROVED_RULE"
+    }
+  ]
+}

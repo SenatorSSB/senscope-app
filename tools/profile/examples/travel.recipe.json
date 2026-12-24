@@ -1,0 +1,27 @@
+{
+  "modifiers": [
+    {
+      "name":"Travel",
+      "stick":"leftStick",
+      "offsets":{
+        "9":{"solve":{
+          "goals":[
+            {"map":"grounded_movements.standing.ground.tap_jump_off","outcome":"Walk"},
+            {"map":"grounded_attacks.standing.neutral","outcome":"U-Tilt"},
+            {"map":"special_action_selection.standing.frame_one","outcome":"Up-B"}
+          ],
+          "rank":{"metric":"x","order":"max"}
+        }},
+        "3":{"solve":{
+          "goals":[
+            {"map":"grounded_movements.standing.ground.tap_jump_off","outcome":"Walk"},
+            {"map":"grounded_attacks.standing.neutral","outcome":"D-Tilt"},
+            {"map":"special_action_selection.standing.frame_one","outcome":"Down-B"}
+          ],
+          "rank":{"metric":"x","order":"max"}
+        }}
+      }
+    }
+  ],
+  "buttons":{"LT5":{"modifier":"Travel"}}
+}

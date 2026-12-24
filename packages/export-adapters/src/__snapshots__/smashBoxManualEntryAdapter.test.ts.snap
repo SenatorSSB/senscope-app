@@ -1,0 +1,135 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`smashBoxManualEntryAdapter > preserves the matching-dataset guide and report byte baseline 1`] = `
+[
+  {
+    "artifactId": "smash-box-manual-entry-guide",
+    "content": "# Smash Box Manual-Entry Guide
+
+Profile: smash-box-test-profile
+Dataset: test-left-stick
+
+## Scope
+
+This guide does not generate a Smash Box Designer import file.
+Smash Box Designer is closed source and its export files are encrypted.
+Use this guide for manual entry and validation only.
+
+## Smash Box Designer model notes
+
+- Default/cardinal values are absolute raw coordinates in [0,255].
+- Modifier values are uint8 offset magnitudes in [0,255].
+- Modifier arithmetic is center-relative, not cardinal-relative.
+- Overflow/underflow wraps as uint8.
+- SOCD resolves direction buttons before Designer field arithmetic.
+- Mode replaces default/cardinal direction values, center values, linear modifier values, multitilt modifier values, and C-stick values.
+- Mode can produce non-center neutral through Mode X/Y Center.
+- C-stick/right-stick neutral is fixed at (128,128); active directions add or subtract configured axis amounts from neutral.
+- Automatic realization of Designer fields is not implemented in P3-A4.
+
+Core formulas:
+
+\`\`\`text
+Left + X modifier:  x = uint8(XCenter - ModX)
+Right + X modifier: x = uint8(XCenter + ModX)
+Up + Y modifier:    y = uint8(YCenter + ModYUp)
+Down + Y modifier:  y = uint8(YCenter - ModYDown)
+\`\`\`
+
+Flipper example:
+
+\`\`\`text
+XCenter = 128
+TiltX = 197
+Right + TiltX => uint8(128 + 197) = 69
+Left + TiltX  => uint8(128 - 197) = 187
+\`\`\`
+
+These outputs are both 59 pixels from center. This adapter records the arithmetic context only; it does not validate skid-turnaround or no-backdash behavior.
+
+## Desired output table
+
+| Modifier | Direction | Raw X | Raw Y | Output ID | Effective X | Effective Y | Angle | Magnitude | Manual realization note |
+| --- | --- | ---: | ---: | --- | ---: | ---: | ---: | ---: | --- |
+| Main modifier | 5 - Neutral | 130 | 128 | left_stick:neutral-shift | 2 | 0 | 0 | 2 | Manual validation required; may require Mode center shift or other target-specific setup. |
+| Main modifier | 6 - Right | 200 | 128 | left_stick:right | 90 | 0 | 0 | 90 | Desired output only; manually derive Designer fields. |
+| Main modifier | 8 - Up | 128 | 200 | left_stick:up | 0 | 90 | 90 | 90 | Desired output only; manually derive Designer fields. |
+
+## Modifier details
+
+### Main modifier (modifier-1)
+
+- 5 - Neutral: raw (130, 128); output left_stick:neutral-shift; effective (2, 0); angle 0; magnitude 2; scalar metrics capped_l2_output_magnitude=2; Manual validation required; may require Mode center shift or other target-specific setup.
+- 6 - Right: raw (200, 128); output left_stick:right; effective (90, 0); angle 0; magnitude 90; scalar metrics capped_l2_output_magnitude=90; Desired output only; manually derive Designer fields.
+- 8 - Up: raw (128, 200); output left_stick:up; effective (0, 90); angle 90; magnitude 90; scalar metrics capped_l2_output_magnitude=90; Desired output only; manually derive Designer fields.
+
+
+## Target diagnostics
+
+- WARNING smash_box_file_export_out_of_scope: Smash Box Designer is closed source and its export files are encrypted; Senscope does not generate Smash Box Designer import files.
+- INFO manual_entry_required: This artifact is for manual entry and target-side validation in Smash Box Designer.
+- WARNING target_realization_not_attempted: P3-A4 does not solve Smash Box Designer X/Y/Tilt/Mode fields from desired Senscope outputs.
+- WARNING non_center_neutral_requires_manual_validation: Non-center neutral may require Mode center shift or other target-specific manual setup in Smash Box Designer. (modifier modifier-1, direction 5, raw (130, 128))
+
+## Next manual step
+
+Use the desired raw outputs and model notes to manually derive or enter equivalent Smash Box Designer fields. Senscope has not solved the Smash Box X/Y/Tilt/Mode parameterization for this profile.
+
+Manual realization required. Realization solver not implemented.
+",
+    "filename": "smash-box-test-profile.smash-box-manual-entry.md",
+    "label": "Smash Box manual-entry guide",
+    "mimeType": "text/markdown",
+  },
+]
+`;
+
+exports[`smashBoxManualEntryAdapter > preserves the matching-dataset guide and report byte baseline 2`] = `
+{
+  "adapterId": "smash-box-manual-entry",
+  "adapterLabel": "Smash Box manual-entry guide",
+  "diagnostics": [
+    {
+      "category": "target_capability",
+      "code": "smash_box_file_export_out_of_scope",
+      "message": "Smash Box Designer is closed source and its export files are encrypted; Senscope does not generate Smash Box Designer import files.",
+      "severity": "warning",
+    },
+    {
+      "category": "preview_notice",
+      "code": "manual_entry_required",
+      "message": "This artifact is for manual entry and target-side validation in Smash Box Designer.",
+      "severity": "info",
+    },
+    {
+      "category": "target_constraint",
+      "code": "target_realization_not_attempted",
+      "message": "P3-A4 does not solve Smash Box Designer X/Y/Tilt/Mode fields from desired Senscope outputs.",
+      "severity": "warning",
+    },
+    {
+      "category": "target_constraint",
+      "code": "non_center_neutral_requires_manual_validation",
+      "directionKey": 5,
+      "message": "Non-center neutral may require Mode center shift or other target-specific manual setup in Smash Box Designer.",
+      "modifierId": "modifier-1",
+      "rawCoord": {
+        "raw_x": 130,
+        "raw_y": 128,
+      },
+      "severity": "warning",
+    },
+  ],
+  "readiness": "ready_with_warnings",
+  "supportedCapabilities": [
+    "preview_only",
+    "single_modifier",
+    "multi_modifier",
+    "full_9_way",
+    "neutral_output",
+    "non_center_neutral",
+    "dataset_effective_preview",
+  ],
+  "unsupportedCapabilities": [],
+}
+`;

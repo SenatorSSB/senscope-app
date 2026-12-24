@@ -1,0 +1,5 @@
+Senscope for Linux
+
+Install desktop Google Chrome first. Extract the archive into your home folder. Open the Senscope executable. Choose Run if asked. Keep the small Senscope window open.
+If your file manager does not run programs, open a terminal in the extracted folder and enter ./Senscope
+If your desktop has no Zenity, KDialog or xmessage, use ./Senscope --serve-only and open the printed address in Chrome. Keep the terminal open. Press Ctrl+C to quit.

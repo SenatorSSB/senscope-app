@@ -1,0 +1,6 @@
+Senscope for Mac
+Apple silicon and Intel Macs use the same app.
+
+Install desktop Google Chrome first. Extract the ZIP. Open Senscope.app. Keep the small Senscope window open while you work.
+This beta has no Developer ID signature or Apple notarization. If macOS blocks the launcher, you can run the editor from source in Chrome without changing your security settings.
+https://github.com/SenatorSSB/senscope-app#run-from-source

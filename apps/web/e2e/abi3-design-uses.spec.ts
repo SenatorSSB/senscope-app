@@ -1,0 +1,96 @@
+import { expect,test } from "@playwright/test";
+import { readFile } from "node:fs/promises";
+
+test("Designer edits every rule using a modifier until a rule gets its own copy", async ({page}) => {
+  await page.setViewportSize({width:1600,height:950});
+  await page.goto("/");
+  await page.getByRole("button",{name:/^(New profile|Create a profile offline)$/}).click();
+  await page.getByLabel("Profile name",{exact:true}).fill("Stick rule uses");
+  await page.getByRole("button",{name:"Create profile",exact:true}).click();
+  await page.getByRole("link",{name:"Controller",exact:true}).click();
+  await page.getByRole("button",{name:"Advanced authoring",exact:true}).click();
+  await page.getByText("Native authoring source",{exact:true}).click();
+  const field = page.getByRole("textbox",{name:"ABI3 source",exact:true});
+  const source = JSON.parse(await field.inputValue());
+  source.assets.Fixed = [[128,128]];
+  source.gates.dpad = "original:RF13";
+  source.dpad = {routeToDpad:true,bypassLeftStick:true,suppressLeftStickDigital:true};
+  source.assets.Mixed = Array.from({length:9},(_,i) => [128+i,100]);
+  source.effects.push(
+    ...["RF6","RF7"].map((id,i)=>({target:"leftStick",priority:i,asset:"Fixed",when:"original:"+id,xSource:"neutralX",ySource:"neutralY",modifiers:[]})),
+    {target:"leftStick",priority:4,asset:"Fixed",when:"original:RF13",xSource:"neutralX",ySource:"neutralY",modifiers:[]},
+    {target:"rightStick",priority:3,asset:"Mixed",when:"original:RF3",xSource:"lsX",ySource:"rsY",
+      requireAxes:["lsHorizontal","rsVertical"],neutralAxes:["rsHorizontal"],modifiers:[]},
+    {target:"rightStick",priority:5,asset:"Mixed",when:"original:RF4",xSource:"rsX",ySource:"rsY",modifiers:[]},
+  );
+  await field.fill(JSON.stringify(source));
+  await page.getByRole("button",{name:"Apply source"}).click();
+  await expect(page.getByRole("button",{name:"Apply source"})).toBeDisabled();
+  await page.getByRole("link",{name:"Design",exact:true}).click();
+  const maps = page.getByRole("group",{name:"Select modifier",exact:true});
+  await maps.getByRole("button",{name:"Mixed",exact:true}).click();
+  const figure = page.getByRole("group",{name:"Raw controller space",exact:true});
+  await expect(figure).toBeVisible();
+  await page.evaluate(() => window.scrollTo(0,0));
+  const mapBox = await figure.boundingBox();
+  const slots = await page.getByRole("group",{name:"Input direction"}).boundingBox();
+  expect(slots!.y + slots!.height).toBeLessThan(mapBox!.y);
+  expect(mapBox!.y + mapBox!.height).toBeLessThan(950);
+  await expect(page.getByRole("checkbox",{name:/Edit all .* uses together/})).toHaveCount(0);
+  await expect(page.getByRole("button",{name:/^Direction tools/})).toBeVisible();
+  await page.getByRole("button",{name:"5 - Neutral",exact:true}).click();
+  await page.getByLabel("X offset",{exact:true}).fill("9");
+  await page.getByLabel("Y offset",{exact:true}).fill("21");
+  await page.getByRole("button",{name:"Apply to Mixed · 5",exact:true}).click();
+  await page.getByRole("button",{name:/^Button assignments/}).click();
+  const uses = page.getByRole("region",{name:"Stick rule uses"});
+  await expect(uses.getByText("Must be centered · Right stick X")).toBeVisible();
+  await expect(uses.getByText("Condition · RF3 held")).toBeVisible();
+  await expect(uses.getByText("left-stick X / right-stick Y")).toBeVisible();
+  await maps.getByRole("button",{name:"Fixed",exact:true}).click();
+  await expect(page.getByRole("group",{name:"Input direction"})).toHaveCount(0);
+  const x = page.getByLabel("X offset",{exact:true});
+  await x.fill("2");
+  await page.getByLabel("Y offset",{exact:true}).fill("12");
+  const both = page.getByRole("button",{name:"Apply to Fixed",exact:true});
+  await expect(uses.getByRole("button",{name:/^Use a copy for/})).toHaveCount(2);
+  await expect(uses.getByText(/D-pad assignment on RF13 keeps its own centered output/)).toBeVisible();
+  await expect(both).toBeEnabled();
+  await both.click();
+  await uses.getByRole("button",{name:"Use a copy for left stick · Override 2"}).click();
+  await expect(page.getByRole("heading",{name:"Mod1 · Fixed output"})).toBeVisible();
+  await x.fill("43");
+  await page.getByLabel("Y offset",{exact:true}).fill("17");
+  await page.getByRole("button",{name:"Apply to Mod1",exact:true}).click();
+  await page.getByRole("button",{name:"Save locally",exact:true}).click();
+  await expect(page.locator(".ide-page-head [role=status]")).toHaveText("Saved locally");
+  await page.getByRole("link",{name:"File / Share"}).click();
+  const downloaded = page.waitForEvent("download");
+  await page.getByRole("button",{name:"Export project backup"}).click();
+  const bytes = await readFile((await (await downloaded).path())!);
+  const saved = JSON.parse(JSON.parse(bytes.toString()).native_source_text);
+  expect(saved.assets.Mixed[4]).toEqual([137,149]);
+  expect(saved.effects.filter((row:{asset:string})=>row.asset==="Mixed")).toHaveLength(2);
+  expect(saved.assets.Fixed).toEqual([[130,140]]);
+  const dpadAsset = saved.effects.find((row:{target:string;priority:number})=>row.target==="leftStick" && row.priority===4).asset;
+  expect(saved.assets[dpadAsset]).toEqual([[128,128]]);
+  const separated = saved.effects.find((row:{target:string;priority:number})=>row.target==="leftStick" && row.priority===1).asset;
+  expect(saved.assets[separated]).toEqual([[171,145]]);
+  expect(saved.modifiers).toEqual(source.modifiers);
+  await page.getByLabel("Choose file",{exact:true}).setInputFiles({name:"reopened.json",mimeType:"application/json",buffer:bytes});
+  await page.getByRole("button",{name:"Open inspected project"}).click();
+  await page.getByRole("link",{name:"Controller",exact:true}).click();
+  await page.getByRole("button",{name:"Inputs",exact:true}).click();
+  await page.getByRole("group",{name:/plate buttons$/}).getByRole("button",{name:/^RF13 .*D-pad/}).click();
+  const dpadTile = page.getByRole("button",{name:"Left stick → D-pad",exact:true});
+  await expect(dpadTile).toBeEnabled();
+  await expect(dpadTile).toHaveAttribute("aria-pressed","true");
+  await page.getByRole("link",{name:"Review",exact:true}).click();
+  const plate = page.getByRole("group",{name:"Press or release a button",exact:true});
+  const report = page.getByRole("region",{name:"Controller output"});
+  await plate.getByRole("button",{name:"RF6",exact:true}).click();
+  await expect(report.getByRole("row",{name:/Left stick.*2.*12/})).toBeVisible();
+  await plate.getByRole("button",{name:"RF6",exact:true}).click();
+  await plate.getByRole("button",{name:"RF7",exact:true}).click();
+  await expect(report.getByRole("row",{name:/Left stick.*43.*17/})).toBeVisible();
+});

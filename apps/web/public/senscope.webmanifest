@@ -1,0 +1,17 @@
+{
+  "id": "./",
+  "name": "Senscope",
+  "short_name": "Senscope",
+  "start_url": "./",
+  "scope": "./",
+  "theme_color": "#101316",
+  "background_color": "#101316",
+  "display": "standalone",
+  "icons": [
+    {
+      "src": "./senscope-icon.svg",
+      "sizes": "192x192 512x512 any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

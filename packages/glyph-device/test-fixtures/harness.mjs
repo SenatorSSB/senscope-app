@@ -1,0 +1,24 @@
+import { readFileSync } from 'node:fs';
+import { createHash } from 'node:crypto';
+import { ByteTransport } from '../src/transport.js';
+import { makeInternalSession } from '../src/session.js';
+const fixtureBytes=readFileSync(new URL('./read-client.json',import.meta.url));
+if(createHash('sha256').update(fixtureBytes).digest('hex')!=='33883cd0cd05adea18b6fc54fb09296e6773d5839611ace75a60c84f51f64037')throw Error('Synthetic read fixture identity mismatch');
+export const oracle=JSON.parse(fixtureBytes);
+export const raw=hex=>Uint8Array.from(Buffer.from(hex,'hex'));
+export const flush=async()=>{for(let i=0;i<50;++i)await Promise.resolve();};
+export function deferred(){let resolve,reject;const promise=new Promise((yes,no)=>{resolve=yes;reject=no;});void promise.catch(()=>{});return {promise,resolve,reject};}
+export function watch(promise){const result={done:false,value:undefined,error:undefined};void promise.then(value=>{result.done=true;result.value=value;},error=>{result.done=true;result.error=error;});return result;}
+export class Clock {time=0;serial=0;timers=new Map();now=()=>this.time;setTimeout=(callback,ms)=>{const id=++this.serial;this.timers.set(id,{at:this.time+ms,callback});return id;};clearTimeout=id=>this.timers.delete(id);async advance(ms){const end=this.time+ms;while(true){const next=[...this.timers].filter(([,t])=>t.at<=end).sort((a,b)=>a[1].at-b[1].at)[0];if(!next)break;this.time=next[1].at;this.timers.delete(next[0]);next[1].callback();await flush();}this.time=end;await flush();}}
+export function fixture(name='count-1',options={}){
+ const model=oracle.sessions[name],steps=structuredClone(model.steps),clock=new Clock(),pageLease={holder:undefined},events=[],writes=[],streams=[];let index=0,allocations=0,controller,onIdle,onRaw;
+ const port={readable:null,writable:null,opened:false,getInfo:()=>({usbVendorId:0x2e8a,usbProductId:0x1092}),async open(value){events.push(['open',value]);if(options.open)await options.open();port.opened=true;port.readable=new ReadableStream({start:c=>{controller=c;},cancel:()=>{events.push(['cancel']);return options.cancel?.();}});port.writable=new WritableStream({write:frame=>{const at=index++,step=steps[at];writes.push(frame.slice());events.push(['write',at]);if(!step)throw Error('Unexpected extra request');if(Buffer.from(frame).toString('hex')!==step.request_hex)throw Error('Request differs from independent source oracle at'+at);const replacement=options.variants?.[at],response=raw(replacement?oracle.variants[replacement].step.response_hex:step.response_hex);if(options.respond)options.respond({at,step,response,push:chunk=>controller.enqueue(chunk.slice())});else controller.enqueue(response);return options.write?.(at);},abort:()=>{events.push(['abort']);return options.abort?.();}});streams.push(port.readable,port.writable);},async setSignals(value){events.push(['signals',value]);if(options.signals)await options.signals();},async close(){events.push(['close']);if(port.readable?.locked||port.writable?.locked)throw Error('Port closed while locked');if(options.close)await options.close();port.opened=false;port.readable=null;port.writable=null;}};
+ const listeners=new Set(),serial={getPorts:async()=>[port],requestPort:async()=>port,addEventListener:(_,listener)=>listeners.add(listener),removeEventListener:(_,listener)=>listeners.delete(listener)};
+ const locks={held:undefined,calls:0,async request(_,__,callback){++locks.calls;if(locks.held)return callback(null);const holder={};locks.held=holder;try{return await callback(holder);}finally{if(locks.held===holder)locks.held=undefined;}}};
+ const env={secure:true,policyAllowed:true,serial,locks,clock,pageLease},transport=new ByteTransport(()=>env,chunk=>onIdle(chunk),event=>{options.raw?.(event);onRaw(event);});
+ const internal=makeInternalSession(transport,()=>{const supplied=options.tokens?.[allocations];const value=supplied===undefined?BigInt(steps[allocations]?.token??'0'):supplied;++allocations;return value;},()=>`2026-10-27T00:00:${String(clock.time%60).padStart(2,'0')}.000Z`);onIdle=internal.acceptIdle;onRaw=internal.acceptRaw;
+ return {api:internal.api,transport,env,clock,port,events,writes,streams,listeners,steps,pageLease,locks,push:chunk=>controller.enqueue(chunk.slice()),end:()=>controller.close(),failRead:cause=>controller.error(cause),get index(){return index;},get allocations(){return allocations;}};
+}
+export async function ready(f){await f.api.connect();await f.api.getRuntimeIdentity();await f.api.getProfileStoreStatus();}
+export async function listed(f){await ready(f);return await f.api.listAllProfiles();}
+export async function close(f){await f.api.disconnect();await flush();if(f.pageLease.holder!==undefined||f.clock.timers.size||f.listeners.size||f.streams.some(s=>s.locked))throw Error('Fake resource ownership leaked');}

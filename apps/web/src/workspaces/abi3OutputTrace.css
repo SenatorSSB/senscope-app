@@ -1,0 +1,28 @@
+.abi3-scenario .scenario-heading {
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  flex-wrap:wrap;
+  gap:.5rem;
+  margin-bottom:.4rem;
+}
+.abi3-scenario .scenario-heading h2 { margin:0; }
+.abi3-scenario .abi3-output-trace {
+  margin-top:.75rem;
+  min-width:0;
+  padding:.65rem;
+  border:1px solid var(--edge);
+  border-radius:.6rem;
+  background:var(--field);
+}
+.abi3-output-trace .ide-actions {gap:.3rem; margin:.2rem 0;}
+.abi3-output-trace button {font-size:.83rem; padding:.3rem .46rem; min-height:2rem;}
+.abi3-output-trace button span {opacity:.72; margin-right:.16rem; font-variant-numeric:tabular-nums;}
+.abi3-output-trace .scenario-table-scroll {margin-top:.6rem; max-height:18rem; overflow:auto;}
+.abi3-output-trace table {font-size:.86rem;}
+.abi3-output-trace table tr[data-winner] {background:var(--selected);}
+.abi3-output-trace table tr[data-winner] strong {color:var(--accent);}
+.abi3-output-trace table th {white-space:nowrap;}
+.abi3-output-trace table caption {font-size:.88rem;}
+.abi3-output-trace table td {min-width:5rem;}
+.abi3-output-trace p {margin:.3rem 0;}

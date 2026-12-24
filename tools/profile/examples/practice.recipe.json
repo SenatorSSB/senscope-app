@@ -1,0 +1,24 @@
+{
+  "axisPolicies": {"lsHorizontal": "last"},
+  "modifiers": [
+    {"name": "Mode", "stick": "leftStick", "offsets": {"4": [-50, 0], "6": [50, 0]}},
+    {"name": "X1", "stick": "leftStick", "offsets": {"4": [-40, 0], "6": [40, 0]}},
+    {"name": "MX1", "stick": "leftStick", "offsets": {"4": [-20, 0], "6": [20, 0]}}
+  ],
+  "buttons": {
+    "RF8": {"modifier": "Mode"},
+    "LT4": {"modifier": "X1"},
+    "LT5": {"modifier": "X1"},
+    "RF5": {"digital": ["buttonA"]}
+  },
+  "layers": [
+    {"name": "Thumb X", "hold": ["LT3"], "buttons": {"RF1": {"digital": ["buttonX"]}}}
+  ],
+  "combinations": [
+    {"require": ["Mode", "X1"], "output": "MX1"}
+  ],
+  "rules": [
+    {"stick": "both", "holds": [["RF9"]], "offset": [0, 0]},
+    {"stick": "leftStick", "holds": [["RF5"]], "offset": [0, 77]}
+  ]
+}

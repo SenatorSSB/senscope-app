@@ -1,0 +1,85 @@
+/* One visual hierarchy for optional reports in the IDE and technical workbench. */
+:where(.ide, main) details:not(.design-modifier-actions,.ide-row-options) > summary {
+  cursor:pointer; line-height:1.45; overflow-wrap:anywhere;
+}
+:where(.ide, main) details:not(.design-modifier-actions,.ide-row-options) > summary::marker {color:var(--secondary);}
+:where(.ide, main) details:not(.design-modifier-actions,.ide-row-options) > summary:hover {color:var(--accent);}
+.ide :is(.controller-inspector,.controller-object-list,.ide-feature-copy,.ide-panel,.abi3-scenario,.ide-glyph) details:not(.design-modifier-actions,.ide-row-options,.ide-panel) {
+  min-width:0; border:1px solid var(--edge); border-radius:.45rem; margin-block:.6rem; padding:.55rem .7rem;
+}
+.ide :is(.controller-inspector,.controller-object-list,.ide-feature-copy,.ide-panel,.abi3-scenario) details[open]:not(.design-modifier-actions) > summary {
+  border-bottom:1px solid var(--edge); padding-bottom:.5rem; margin-bottom:.65rem; color:var(--ink);
+}
+.inspection-record,.inspection-index,.inspection-scroll,.inspection-section {min-width:0; max-width:100%; overflow-wrap:anywhere;}
+.inspection-section {margin-block:1rem; border-top:1px solid var(--edge); padding-top:.7rem;}
+.inspection-section > :is(h3,h4,p):first-child {margin-top:0;}
+.inspection-toolbar,.inspection-index > div,.inspection-tags {display:flex; align-items:center; gap:.35rem; flex-wrap:wrap;}
+.inspection-toolbar,.inspection-index {margin-block:.65rem;}
+.inspection-index > div {max-height:10.5rem; overflow:auto; padding:.3rem; align-items:stretch;}
+.inspection-index button small {display:block; font-size:.78rem; font-weight:400;}
+.inspection-toolbar input,.inspection-index > input {width:100%; max-width:24rem; min-width:0; flex:1 1 11rem;}
+.inspection-toolbar button,.inspection-index button {min-height:2rem; padding:.35rem .65rem; font:inherit; font-size:.86rem; font-weight:600; cursor:pointer; border:1px solid var(--edge); border-radius:.35rem; background:var(--raised); color:var(--ink);}
+.inspection-toolbar button[aria-pressed=true],.inspection-index button[aria-pressed=true] {background:var(--selected); color:var(--accent); border-color:currentColor;}
+.inspection-scroll {overflow:auto; max-height:26rem; scrollbar-gutter:stable;}
+.inspection-scroll table {border-collapse:separate; border-spacing:0; width:100%; text-align:start; font-variant-numeric:tabular-nums;}
+.inspection-scroll table :is(th,td) {padding:.45rem .55rem; border-bottom:1px solid var(--edge); text-align:start; vertical-align:top; overflow-wrap:anywhere;}
+.inspection-scroll thead th {position:sticky; top:0; background:var(--surface); color:var(--secondary); font-size:.82rem; z-index:1;}
+.inspection-record table {table-layout:fixed; font-size:.84rem;}
+.inspection-record pre {max-height:24rem; white-space:pre-wrap; overflow:auto; overflow-wrap:anywhere;}
+.inspection-tags span {display:inline-block; padding:.15rem .4rem; border-radius:.3rem; background:var(--raised); font-size:.83rem;}
+.inspection-facts {margin:.5rem 0;}
+.inspection-facts > div {display:grid; grid-template-columns:minmax(0,1fr) minmax(0,2fr); gap:.5rem; align-items:baseline; padding:.35rem 0; border-bottom:1px solid var(--edge);}
+.inspection-facts dt {font-size:.82rem; color:var(--secondary);}
+.inspection-facts dd {margin:0; overflow-wrap:anywhere;}
+.inspection-labels {display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,17rem),1fr)); gap:.55rem; margin-block:.45rem;}
+.inspection-labels > * {min-width:0;}
+.inspection-index button,.abi3-signal-select {overflow-wrap:anywhere; min-width:0; max-width:100%;}
+.abi3-signal-select > * {min-width:0;}
+.abi3-advanced-grid :is(input,textarea,select,fieldset), .abi3-controller-secondary > fieldset {max-width:100%; min-width:0;}
+.abi3-advanced-grid :is(fieldset,details) {overflow-wrap:anywhere;}
+.abi3-advanced-grid select[multiple] {min-height:6rem;}
+.abi3-advanced-grid :is(th,td) input {width:5rem;}
+.abi3-advanced-grid table {display:block; overflow-x:auto;}
+.abi3-effect-priorities small {display:block; color:var(--secondary);}
+.abi3-effect-priorities td:last-child {width:5.7rem;}
+.abi3-effect-priorities tr[data-related=true] strong {color:var(--accent);}
+.ide-apply-preview .inspection-scroll table {min-width:25rem;}
+.ide-apply-preview .inspection-scroll table:has(th:nth-child(3)):not(:has(caption)) {min-width:36rem; table-layout:fixed;}
+.inspection-scroll .abi3-rule-table caption,.inspection-scroll caption {font-weight:650; text-align:left; padding-block:.45rem;}
+.ide .controller-conditional-input .inspection-section :is(button,input) {max-width:100%;}
+.ide .controller-inspector .inspection-scroll :is(th,td) {padding:.4rem;}
+.design-req .inspection-facts {font-size:.84rem;}
+.assignment-semantic-chip-list.inspection-scroll {max-height:10rem;}
+.inspection-record code {white-space:pre-wrap; overflow-wrap:anywhere;}
+.inspection-report[hidden],.dataset-provenance-boundary-group[hidden] {display:none;}
+.inspection-report .manual-special-list {max-height:24rem; overflow:auto; grid-template-columns:repeat(auto-fit,minmax(min(100%,19rem),1fr)); gap:.65rem;}
+.inspection-report .manual-special-list > li {display:flex; flex-direction:column; gap:.3rem; padding:.7rem; border:1px solid var(--edge); border-radius:.4rem; overflow-wrap:anywhere; background:var(--rail);}
+.inspection-report .manual-special-list > li strong {font-size:.95rem; color:var(--accent);}
+.dataset-provenance-boundary-list.inspection-scroll {list-style:none; padding-left:0;}
+.dataset-provenance-boundary-list.inspection-scroll li,
+.inspection-section .explanation-notes li {padding:.45rem .25rem; border-bottom:1px solid var(--edge); overflow-wrap:anywhere;}
+.advanced-workspace .semantic-matrix {max-height:34rem; overflow:auto;}
+.advanced-workspace .semantic-row-details {color:var(--secondary); font-size:.8rem; overflow-wrap:anywhere;}
+.inspection-labels .abi3-signal-field:has([aria-expanded=true]) {grid-column:1/-1;}
+.inspection-labels .abi3-signal-field {min-width:0;}
+.inspection-record pre:focus-visible {outline:2px solid var(--focus); outline-offset:-2px;}
+.inspection-scroll:focus-visible {outline:2px solid var(--focus); outline-offset:-2px;}
+.abi3-stick-effects .inspection-scroll {max-height:32rem;}
+.abi3-stick-effects .inspection-scroll table {min-width:34rem;}
+.ide .abi3-stick-effects .inspection-tags {margin-top:.35rem; font-size:.8rem; color:var(--secondary);}
+.ide .abi3-stick-effects .inspection-tags span {font-weight:500; color:var(--ink);}
+.ide .inspection-tags span {max-width:100%; overflow-wrap:anywhere;}
+
+@media (min-width: 1091px) {
+  .abi3-visual-controller > .controller-object-list[data-fits-screen] {position:sticky; top:12px;}
+}
+.abi3-held-behavior .inspection-section > h4 {margin:0 0 .45rem;}
+.abi3-held-behavior .inspection-index {margin:.45rem 0;}
+.abi3-held-behavior .inspection-index > div {max-height:12rem;}
+.abi3-held-behavior .inspection-index button {font-size:.82rem; padding:.25rem .45rem;}
+.simplified-source-backed-details-content .inspection-scroll {max-height:14rem; padding-left:1.2rem;}
+.target-generator-report-panel .inspection-index > div {max-height:15rem;}
+.target-generator-report-panel .inspection-report {min-width:0;}
+.target-preset-preview .inspection-scroll {font-size:.85rem;}
+.target-preset-preview td small {display:block;}
+.inspection-record textarea[readonly] {display:block; width:100%; min-width:0; max-width:100%; font: .82rem/1.5 ui-monospace, monospace; overflow-wrap:anywhere;}

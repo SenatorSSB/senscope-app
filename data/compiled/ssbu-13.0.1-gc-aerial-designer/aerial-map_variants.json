@@ -1,0 +1,68 @@
+{
+  "dataset_id": "ssbu-13.0.1-gc-left-stick",
+  "input_source": "LEFT_STICK",
+  "map_variants": [
+    {
+      "context": {
+        "air_context": "ESTABLISHED_FALL",
+        "attack_button": "A",
+        "controller_transport": "GAMECUBE_ADAPTER",
+        "facing": "EITHER",
+        "fighter": "Mario",
+        "free_to_act": true,
+        "game": "Super Smash Bros. Ultimate",
+        "game_version": "13.0.1",
+        "input_family": "ATTACK",
+        "input_frame": 1,
+        "input_source": "LEFT_STICK",
+        "previous_frame": {
+          "attack_button": "UP",
+          "stick": "CENTERED"
+        },
+        "state_group": "AIRBORNE",
+        "tested_frame": {
+          "attack_button": "NEW_PRESS",
+          "stick": "FRESH_DIRECTION"
+        }
+      },
+      "dataset_id": "ssbu-13.0.1-gc-left-stick",
+      "input_source": "LEFT_STICK",
+      "label": "Mario / Established fall / Frame one",
+      "map_family_id": "aerial_attack_selection",
+      "map_variant_id": "aerial_attack_selection.mario.established_fall_frame_one",
+      "png_paths": [],
+      "source_authority": "OWNER_APPROVED_RULE"
+    },
+    {
+      "context": {
+        "air_context": "ESTABLISHED_FALL",
+        "attack_button": "A",
+        "controller_transport": "GAMECUBE_ADAPTER",
+        "facing": "EITHER",
+        "fighter": "Richter",
+        "free_to_act": true,
+        "game": "Super Smash Bros. Ultimate",
+        "game_version": "13.0.1",
+        "input_family": "ATTACK",
+        "input_frame": 1,
+        "input_source": "LEFT_STICK",
+        "previous_frame": {
+          "attack_button": "UP",
+          "stick": "CENTERED"
+        },
+        "state_group": "AIRBORNE",
+        "tested_frame": {
+          "attack_button": "NEW_PRESS",
+          "stick": "FRESH_DIRECTION"
+        }
+      },
+      "dataset_id": "ssbu-13.0.1-gc-left-stick",
+      "input_source": "LEFT_STICK",
+      "label": "Richter / Established fall / Frame one",
+      "map_family_id": "aerial_attack_selection",
+      "map_variant_id": "aerial_attack_selection.richter.established_fall_frame_one",
+      "png_paths": [],
+      "source_authority": "OWNER_APPROVED_RULE"
+    }
+  ]
+}

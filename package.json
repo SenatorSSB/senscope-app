@@ -1,0 +1,42 @@
+{
+  "name": "senscope",
+  "private": true,
+  "type": "module",
+  "packageManager": "npm@10.8.2",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "profile": "node tools/profile/cli.mjs",
+    "test:profile": "node --test tools/profile/*.test.mjs",
+    "build:web": "npm run build -w @senscope/web",
+    "handbook:capture": "playwright test -c playwright.handbook.config.ts",
+    "handbook:review": "node tools/handbook/check.mjs --review",
+    "check:handbook": "node tools/handbook/check.mjs",
+    "test:web:production": "playwright test",
+    "report:web-assets": "node tools/release/report_web_assets.mjs",
+    "check:membership-checksums": "node tools/release/check_membership_checksums.mjs",
+    "check:source-inventory": "python3 tools/dataset-compiler/check_source_inventory_freshness.py",
+    "check:glyph-offline": "node tools/glyph-offline/clean-archive.mjs",
+    "check:glyph-offline:runtime": "node tools/glyph-offline/check.mjs",
+    "dev:web": "npm run dev -w @senscope/web",
+    "test:domain": "vitest run packages/domain/src",
+    "test:python": "python3 -m pytest tools/dataset-compiler/tests",
+    "test:web": "npm run check:handbook && npm run test -w @senscope/web",
+    "typecheck": "tsc --build",
+    "typecheck:web": "npm run typecheck -w @senscope/web",
+    "check:ultimate-parameters": "python3 -B tools/research/ultimate/check_parameters.py",
+    "test:release-tools": "node --test tools/release/*.test.mjs",
+    "test": "vitest run packages/glyph-protocol/src packages/glyph-device/src packages/domain/src packages/modifier-assets/src packages/glyph-native/src packages/glyph-project/src packages/dataset/src packages/dataset/tests packages/controller-targets/src packages/realization-solvers/src packages/solver/src packages/export-adapters/src packages/target-generators/src && node --test packages/glyph-native/test/abi3-corpus.mjs && npm run test:profile && npm run test:release-tools && npm run test:web",
+    "preflight:web": "npm run check:membership-checksums && npm run build:web && npm run report:web-assets && npm run test:web:production",
+    "ci": "npm run check:ultimate-parameters && npm run typecheck && npm test && npm run check:glyph-offline && python3 -m pytest tools/dataset-compiler/tests/test_semantic_audit_check.py tools/dataset-compiler/tests/test_shield.py && npm run preflight:web"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "4.13.0",
+    "@playwright/test": "^1.62.1",
+    "esbuild": "^0.27.7",
+    "typescript": "^5.8.3",
+    "vitest": "^3.1.4"
+  }
+}

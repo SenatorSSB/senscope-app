@@ -1,0 +1,57 @@
+.abi3-quick-design, .abi3-independent-choice {
+  display: grid;
+  gap: .75rem;
+  padding: .8rem;
+  border-radius: .55rem;
+  border: 1px solid var(--border, #53676b);
+  min-width: 0;
+}
+.abi3-coordinate-grid {
+  display: grid;
+  grid-template-columns: minmax(3rem, auto) repeat(2, minmax(4rem, 1fr));
+  align-items: center;
+  font-variant-numeric: tabular-nums;
+  gap: .28rem .6rem;
+}
+.abi3-coordinate-grid > div {display: contents}
+.abi3-coordinate-grid input {width:100%; min-width:0; padding-block:.24rem}
+.abi3-capacity > summary strong {color:var(--warning, #ebaf76)}
+.abi3-capacity meter {width:clamp(2rem,7vw,6rem); vertical-align:middle; margin-right:.4em}
+.abi3-capacity table {font-variant-numeric:tabular-nums}
+.abi3-capacity .ide-actions {gap:.4rem; flex-wrap:wrap}
+.abi3-capacity p {margin-block:.65rem}
+.abi3-held-modifier .ide-actions {gap:.5rem; flex-wrap:wrap}
+.abi3-held-modifier small {line-height:1.45; overflow-wrap:anywhere}
+.abi3-held-modifier .abi3-assignment-warning {color:var(--warning,#ebaf76)}
+.abi3-check-inline {display:grid; gap:.55rem; margin-block:.8rem}
+.abi3-check-inline .ide-actions {flex-wrap:wrap; gap:.4rem}
+@media(max-width:680px){.abi3-capacity meter {display:none}}
+.abi3-output-settings {margin-bottom:1.1rem; max-width:52rem}
+.abi3-output-settings p {margin-block:.3rem}
+.abi3-output-settings .controller-check, .abi3-trigger-strength label {display:flex; align-items:center; gap:.65rem}
+.abi3-trigger-strength {gap:.75rem; align-items:center; flex-wrap:wrap}
+.abi3-trigger-strength input {
+  width:5.5rem;
+  padding:.55rem .65rem;
+  font:inherit;
+  font-variant-numeric:tabular-nums;
+  background:var(--field);
+  color:var(--ink);
+  border:1px solid var(--control-edge);
+  border-radius:.35rem;
+}
+
+.abi3-assignment-warning { display:flex; flex-wrap:wrap; gap:.35rem; align-items:center; }
+.ide .abi3-assignment-warning button, .ide .abi3-slot-list td button {
+  font-size:.8rem;
+  padding:.25rem .4rem;
+  min-height:1.75rem;
+  background:var(--raised);
+  color:var(--ink);
+  border:1px solid var(--control-edge);
+  text-align:start;
+  overflow-wrap:anywhere;
+}
+.abi3-capacity .abi3-slot-list th[scope="row"] { position:static; }
+.abi3-capacity .abi3-slot-list td button { margin:.12rem; }
+.abi3-slots-heading { margin-top:1.15rem; scroll-margin-block:1.5rem; }

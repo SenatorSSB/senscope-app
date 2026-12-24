@@ -1,0 +1,523 @@
+{
+  "dataset_id": "ssbu-13.0.1-gc-left-stick",
+  "semantic_fixture_results": [
+    {
+      "compared_pixels": 65536,
+      "deterministic_by_output_id": true,
+      "map_variant_id": "grounded_movements.standing.ground.tap_jump_off",
+      "mismatched_pixels": 0,
+      "notes": [
+        "Deterministic by output_id after explicit raw overrides."
+      ],
+      "png_path": "IO Stick Maps/IO Stick Maps/Grounded Movements/Maps/Without Restrictor Gate/Standing/1 - Ground (Tap Jump Off).png",
+      "png_role": "semantic_source",
+      "raw_override_count": 1,
+      "semantic_extraction_allowed": true,
+      "strategy": "FIXTURE_EXTRACTED"
+    },
+    {
+      "compared_pixels": 65536,
+      "deterministic_by_output_id": true,
+      "map_variant_id": "grounded_movements.standing.platform.tap_jump_off",
+      "mismatched_pixels": 0,
+      "notes": [
+        "Deterministic by output_id after explicit raw overrides."
+      ],
+      "png_path": "IO Stick Maps/IO Stick Maps/Grounded Movements/Maps/Without Restrictor Gate/Standing/2 - Platform (Tap Jump Off).png",
+      "png_role": "semantic_source",
+      "raw_override_count": 1,
+      "semantic_extraction_allowed": true,
+      "strategy": "FIXTURE_EXTRACTED"
+    },
+    {
+      "compared_pixels": 65536,
+      "deterministic_by_output_id": true,
+      "map_variant_id": "grounded_movements.standing.teeter.tap_jump_off",
+      "mismatched_pixels": 0,
+      "notes": [
+        "Deterministic by output_id after explicit raw overrides."
+      ],
+      "png_path": "IO Stick Maps/IO Stick Maps/Grounded Movements/Maps/Without Restrictor Gate/Standing/3 - Teeter (Tap Jump Off).png",
+      "png_role": "semantic_source",
+      "raw_override_count": 1,
+      "semantic_extraction_allowed": true,
+      "strategy": "FIXTURE_EXTRACTED"
+    },
+    {
+      "compared_pixels": 65536,
+      "deterministic_by_output_id": true,
+      "map_variant_id": "grounded_movements.standing.ground.tap_jump_on",
+      "mismatched_pixels": 0,
+      "notes": [
+        "Deterministic by output_id after explicit raw overrides."
+      ],
+      "png_path": "IO Stick Maps/IO Stick Maps/Grounded Movements/Maps/Without Restrictor Gate/Standing/4 - Ground.png",
+      "png_role": "semantic_source",
+      "raw_override_count": 1,
+      "semantic_extraction_allowed": true,
+      "strategy": "FIXTURE_EXTRACTED"
+    },
+    {
+      "compared_pixels": 65536,
+      "deterministic_by_output_id": true,
+      "map_variant_id": "grounded_movements.standing.platform.tap_jump_on",
+      "mismatched_pixels": 0,
+      "notes": [
+        "Deterministic by output_id after explicit raw overrides."
+      ],
+      "png_path": "IO Stick Maps/IO Stick Maps/Grounded Movements/Maps/Without Restrictor Gate/Standing/5 - Platform.png",
+      "png_role": "semantic_source",
+      "raw_override_count": 1,
+      "semantic_extraction_allowed": true,
+      "strategy": "FIXTURE_EXTRACTED"
+    },
+    {
+      "compared_pixels": 65536,
+      "deterministic_by_output_id": true,
+      "map_variant_id": "grounded_movements.standing.teeter.tap_jump_on",
+      "mismatched_pixels": 0,
+      "notes": [
+        "Deterministic by output_id after explicit raw overrides."
+      ],
+      "png_path": "IO Stick Maps/IO Stick Maps/Grounded Movements/Maps/Without Restrictor Gate/Standing/6 - Teeter.png",
+      "png_role": "semantic_source",
+      "raw_override_count": 1,
+      "semantic_extraction_allowed": true,
+      "strategy": "FIXTURE_EXTRACTED"
+    },
+    {
+      "compared_pixels": 65536,
+      "deterministic_by_output_id": true,
+      "map_variant_id": "grounded_movements.walking.ground.tap_jump_off",
+      "mismatched_pixels": 0,
+      "notes": [
+        "Deterministic by output_id after explicit raw overrides."
+      ],
+      "png_path": "IO Stick Maps/IO Stick Maps/Grounded Movements/Maps/Without Restrictor Gate/Walking/1 - Ground (Tap Jump Off).png",
+      "png_role": "semantic_source",
+      "raw_override_count": 1,
+      "semantic_extraction_allowed": true,
+      "strategy": "FIXTURE_EXTRACTED"
+    },
+    {
+      "compared_pixels": 65536,
+      "deterministic_by_output_id": true,
+      "map_variant_id": "grounded_movements.walking.platform.tap_jump_off",
+      "mismatched_pixels": 0,
+      "notes": [
+        "Deterministic by output_id after explicit raw overrides."
+      ],
+      "png_path": "IO Stick Maps/IO Stick Maps/Grounded Movements/Maps/Without Restrictor Gate/Walking/2 - Platform (Tap Jump Off).png",
+      "png_role": "semantic_source",
+      "raw_override_count": 1,
+      "semantic_extraction_allowed": true,
+      "strategy": "FIXTURE_EXTRACTED"
+    },
+    {
+      "compared_pixels": 65536,
+      "deterministic_by_output_id": true,
+      "map_variant_id": "grounded_movements.walking.ground.tap_jump_on",
+      "mismatched_pixels": 0,
+      "notes": [
+        "Deterministic by output_id after explicit raw overrides."
+      ],
+      "png_path": "IO Stick Maps/IO Stick Maps/Grounded Movements/Maps/Without Restrictor Gate/Walking/3 - Ground.png",
+      "png_role": "semantic_source",
+      "raw_override_count": 1,
+      "semantic_extraction_allowed": true,
+      "strategy": "FIXTURE_EXTRACTED"
+    },
+    {
+      "compared_pixels": 65536,
+      "deterministic_by_output_id": true,
+      "map_variant_id": "grounded_movements.walking.ground.at_edge.tap_jump_on",
+      "mismatched_pixels": 0,
+      "notes": [
+        "Deterministic by output_id after explicit raw overrides."
+      ],
+      "png_path": "IO Stick Maps/IO Stick Maps/Grounded Movements/Maps/Without Restrictor Gate/Walking/4 - Ground - At The Edge.png",
+      "png_role": "semantic_source",
+      "raw_override_count": 1,
+      "semantic_extraction_allowed": true,
+      "strategy": "FIXTURE_EXTRACTED"
+    },
+    {
+      "compared_pixels": 65536,
+      "deterministic_by_output_id": true,
+      "map_variant_id": "grounded_movements.walking.platform.tap_jump_on",
+      "mismatched_pixels": 0,
+      "notes": [
+        "Deterministic by output_id after explicit raw overrides."
+      ],
+      "png_path": "IO Stick Maps/IO Stick Maps/Grounded Movements/Maps/Without Restrictor Gate/Walking/5 - Platform.png",
+      "png_role": "semantic_source",
+      "raw_override_count": 1,
+      "semantic_extraction_allowed": true,
+      "strategy": "FIXTURE_EXTRACTED"
+    },
+    {
+      "compared_pixels": 65536,
+      "deterministic_by_output_id": true,
+      "map_variant_id": "grounded_movements.walking.platform.at_edge.tap_jump_on",
+      "mismatched_pixels": 0,
+      "notes": [
+        "Deterministic by output_id after explicit raw overrides."
+      ],
+      "png_path": "IO Stick Maps/IO Stick Maps/Grounded Movements/Maps/Without Restrictor Gate/Walking/6 - Platform - At The Edge.png",
+      "png_role": "semantic_source",
+      "raw_override_count": 1,
+      "semantic_extraction_allowed": true,
+      "strategy": "FIXTURE_EXTRACTED"
+    },
+    {
+      "compared_pixels": 65536,
+      "deterministic_by_output_id": true,
+      "map_variant_id": "grounded_movements.running.general.tap_jump_off",
+      "mismatched_pixels": 0,
+      "notes": [
+        "Deterministic by output_id after explicit raw overrides."
+      ],
+      "png_path": "IO Stick Maps/IO Stick Maps/Grounded Movements/Maps/Without Restrictor Gate/Running/1 - General (Tap Jump Off).png",
+      "png_role": "semantic_source",
+      "raw_override_count": 1,
+      "semantic_extraction_allowed": true,
+      "strategy": "FIXTURE_EXTRACTED"
+    },
+    {
+      "compared_pixels": 65536,
+      "deterministic_by_output_id": true,
+      "map_variant_id": "grounded_movements.running.general.tap_jump_on",
+      "mismatched_pixels": 0,
+      "notes": [
+        "Deterministic by output_id after explicit raw overrides."
+      ],
+      "png_path": "IO Stick Maps/IO Stick Maps/Grounded Movements/Maps/Without Restrictor Gate/Running/2 - General.png",
+      "png_role": "semantic_source",
+      "raw_override_count": 1,
+      "semantic_extraction_allowed": true,
+      "strategy": "FIXTURE_EXTRACTED"
+    },
+    {
+      "compared_pixels": 65536,
+      "deterministic_by_output_id": true,
+      "map_variant_id": "grounded_movements.running.general.at_edge.tap_jump_on",
+      "mismatched_pixels": 0,
+      "notes": [
+        "Deterministic by output_id after explicit raw overrides."
+      ],
+      "png_path": "IO Stick Maps/IO Stick Maps/Grounded Movements/Maps/Without Restrictor Gate/Running/3 - General (At the Edge).png",
+      "png_role": "semantic_source",
+      "raw_override_count": 1,
+      "semantic_extraction_allowed": true,
+      "strategy": "FIXTURE_EXTRACTED"
+    },
+    {
+      "compared_pixels": 65536,
+      "deterministic_by_output_id": true,
+      "map_variant_id": "grounded_movements.dashing.dash.f15.tap_jump_off",
+      "mismatched_pixels": 0,
+      "notes": [
+        "Deterministic by output_id after explicit raw overrides."
+      ],
+      "png_path": "IO Stick Maps/IO Stick Maps/Grounded Movements/Maps/Without Restrictor Gate/Dashing/Dash/1 - F15 (Tap Jump Off).png",
+      "png_role": "semantic_source",
+      "raw_override_count": 1,
+      "semantic_extraction_allowed": true,
+      "strategy": "FIXTURE_EXTRACTED"
+    },
+    {
+      "compared_pixels": 65536,
+      "deterministic_by_output_id": true,
+      "map_variant_id": "grounded_movements.dashing.dash.f16_onward.tap_jump_off",
+      "mismatched_pixels": 0,
+      "notes": [
+        "Deterministic by output_id after explicit raw overrides."
+      ],
+      "png_path": "IO Stick Maps/IO Stick Maps/Grounded Movements/Maps/Without Restrictor Gate/Dashing/Dash/2 - F16 Onward (No Tap Jump).png",
+      "png_role": "semantic_source",
+      "raw_override_count": 1,
+      "semantic_extraction_allowed": true,
+      "strategy": "FIXTURE_EXTRACTED"
+    },
+    {
+      "compared_pixels": 65536,
+      "deterministic_by_output_id": true,
+      "map_variant_id": "grounded_movements.dashing.dash.f15.tap_jump_on",
+      "mismatched_pixels": 0,
+      "notes": [
+        "Deterministic by output_id after explicit raw overrides."
+      ],
+      "png_path": "IO Stick Maps/IO Stick Maps/Grounded Movements/Maps/Without Restrictor Gate/Dashing/Dash/3 - F15.png",
+      "png_role": "semantic_source",
+      "raw_override_count": 1,
+      "semantic_extraction_allowed": true,
+      "strategy": "FIXTURE_EXTRACTED"
+    },
+    {
+      "compared_pixels": 65536,
+      "deterministic_by_output_id": true,
+      "map_variant_id": "grounded_movements.dashing.dash.f15.at_edge.tap_jump_on",
+      "mismatched_pixels": 0,
+      "notes": [
+        "Deterministic by output_id after explicit raw overrides."
+      ],
+      "png_path": "IO Stick Maps/IO Stick Maps/Grounded Movements/Maps/Without Restrictor Gate/Dashing/Dash/4 - F15 (At The Edge).png",
+      "png_role": "semantic_source",
+      "raw_override_count": 1,
+      "semantic_extraction_allowed": true,
+      "strategy": "FIXTURE_EXTRACTED"
+    },
+    {
+      "compared_pixels": 65536,
+      "deterministic_by_output_id": true,
+      "map_variant_id": "grounded_movements.dashing.dash.f16_onward.tap_jump_on",
+      "mismatched_pixels": 0,
+      "notes": [
+        "Deterministic by output_id after explicit raw overrides."
+      ],
+      "png_path": "IO Stick Maps/IO Stick Maps/Grounded Movements/Maps/Without Restrictor Gate/Dashing/Dash/5 - F16 Onward.png",
+      "png_role": "semantic_source",
+      "raw_override_count": 1,
+      "semantic_extraction_allowed": true,
+      "strategy": "FIXTURE_EXTRACTED"
+    },
+    {
+      "compared_pixels": 65536,
+      "deterministic_by_output_id": true,
+      "map_variant_id": "grounded_movements.dashing.dash.f16_onward.at_edge.tap_jump_on",
+      "mismatched_pixels": 0,
+      "notes": [
+        "Deterministic by output_id after explicit raw overrides."
+      ],
+      "png_path": "IO Stick Maps/IO Stick Maps/Grounded Movements/Maps/Without Restrictor Gate/Dashing/Dash/6 - F16 Onward (At The Edge).png",
+      "png_role": "semantic_source",
+      "raw_override_count": 1,
+      "semantic_extraction_allowed": true,
+      "strategy": "FIXTURE_EXTRACTED"
+    },
+    {
+      "compared_pixels": 65536,
+      "deterministic_by_output_id": true,
+      "map_variant_id": "grounded_movements.dashing.dash_to_run.f2_to_f6.tap_jump_off",
+      "mismatched_pixels": 0,
+      "notes": [
+        "Deterministic by output_id after explicit raw overrides."
+      ],
+      "png_path": "IO Stick Maps/IO Stick Maps/Grounded Movements/Maps/Without Restrictor Gate/Dashing/Dash to Run/1 - F2 to F6 (Tap Jump Off).png",
+      "png_role": "semantic_source",
+      "raw_override_count": 1,
+      "semantic_extraction_allowed": true,
+      "strategy": "FIXTURE_EXTRACTED"
+    },
+    {
+      "compared_pixels": 65536,
+      "deterministic_by_output_id": true,
+      "map_variant_id": "grounded_movements.dashing.dash_to_run.f7_to_run_transition_1.tap_jump_off",
+      "mismatched_pixels": 0,
+      "notes": [
+        "Deterministic by output_id after explicit raw overrides."
+      ],
+      "png_path": "IO Stick Maps/IO Stick Maps/Grounded Movements/Maps/Without Restrictor Gate/Dashing/Dash to Run/2 - F7 to Run Transition-1 (Tap Jump Off).png",
+      "png_role": "semantic_source",
+      "raw_override_count": 1,
+      "semantic_extraction_allowed": true,
+      "strategy": "FIXTURE_EXTRACTED"
+    },
+    {
+      "compared_pixels": 65536,
+      "deterministic_by_output_id": true,
+      "map_variant_id": "grounded_movements.dashing.dash_to_run.run_transition.tap_jump_off",
+      "mismatched_pixels": 0,
+      "notes": [
+        "Deterministic by output_id after explicit raw overrides."
+      ],
+      "png_path": "IO Stick Maps/IO Stick Maps/Grounded Movements/Maps/Without Restrictor Gate/Dashing/Dash to Run/3 - Run Transition (Tap Jump Off).png",
+      "png_role": "semantic_source",
+      "raw_override_count": 1,
+      "semantic_extraction_allowed": true,
+      "strategy": "FIXTURE_EXTRACTED"
+    },
+    {
+      "compared_pixels": 65536,
+      "deterministic_by_output_id": true,
+      "map_variant_id": "grounded_movements.dashing.dash_to_run.f2_to_f6.tap_jump_on",
+      "mismatched_pixels": 0,
+      "notes": [
+        "Deterministic by output_id after explicit raw overrides."
+      ],
+      "png_path": "IO Stick Maps/IO Stick Maps/Grounded Movements/Maps/Without Restrictor Gate/Dashing/Dash to Run/4 - F2 to F6.png",
+      "png_role": "semantic_source",
+      "raw_override_count": 1,
+      "semantic_extraction_allowed": true,
+      "strategy": "FIXTURE_EXTRACTED"
+    },
+    {
+      "compared_pixels": 65536,
+      "deterministic_by_output_id": true,
+      "map_variant_id": "grounded_movements.dashing.dash_to_run.f2_to_f6.at_edge.tap_jump_on",
+      "mismatched_pixels": 0,
+      "notes": [
+        "Deterministic by output_id after explicit raw overrides."
+      ],
+      "png_path": "IO Stick Maps/IO Stick Maps/Grounded Movements/Maps/Without Restrictor Gate/Dashing/Dash to Run/5 - F2 to F6 (At The Edge).png",
+      "png_role": "semantic_source",
+      "raw_override_count": 1,
+      "semantic_extraction_allowed": true,
+      "strategy": "FIXTURE_EXTRACTED"
+    },
+    {
+      "compared_pixels": 65536,
+      "deterministic_by_output_id": true,
+      "map_variant_id": "grounded_movements.dashing.dash_to_run.f7_to_run_transition_1.tap_jump_on",
+      "mismatched_pixels": 0,
+      "notes": [
+        "Deterministic by output_id after explicit raw overrides."
+      ],
+      "png_path": "IO Stick Maps/IO Stick Maps/Grounded Movements/Maps/Without Restrictor Gate/Dashing/Dash to Run/6 - F7 to Run Transition-1.png",
+      "png_role": "semantic_source",
+      "raw_override_count": 1,
+      "semantic_extraction_allowed": true,
+      "strategy": "FIXTURE_EXTRACTED"
+    },
+    {
+      "compared_pixels": 65536,
+      "deterministic_by_output_id": true,
+      "map_variant_id": "grounded_movements.dashing.dash_to_run.f7_to_run_transition_1.at_edge.tap_jump_on",
+      "mismatched_pixels": 0,
+      "notes": [
+        "Deterministic by output_id after explicit raw overrides."
+      ],
+      "png_path": "IO Stick Maps/IO Stick Maps/Grounded Movements/Maps/Without Restrictor Gate/Dashing/Dash to Run/7 - F7 to Run Transition-1 (At The Edge).png",
+      "png_role": "semantic_source",
+      "raw_override_count": 1,
+      "semantic_extraction_allowed": true,
+      "strategy": "FIXTURE_EXTRACTED"
+    },
+    {
+      "compared_pixels": 65536,
+      "deterministic_by_output_id": true,
+      "map_variant_id": "grounded_movements.dashing.dash_to_run.run_transition.tap_jump_on",
+      "mismatched_pixels": 0,
+      "notes": [
+        "Deterministic by output_id after explicit raw overrides."
+      ],
+      "png_path": "IO Stick Maps/IO Stick Maps/Grounded Movements/Maps/Without Restrictor Gate/Dashing/Dash to Run/8 - Run Transition.png",
+      "png_role": "semantic_source",
+      "raw_override_count": 1,
+      "semantic_extraction_allowed": true,
+      "strategy": "FIXTURE_EXTRACTED"
+    },
+    {
+      "compared_pixels": 65536,
+      "deterministic_by_output_id": true,
+      "map_variant_id": "grounded_movements.dashing.dash_to_run.run_transition.at_edge.tap_jump_on",
+      "mismatched_pixels": 0,
+      "notes": [
+        "Deterministic by output_id after explicit raw overrides."
+      ],
+      "png_path": "IO Stick Maps/IO Stick Maps/Grounded Movements/Maps/Without Restrictor Gate/Dashing/Dash to Run/9 - Run Transition (At The Edge).png",
+      "png_role": "semantic_source",
+      "raw_override_count": 1,
+      "semantic_extraction_allowed": true,
+      "strategy": "FIXTURE_EXTRACTED"
+    },
+    {
+      "compared_pixels": 65536,
+      "deterministic_by_output_id": true,
+      "map_variant_id": "grounded_movements.crouching.general.tap_jump_off",
+      "mismatched_pixels": 0,
+      "notes": [
+        "Deterministic by output_id after explicit raw overrides."
+      ],
+      "png_path": "IO Stick Maps/IO Stick Maps/Grounded Movements/Maps/Without Restrictor Gate/Crouching/1 - General (Tap Jump Off).png",
+      "png_role": "semantic_source",
+      "raw_override_count": 1,
+      "semantic_extraction_allowed": true,
+      "strategy": "FIXTURE_EXTRACTED"
+    },
+    {
+      "compared_pixels": 65536,
+      "deterministic_by_output_id": true,
+      "map_variant_id": "grounded_movements.crouching.general.tap_jump_on",
+      "mismatched_pixels": 0,
+      "notes": [
+        "Deterministic by output_id after explicit raw overrides."
+      ],
+      "png_path": "IO Stick Maps/IO Stick Maps/Grounded Movements/Maps/Without Restrictor Gate/Crouching/2 - General.png",
+      "png_role": "semantic_source",
+      "raw_override_count": 1,
+      "semantic_extraction_allowed": true,
+      "strategy": "FIXTURE_EXTRACTED"
+    },
+    {
+      "compared_pixels": 65536,
+      "deterministic_by_output_id": true,
+      "map_variant_id": "aerial_movements.general.tap_jump_off",
+      "mismatched_pixels": 0,
+      "notes": [
+        "Deterministic by output_id after explicit raw overrides."
+      ],
+      "png_path": "IO Stick Maps/IO Stick Maps/Aerial Movements/Maps/Without Restrictor Gate/1 - General (Tap Jump Off).png",
+      "png_role": "semantic_source",
+      "raw_override_count": 1,
+      "semantic_extraction_allowed": true,
+      "strategy": "FIXTURE_EXTRACTED"
+    },
+    {
+      "compared_pixels": 65536,
+      "deterministic_by_output_id": true,
+      "map_variant_id": "aerial_movements.general.tap_jump_on",
+      "mismatched_pixels": 0,
+      "notes": [
+        "Deterministic by output_id after explicit raw overrides."
+      ],
+      "png_path": "IO Stick Maps/IO Stick Maps/Aerial Movements/Maps/Without Restrictor Gate/2 - General.png",
+      "png_role": "semantic_source",
+      "raw_override_count": 1,
+      "semantic_extraction_allowed": true,
+      "strategy": "FIXTURE_EXTRACTED"
+    },
+    {
+      "compared_pixels": 65536,
+      "deterministic_by_output_id": true,
+      "map_variant_id": "aerial_movements.airborne.run_off_first_4f",
+      "mismatched_pixels": 0,
+      "notes": [
+        "Deterministic by output_id after explicit raw overrides."
+      ],
+      "png_path": "IO Stick Maps/IO Stick Maps/Aerial Movements/Maps/Without Restrictor Gate/3 - Run Off First 4F.png",
+      "png_role": "semantic_source",
+      "raw_override_count": 1,
+      "semantic_extraction_allowed": true,
+      "strategy": "FIXTURE_EXTRACTED"
+    },
+    {
+      "compared_pixels": 65536,
+      "deterministic_by_output_id": true,
+      "map_variant_id": "grounded_attacks.standing.neutral",
+      "mismatched_pixels": 0,
+      "notes": [
+        "Deterministic by output_id after explicit raw overrides."
+      ],
+      "png_path": "IO Stick Maps/IO Stick Maps/Grounded Attacks/Maps/Without Restrictor Gate/Standing/5 - Neutral.png",
+      "png_role": "semantic_source",
+      "raw_override_count": 1,
+      "semantic_extraction_allowed": true,
+      "strategy": "FIXTURE_EXTRACTED"
+    },
+    {
+      "compared_pixels": 65536,
+      "deterministic_by_output_id": true,
+      "map_variant_id": "grounded_attacks.standing.forward",
+      "mismatched_pixels": 0,
+      "notes": [
+        "Deterministic by output_id after explicit raw overrides."
+      ],
+      "png_path": "IO Stick Maps/IO Stick Maps/Grounded Attacks/Maps/Without Restrictor Gate/Standing/6 - Forward.png",
+      "png_role": "semantic_source",
+      "raw_override_count": 1,
+      "semantic_extraction_allowed": true,
+      "strategy": "FIXTURE_EXTRACTED"
+    }
+  ]
+}

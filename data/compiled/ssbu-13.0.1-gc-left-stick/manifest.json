@@ -1,0 +1,35 @@
+{
+  "compiler": "senscope dataset compiler",
+  "compiler_version": "m0",
+  "dataset_id": "ssbu-13.0.1-gc-left-stick",
+  "files": [
+    "manifest.json",
+    "source_files.json",
+    "effective_outputs.left_stick.json",
+    "raw_to_effective.left_stick.json",
+    "effective_equivalence.left_stick.json",
+    "derived_metrics.left_stick.json",
+    "fixture_results.json",
+    "rule_legends.json",
+    "map_variants.left_stick.json",
+    "resolved_outcome_lookups.left_stick.json",
+    "semantic_fixture_results.left_stick.json",
+    "semantic_sources.left_stick.json",
+    "semantic_memberships.left_stick.json",
+    "semantic_source_candidates.left_stick.json"
+  ],
+  "input_source": "LEFT_STICK",
+  "source": {
+    "file_count": 184,
+    "root": "data/source",
+    "total_size_bytes": 16045270
+  },
+  "validation": {
+    "derived_metric_count": 61446,
+    "effective_output_count": 10241,
+    "fixture_result_count": 176,
+    "magnitude_mismatch_count": 0,
+    "raw_mapping_count": 65536,
+    "raw_mapping_count_expected": 65536
+  }
+}

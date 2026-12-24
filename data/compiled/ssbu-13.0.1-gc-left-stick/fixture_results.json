@@ -1,0 +1,2821 @@
+{
+  "dataset_id": "ssbu-13.0.1-gc-left-stick",
+  "fixture_results": [
+    {
+      "height": 256,
+      "orientation_samples": {
+        "bottom_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 0
+        },
+        "top_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 255
+        }
+      },
+      "path": "IO Stick Maps/IO Stick Maps/Aerial Movements/Maps/With Restrictor Gate/1 - General (Tap Jump Off).png",
+      "status": "passed",
+      "width": 256
+    },
+    {
+      "height": 256,
+      "orientation_samples": {
+        "bottom_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 0
+        },
+        "top_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 255
+        }
+      },
+      "path": "IO Stick Maps/IO Stick Maps/Aerial Movements/Maps/With Restrictor Gate/2 - General.png",
+      "status": "passed",
+      "width": 256
+    },
+    {
+      "height": 256,
+      "orientation_samples": {
+        "bottom_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 0
+        },
+        "top_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 255
+        }
+      },
+      "path": "IO Stick Maps/IO Stick Maps/Aerial Movements/Maps/With Restrictor Gate/3 - Run Off First 4F.png",
+      "status": "passed",
+      "width": 256
+    },
+    {
+      "height": 256,
+      "orientation_samples": {
+        "bottom_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 0
+        },
+        "top_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 255
+        }
+      },
+      "path": "IO Stick Maps/IO Stick Maps/Aerial Movements/Maps/Without Restrictor Gate/1 - General (Tap Jump Off).png",
+      "status": "passed",
+      "width": 256
+    },
+    {
+      "height": 256,
+      "orientation_samples": {
+        "bottom_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 0
+        },
+        "top_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 255
+        }
+      },
+      "path": "IO Stick Maps/IO Stick Maps/Aerial Movements/Maps/Without Restrictor Gate/2 - General.png",
+      "status": "passed",
+      "width": 256
+    },
+    {
+      "height": 256,
+      "orientation_samples": {
+        "bottom_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 0
+        },
+        "top_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 255
+        }
+      },
+      "path": "IO Stick Maps/IO Stick Maps/Aerial Movements/Maps/Without Restrictor Gate/3 - Run Off First 4F.png",
+      "status": "passed",
+      "width": 256
+    },
+    {
+      "height": 256,
+      "orientation_samples": {
+        "bottom_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 0
+        },
+        "top_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 255
+        }
+      },
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Attacks/Maps/With Restrictor Gate/Crouching (C-Tilt)/C-Stick Tilt.png",
+      "status": "passed",
+      "width": 256
+    },
+    {
+      "height": 256,
+      "orientation_samples": {
+        "bottom_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 0
+        },
+        "top_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 255
+        }
+      },
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Attacks/Maps/With Restrictor Gate/Crouching/1 - Down Back.png",
+      "status": "passed",
+      "width": 256
+    },
+    {
+      "height": 256,
+      "orientation_samples": {
+        "bottom_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 0
+        },
+        "top_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 255
+        }
+      },
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Attacks/Maps/With Restrictor Gate/Crouching/2 - Down.png",
+      "status": "passed",
+      "width": 256
+    },
+    {
+      "height": 256,
+      "orientation_samples": {
+        "bottom_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 0
+        },
+        "top_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 255
+        }
+      },
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Attacks/Maps/With Restrictor Gate/Crouching/3 - Down Forward.png",
+      "status": "passed",
+      "width": 256
+    },
+    {
+      "height": 256,
+      "orientation_samples": {
+        "bottom_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 0
+        },
+        "top_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 255
+        }
+      },
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Attacks/Maps/With Restrictor Gate/Crouching/4 - Back.png",
+      "status": "passed",
+      "width": 256
+    },
+    {
+      "height": 256,
+      "orientation_samples": {
+        "bottom_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 0
+        },
+        "top_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 255
+        }
+      },
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Attacks/Maps/With Restrictor Gate/Crouching/5 - Neutral.png",
+      "status": "passed",
+      "width": 256
+    },
+    {
+      "height": 256,
+      "orientation_samples": {
+        "bottom_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 0
+        },
+        "top_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 255
+        }
+      },
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Attacks/Maps/With Restrictor Gate/Crouching/6 - Forward.png",
+      "status": "passed",
+      "width": 256
+    },
+    {
+      "height": 256,
+      "orientation_samples": {
+        "bottom_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 0
+        },
+        "top_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 255
+        }
+      },
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Attacks/Maps/With Restrictor Gate/Dashing (C-Smash)/After F6\u00b11.png",
+      "status": "passed",
+      "width": 256
+    },
+    {
+      "height": 256,
+      "orientation_samples": {
+        "bottom_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 0
+        },
+        "top_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 255
+        }
+      },
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Attacks/Maps/With Restrictor Gate/Dashing (C-Smash)/F3 to F6\u00b11.png",
+      "status": "passed",
+      "width": 256
+    },
+    {
+      "height": 256,
+      "orientation_samples": {
+        "bottom_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 0
+        },
+        "top_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 255
+        }
+      },
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Attacks/Maps/With Restrictor Gate/Dashing To Run (C-Smash)/After F6\u00b11.png",
+      "status": "passed",
+      "width": 256
+    },
+    {
+      "height": 256,
+      "orientation_samples": {
+        "bottom_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 0
+        },
+        "top_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 255
+        }
+      },
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Attacks/Maps/With Restrictor Gate/Dashing To Run (C-Smash)/F2 to F6\u00b11.png",
+      "status": "passed",
+      "width": 256
+    },
+    {
+      "height": 256,
+      "orientation_samples": {
+        "bottom_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 0
+        },
+        "top_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 255
+        }
+      },
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Attacks/Maps/With Restrictor Gate/Dashing To Run (C-Tilt)/F2+.png",
+      "status": "passed",
+      "width": 256
+    },
+    {
+      "height": 256,
+      "orientation_samples": {
+        "bottom_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 0
+        },
+        "top_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 255
+        }
+      },
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Attacks/Maps/With Restrictor Gate/Dashing To Run/After F6\u00b11.png",
+      "status": "passed",
+      "width": 256
+    },
+    {
+      "height": 256,
+      "orientation_samples": {
+        "bottom_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 0
+        },
+        "top_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 255
+        }
+      },
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Attacks/Maps/With Restrictor Gate/Dashing To Run/F2 to F6\u00b11.png",
+      "status": "passed",
+      "width": 256
+    },
+    {
+      "height": 256,
+      "orientation_samples": {
+        "bottom_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 0
+        },
+        "top_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 255
+        }
+      },
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Attacks/Maps/With Restrictor Gate/Dashing To Run/Up - After F6\u00b11.png",
+      "status": "passed",
+      "width": 256
+    },
+    {
+      "height": 256,
+      "orientation_samples": {
+        "bottom_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 0
+        },
+        "top_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 255
+        }
+      },
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Attacks/Maps/With Restrictor Gate/Dashing To Run/Up - F2 to F6\u00b11.png",
+      "status": "passed",
+      "width": 256
+    },
+    {
+      "height": 256,
+      "orientation_samples": {
+        "bottom_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 0
+        },
+        "top_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 255
+        }
+      },
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Attacks/Maps/With Restrictor Gate/Dashing/After F6\u00b11.png",
+      "status": "passed",
+      "width": 256
+    },
+    {
+      "height": 256,
+      "orientation_samples": {
+        "bottom_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 0
+        },
+        "top_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 255
+        }
+      },
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Attacks/Maps/With Restrictor Gate/Dashing/F3 to F6\u00b11.png",
+      "status": "passed",
+      "width": 256
+    },
+    {
+      "height": 256,
+      "orientation_samples": {
+        "bottom_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 0
+        },
+        "top_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 255
+        }
+      },
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Attacks/Maps/With Restrictor Gate/Dashing/Up - After F6\u00b11.png",
+      "status": "passed",
+      "width": 256
+    },
+    {
+      "height": 256,
+      "orientation_samples": {
+        "bottom_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 0
+        },
+        "top_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 255
+        }
+      },
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Attacks/Maps/With Restrictor Gate/Dashing/Up - F3 to F6\u00b11.png",
+      "status": "passed",
+      "width": 256
+    },
+    {
+      "height": 256,
+      "orientation_samples": {
+        "bottom_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 0
+        },
+        "top_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 255
+        }
+      },
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Attacks/Maps/With Restrictor Gate/Orientation Detection/Orientation Detection.png",
+      "status": "passed",
+      "width": 256
+    },
+    {
+      "height": 256,
+      "orientation_samples": {
+        "bottom_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 0
+        },
+        "top_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 255
+        }
+      },
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Attacks/Maps/With Restrictor Gate/Running (C-Smash)/F2+.png",
+      "status": "passed",
+      "width": 256
+    },
+    {
+      "height": 256,
+      "orientation_samples": {
+        "bottom_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 0
+        },
+        "top_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 255
+        }
+      },
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Attacks/Maps/With Restrictor Gate/Running (C-Tilt)/F2+.png",
+      "status": "passed",
+      "width": 256
+    },
+    {
+      "height": 256,
+      "orientation_samples": {
+        "bottom_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 0
+        },
+        "top_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 255
+        }
+      },
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Attacks/Maps/With Restrictor Gate/Running/F2+.png",
+      "status": "passed",
+      "width": 256
+    },
+    {
+      "height": 256,
+      "orientation_samples": {
+        "bottom_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 0
+        },
+        "top_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 255
+        }
+      },
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Attacks/Maps/With Restrictor Gate/Running/Up - F2+.png",
+      "status": "passed",
+      "width": 256
+    },
+    {
+      "height": 256,
+      "orientation_samples": {
+        "bottom_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 0
+        },
+        "top_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 255
+        }
+      },
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Attacks/Maps/With Restrictor Gate/Standing (C-Smash)/General.png",
+      "status": "passed",
+      "width": 256
+    },
+    {
+      "height": 256,
+      "orientation_samples": {
+        "bottom_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 0
+        },
+        "top_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 255
+        }
+      },
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Attacks/Maps/With Restrictor Gate/Standing (C-Tilt)/General.png",
+      "status": "passed",
+      "width": 256
+    },
+    {
+      "height": 256,
+      "orientation_samples": {
+        "bottom_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 0
+        },
+        "top_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 255
+        }
+      },
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Attacks/Maps/With Restrictor Gate/Standing/1 - Down Back.png",
+      "status": "passed",
+      "width": 256
+    },
+    {
+      "height": 256,
+      "orientation_samples": {
+        "bottom_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 0
+        },
+        "top_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 255
+        }
+      },
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Attacks/Maps/With Restrictor Gate/Standing/2 - Down.png",
+      "status": "passed",
+      "width": 256
+    },
+    {
+      "height": 256,
+      "orientation_samples": {
+        "bottom_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 0
+        },
+        "top_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 255
+        }
+      },
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Attacks/Maps/With Restrictor Gate/Standing/3 - Down Forward.png",
+      "status": "passed",
+      "width": 256
+    },
+    {
+      "height": 256,
+      "orientation_samples": {
+        "bottom_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 0
+        },
+        "top_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 255
+        }
+      },
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Attacks/Maps/With Restrictor Gate/Standing/4 - Back.png",
+      "status": "passed",
+      "width": 256
+    },
+    {
+      "height": 256,
+      "orientation_samples": {
+        "bottom_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 0
+        },
+        "top_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 255
+        }
+      },
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Attacks/Maps/With Restrictor Gate/Standing/5 - Neutral.png",
+      "status": "passed",
+      "width": 256
+    },
+    {
+      "height": 256,
+      "orientation_samples": {
+        "bottom_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 0
+        },
+        "top_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 255
+        }
+      },
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Attacks/Maps/With Restrictor Gate/Standing/6 - Forward.png",
+      "status": "passed",
+      "width": 256
+    },
+    {
+      "height": 256,
+      "orientation_samples": {
+        "bottom_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 0
+        },
+        "top_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 255
+        }
+      },
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Attacks/Maps/With Restrictor Gate/Standing/7 - Up Back.png",
+      "status": "passed",
+      "width": 256
+    },
+    {
+      "height": 256,
+      "orientation_samples": {
+        "bottom_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 0
+        },
+        "top_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 255
+        }
+      },
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Attacks/Maps/With Restrictor Gate/Standing/8 - Up.png",
+      "status": "passed",
+      "width": 256
+    },
+    {
+      "height": 256,
+      "orientation_samples": {
+        "bottom_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 0
+        },
+        "top_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 255
+        }
+      },
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Attacks/Maps/With Restrictor Gate/Standing/9 - Up Forward.png",
+      "status": "passed",
+      "width": 256
+    },
+    {
+      "height": 256,
+      "orientation_samples": {
+        "bottom_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 0
+        },
+        "top_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 255
+        }
+      },
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Attacks/Maps/With Restrictor Gate/Standing/A+B Smash.png",
+      "status": "passed",
+      "width": 256
+    },
+    {
+      "height": 256,
+      "orientation_samples": {
+        "bottom_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 0
+        },
+        "top_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 255
+        }
+      },
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Attacks/Maps/With Restrictor Gate/Standing/Buffered F-Tilt Direction & Angle.png",
+      "status": "passed",
+      "width": 256
+    },
+    {
+      "height": 256,
+      "orientation_samples": {
+        "bottom_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 0
+        },
+        "top_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 255
+        }
+      },
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Attacks/Maps/With Restrictor Gate/Standing/F-Smash Angle.png",
+      "status": "passed",
+      "width": 256
+    },
+    {
+      "height": 256,
+      "orientation_samples": {
+        "bottom_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 0
+        },
+        "top_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 255
+        }
+      },
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Attacks/Maps/Without Restrictor Gate/Crouching (C-Stick)/General.png",
+      "status": "passed",
+      "width": 256
+    },
+    {
+      "height": 256,
+      "orientation_samples": {
+        "bottom_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 0
+        },
+        "top_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 255
+        }
+      },
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Attacks/Maps/Without Restrictor Gate/Crouching/1 - Down Back.png",
+      "status": "passed",
+      "width": 256
+    },
+    {
+      "height": 256,
+      "orientation_samples": {
+        "bottom_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 0
+        },
+        "top_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 255
+        }
+      },
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Attacks/Maps/Without Restrictor Gate/Crouching/2 - Down.png",
+      "status": "passed",
+      "width": 256
+    },
+    {
+      "height": 256,
+      "orientation_samples": {
+        "bottom_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 0
+        },
+        "top_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 255
+        }
+      },
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Attacks/Maps/Without Restrictor Gate/Crouching/3 - Down Forward.png",
+      "status": "passed",
+      "width": 256
+    },
+    {
+      "height": 256,
+      "orientation_samples": {
+        "bottom_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 0
+        },
+        "top_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 255
+        }
+      },
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Attacks/Maps/Without Restrictor Gate/Crouching/4 - Back.png",
+      "status": "passed",
+      "width": 256
+    },
+    {
+      "height": 256,
+      "orientation_samples": {
+        "bottom_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 0
+        },
+        "top_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 255
+        }
+      },
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Attacks/Maps/Without Restrictor Gate/Crouching/5 - Neutral.png",
+      "status": "passed",
+      "width": 256
+    },
+    {
+      "height": 256,
+      "orientation_samples": {
+        "bottom_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 0
+        },
+        "top_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 255
+        }
+      },
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Attacks/Maps/Without Restrictor Gate/Crouching/6 - Forward.png",
+      "status": "passed",
+      "width": 256
+    },
+    {
+      "height": 256,
+      "orientation_samples": {
+        "bottom_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 0
+        },
+        "top_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 255
+        }
+      },
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Attacks/Maps/Without Restrictor Gate/Dashing (C-Smash)/After F6\u00b11.png",
+      "status": "passed",
+      "width": 256
+    },
+    {
+      "height": 256,
+      "orientation_samples": {
+        "bottom_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 0
+        },
+        "top_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 255
+        }
+      },
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Attacks/Maps/Without Restrictor Gate/Dashing (C-Smash)/F3 to F6\u00b11.png",
+      "status": "passed",
+      "width": 256
+    },
+    {
+      "height": 256,
+      "orientation_samples": {
+        "bottom_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 0
+        },
+        "top_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 255
+        }
+      },
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Attacks/Maps/Without Restrictor Gate/Dashing To Run (C-Smash)/After F6\u00b11.png",
+      "status": "passed",
+      "width": 256
+    },
+    {
+      "height": 256,
+      "orientation_samples": {
+        "bottom_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 0
+        },
+        "top_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 255
+        }
+      },
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Attacks/Maps/Without Restrictor Gate/Dashing To Run (C-Smash)/F2 to F6\u00b11.png",
+      "status": "passed",
+      "width": 256
+    },
+    {
+      "height": 256,
+      "orientation_samples": {
+        "bottom_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 0
+        },
+        "top_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 255
+        }
+      },
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Attacks/Maps/Without Restrictor Gate/Dashing To Run (C-Tilt)/F2+.png",
+      "status": "passed",
+      "width": 256
+    },
+    {
+      "height": 256,
+      "orientation_samples": {
+        "bottom_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 0
+        },
+        "top_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 255
+        }
+      },
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Attacks/Maps/Without Restrictor Gate/Dashing To Run/After F6\u00b11.png",
+      "status": "passed",
+      "width": 256
+    },
+    {
+      "height": 256,
+      "orientation_samples": {
+        "bottom_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 0
+        },
+        "top_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 255
+        }
+      },
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Attacks/Maps/Without Restrictor Gate/Dashing To Run/F2 to F6\u00b11.png",
+      "status": "passed",
+      "width": 256
+    },
+    {
+      "height": 256,
+      "orientation_samples": {
+        "bottom_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 0
+        },
+        "top_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 255
+        }
+      },
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Attacks/Maps/Without Restrictor Gate/Dashing To Run/Up - After F6\u00b11.png",
+      "status": "passed",
+      "width": 256
+    },
+    {
+      "height": 256,
+      "orientation_samples": {
+        "bottom_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 0
+        },
+        "top_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 255
+        }
+      },
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Attacks/Maps/Without Restrictor Gate/Dashing To Run/Up - F2 to F6\u00b11.png",
+      "status": "passed",
+      "width": 256
+    },
+    {
+      "height": 256,
+      "orientation_samples": {
+        "bottom_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 0
+        },
+        "top_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 255
+        }
+      },
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Attacks/Maps/Without Restrictor Gate/Dashing/After F6\u00b11.png",
+      "status": "passed",
+      "width": 256
+    },
+    {
+      "height": 256,
+      "orientation_samples": {
+        "bottom_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 0
+        },
+        "top_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 255
+        }
+      },
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Attacks/Maps/Without Restrictor Gate/Dashing/F3 to F6\u00b11.png",
+      "status": "passed",
+      "width": 256
+    },
+    {
+      "height": 256,
+      "orientation_samples": {
+        "bottom_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 0
+        },
+        "top_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 255
+        }
+      },
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Attacks/Maps/Without Restrictor Gate/Dashing/Up - After F6\u00b11.png",
+      "status": "passed",
+      "width": 256
+    },
+    {
+      "height": 256,
+      "orientation_samples": {
+        "bottom_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 0
+        },
+        "top_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 255
+        }
+      },
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Attacks/Maps/Without Restrictor Gate/Dashing/Up - F3 to F6\u00b11.png",
+      "status": "passed",
+      "width": 256
+    },
+    {
+      "height": 256,
+      "orientation_samples": {
+        "bottom_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 0
+        },
+        "top_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 255
+        }
+      },
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Attacks/Maps/Without Restrictor Gate/Orientation Detection/Orientation Detection.png",
+      "status": "passed",
+      "width": 256
+    },
+    {
+      "height": 256,
+      "orientation_samples": {
+        "bottom_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 0
+        },
+        "top_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 255
+        }
+      },
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Attacks/Maps/Without Restrictor Gate/Running (C-Smash)/F2+.png",
+      "status": "passed",
+      "width": 256
+    },
+    {
+      "height": 256,
+      "orientation_samples": {
+        "bottom_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 0
+        },
+        "top_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 255
+        }
+      },
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Attacks/Maps/Without Restrictor Gate/Running (C-Tilt)/F2+.png",
+      "status": "passed",
+      "width": 256
+    },
+    {
+      "height": 256,
+      "orientation_samples": {
+        "bottom_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 0
+        },
+        "top_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 255
+        }
+      },
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Attacks/Maps/Without Restrictor Gate/Running/F2+.png",
+      "status": "passed",
+      "width": 256
+    },
+    {
+      "height": 256,
+      "orientation_samples": {
+        "bottom_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 0
+        },
+        "top_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 255
+        }
+      },
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Attacks/Maps/Without Restrictor Gate/Running/Up - F2+.png",
+      "status": "passed",
+      "width": 256
+    },
+    {
+      "height": 256,
+      "orientation_samples": {
+        "bottom_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 0
+        },
+        "top_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 255
+        }
+      },
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Attacks/Maps/Without Restrictor Gate/Standing (C-Smash)/General.png",
+      "status": "passed",
+      "width": 256
+    },
+    {
+      "height": 256,
+      "orientation_samples": {
+        "bottom_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 0
+        },
+        "top_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 255
+        }
+      },
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Attacks/Maps/Without Restrictor Gate/Standing (C-Tilt)/General.png",
+      "status": "passed",
+      "width": 256
+    },
+    {
+      "height": 256,
+      "orientation_samples": {
+        "bottom_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 0
+        },
+        "top_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 255
+        }
+      },
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Attacks/Maps/Without Restrictor Gate/Standing/1 - Down Back.png",
+      "status": "passed",
+      "width": 256
+    },
+    {
+      "height": 256,
+      "orientation_samples": {
+        "bottom_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 0
+        },
+        "top_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 255
+        }
+      },
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Attacks/Maps/Without Restrictor Gate/Standing/2 - Down.png",
+      "status": "passed",
+      "width": 256
+    },
+    {
+      "height": 256,
+      "orientation_samples": {
+        "bottom_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 0
+        },
+        "top_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 255
+        }
+      },
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Attacks/Maps/Without Restrictor Gate/Standing/3 - Down Forward.png",
+      "status": "passed",
+      "width": 256
+    },
+    {
+      "height": 256,
+      "orientation_samples": {
+        "bottom_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 0
+        },
+        "top_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 255
+        }
+      },
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Attacks/Maps/Without Restrictor Gate/Standing/4 - Back.png",
+      "status": "passed",
+      "width": 256
+    },
+    {
+      "height": 256,
+      "orientation_samples": {
+        "bottom_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 0
+        },
+        "top_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 255
+        }
+      },
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Attacks/Maps/Without Restrictor Gate/Standing/5 - Neutral.png",
+      "status": "passed",
+      "width": 256
+    },
+    {
+      "height": 256,
+      "orientation_samples": {
+        "bottom_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 0
+        },
+        "top_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 255
+        }
+      },
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Attacks/Maps/Without Restrictor Gate/Standing/6 - Forward.png",
+      "status": "passed",
+      "width": 256
+    },
+    {
+      "height": 256,
+      "orientation_samples": {
+        "bottom_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 0
+        },
+        "top_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 255
+        }
+      },
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Attacks/Maps/Without Restrictor Gate/Standing/7 - Up Back.png",
+      "status": "passed",
+      "width": 256
+    },
+    {
+      "height": 256,
+      "orientation_samples": {
+        "bottom_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 0
+        },
+        "top_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 255
+        }
+      },
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Attacks/Maps/Without Restrictor Gate/Standing/8 - Up.png",
+      "status": "passed",
+      "width": 256
+    },
+    {
+      "height": 256,
+      "orientation_samples": {
+        "bottom_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 0
+        },
+        "top_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 255
+        }
+      },
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Attacks/Maps/Without Restrictor Gate/Standing/9 - Up Forward.png",
+      "status": "passed",
+      "width": 256
+    },
+    {
+      "height": 256,
+      "orientation_samples": {
+        "bottom_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 0
+        },
+        "top_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 255
+        }
+      },
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Attacks/Maps/Without Restrictor Gate/Standing/A+B Smash.png",
+      "status": "passed",
+      "width": 256
+    },
+    {
+      "height": 256,
+      "orientation_samples": {
+        "bottom_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 0
+        },
+        "top_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 255
+        }
+      },
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Attacks/Maps/Without Restrictor Gate/Standing/Buffered F-Tilt Direction & Angle.png",
+      "status": "passed",
+      "width": 256
+    },
+    {
+      "height": 256,
+      "orientation_samples": {
+        "bottom_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 0
+        },
+        "top_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 255
+        }
+      },
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Attacks/Maps/Without Restrictor Gate/Standing/F-Smash Angle.png",
+      "status": "passed",
+      "width": 256
+    },
+    {
+      "height": 256,
+      "orientation_samples": {
+        "bottom_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 0
+        },
+        "top_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 255
+        }
+      },
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Movements/Maps/With Restrictor Gate/Crouching/1 - General (Tap Jump Off).png",
+      "status": "passed",
+      "width": 256
+    },
+    {
+      "height": 256,
+      "orientation_samples": {
+        "bottom_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 0
+        },
+        "top_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 255
+        }
+      },
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Movements/Maps/With Restrictor Gate/Crouching/2 - General.png",
+      "status": "passed",
+      "width": 256
+    },
+    {
+      "height": 256,
+      "orientation_samples": {
+        "bottom_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 0
+        },
+        "top_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 255
+        }
+      },
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Movements/Maps/With Restrictor Gate/Dashing/Dash to Run/1 - F2 to F6 (Tap Jump Off).png",
+      "status": "passed",
+      "width": 256
+    },
+    {
+      "height": 256,
+      "orientation_samples": {
+        "bottom_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 0
+        },
+        "top_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 255
+        }
+      },
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Movements/Maps/With Restrictor Gate/Dashing/Dash to Run/2 - F7 to Run Transition-1 (Tap Jump Off).png",
+      "status": "passed",
+      "width": 256
+    },
+    {
+      "height": 256,
+      "orientation_samples": {
+        "bottom_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 0
+        },
+        "top_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 255
+        }
+      },
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Movements/Maps/With Restrictor Gate/Dashing/Dash to Run/3 - Run Transition (Tap Jump Off).png",
+      "status": "passed",
+      "width": 256
+    },
+    {
+      "height": 256,
+      "orientation_samples": {
+        "bottom_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 0
+        },
+        "top_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 255
+        }
+      },
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Movements/Maps/With Restrictor Gate/Dashing/Dash to Run/4 - F2 to F6.png",
+      "status": "passed",
+      "width": 256
+    },
+    {
+      "height": 256,
+      "orientation_samples": {
+        "bottom_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 0
+        },
+        "top_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 255
+        }
+      },
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Movements/Maps/With Restrictor Gate/Dashing/Dash to Run/5 - F2 to F6 (At The Edge).png",
+      "status": "passed",
+      "width": 256
+    },
+    {
+      "height": 256,
+      "orientation_samples": {
+        "bottom_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 0
+        },
+        "top_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 255
+        }
+      },
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Movements/Maps/With Restrictor Gate/Dashing/Dash to Run/6 - F7 to Run Transition-1.png",
+      "status": "passed",
+      "width": 256
+    },
+    {
+      "height": 256,
+      "orientation_samples": {
+        "bottom_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 0
+        },
+        "top_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 255
+        }
+      },
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Movements/Maps/With Restrictor Gate/Dashing/Dash to Run/7 - F7 to Run Transition-1 (At The Edge).png",
+      "status": "passed",
+      "width": 256
+    },
+    {
+      "height": 256,
+      "orientation_samples": {
+        "bottom_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 0
+        },
+        "top_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 255
+        }
+      },
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Movements/Maps/With Restrictor Gate/Dashing/Dash to Run/8 - Run Transition.png",
+      "status": "passed",
+      "width": 256
+    },
+    {
+      "height": 256,
+      "orientation_samples": {
+        "bottom_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 0
+        },
+        "top_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 255
+        }
+      },
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Movements/Maps/With Restrictor Gate/Dashing/Dash to Run/9 - Run Transition (At The Edge).png",
+      "status": "passed",
+      "width": 256
+    },
+    {
+      "height": 256,
+      "orientation_samples": {
+        "bottom_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 0
+        },
+        "top_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 255
+        }
+      },
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Movements/Maps/With Restrictor Gate/Dashing/Dash/1 - F15 (Tap Jump Off).png",
+      "status": "passed",
+      "width": 256
+    },
+    {
+      "height": 256,
+      "orientation_samples": {
+        "bottom_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 0
+        },
+        "top_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 255
+        }
+      },
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Movements/Maps/With Restrictor Gate/Dashing/Dash/2 - F16 Onward (No Tap Jump).png",
+      "status": "passed",
+      "width": 256
+    },
+    {
+      "height": 256,
+      "orientation_samples": {
+        "bottom_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 0
+        },
+        "top_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 255
+        }
+      },
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Movements/Maps/With Restrictor Gate/Dashing/Dash/3 - F15.png",
+      "status": "passed",
+      "width": 256
+    },
+    {
+      "height": 256,
+      "orientation_samples": {
+        "bottom_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 0
+        },
+        "top_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 255
+        }
+      },
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Movements/Maps/With Restrictor Gate/Dashing/Dash/4 - F15 (At The Edge).png",
+      "status": "passed",
+      "width": 256
+    },
+    {
+      "height": 256,
+      "orientation_samples": {
+        "bottom_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 0
+        },
+        "top_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 255
+        }
+      },
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Movements/Maps/With Restrictor Gate/Dashing/Dash/5 - F16 Onward.png",
+      "status": "passed",
+      "width": 256
+    },
+    {
+      "height": 256,
+      "orientation_samples": {
+        "bottom_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 0
+        },
+        "top_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 255
+        }
+      },
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Movements/Maps/With Restrictor Gate/Dashing/Dash/6 - F16 Onward (At The Edge).png",
+      "status": "passed",
+      "width": 256
+    },
+    {
+      "height": 256,
+      "orientation_samples": {
+        "bottom_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 0
+        },
+        "top_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 255
+        }
+      },
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Movements/Maps/With Restrictor Gate/Running/1 - General (Tap Jump Off).png",
+      "status": "passed",
+      "width": 256
+    },
+    {
+      "height": 256,
+      "orientation_samples": {
+        "bottom_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 0
+        },
+        "top_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 255
+        }
+      },
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Movements/Maps/With Restrictor Gate/Running/2 - General.png",
+      "status": "passed",
+      "width": 256
+    },
+    {
+      "height": 256,
+      "orientation_samples": {
+        "bottom_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 0
+        },
+        "top_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 255
+        }
+      },
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Movements/Maps/With Restrictor Gate/Running/3 - General (At the Edge).png",
+      "status": "passed",
+      "width": 256
+    },
+    {
+      "height": 256,
+      "orientation_samples": {
+        "bottom_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 0
+        },
+        "top_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 255
+        }
+      },
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Movements/Maps/With Restrictor Gate/Standing/1 - Ground (Tap Jump Off).png",
+      "status": "passed",
+      "width": 256
+    },
+    {
+      "height": 256,
+      "orientation_samples": {
+        "bottom_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 0
+        },
+        "top_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 255
+        }
+      },
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Movements/Maps/With Restrictor Gate/Standing/2 - Platform (Tap Jump Off).png",
+      "status": "passed",
+      "width": 256
+    },
+    {
+      "height": 256,
+      "orientation_samples": {
+        "bottom_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 0
+        },
+        "top_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 255
+        }
+      },
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Movements/Maps/With Restrictor Gate/Standing/3 - Teeter (Tap Jump Off).png",
+      "status": "passed",
+      "width": 256
+    },
+    {
+      "height": 256,
+      "orientation_samples": {
+        "bottom_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 0
+        },
+        "top_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 255
+        }
+      },
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Movements/Maps/With Restrictor Gate/Standing/4 - Ground.png",
+      "status": "passed",
+      "width": 256
+    },
+    {
+      "height": 256,
+      "orientation_samples": {
+        "bottom_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 0
+        },
+        "top_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 255
+        }
+      },
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Movements/Maps/With Restrictor Gate/Standing/5 - Platform.png",
+      "status": "passed",
+      "width": 256
+    },
+    {
+      "height": 256,
+      "orientation_samples": {
+        "bottom_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 0
+        },
+        "top_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 255
+        }
+      },
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Movements/Maps/With Restrictor Gate/Standing/6 - Teeter.png",
+      "status": "passed",
+      "width": 256
+    },
+    {
+      "height": 256,
+      "orientation_samples": {
+        "bottom_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 0
+        },
+        "top_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 255
+        }
+      },
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Movements/Maps/With Restrictor Gate/Walking/1 - Ground (Tap Jump Off).png",
+      "status": "passed",
+      "width": 256
+    },
+    {
+      "height": 256,
+      "orientation_samples": {
+        "bottom_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 0
+        },
+        "top_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 255
+        }
+      },
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Movements/Maps/With Restrictor Gate/Walking/2 - Platform (Tap Jump Off).png",
+      "status": "passed",
+      "width": 256
+    },
+    {
+      "height": 256,
+      "orientation_samples": {
+        "bottom_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 0
+        },
+        "top_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 255
+        }
+      },
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Movements/Maps/With Restrictor Gate/Walking/3 - Ground.png",
+      "status": "passed",
+      "width": 256
+    },
+    {
+      "height": 256,
+      "orientation_samples": {
+        "bottom_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 0
+        },
+        "top_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 255
+        }
+      },
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Movements/Maps/With Restrictor Gate/Walking/4 - Ground - At The Edge.png",
+      "status": "passed",
+      "width": 256
+    },
+    {
+      "height": 256,
+      "orientation_samples": {
+        "bottom_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 0
+        },
+        "top_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 255
+        }
+      },
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Movements/Maps/With Restrictor Gate/Walking/5 - Platform.png",
+      "status": "passed",
+      "width": 256
+    },
+    {
+      "height": 256,
+      "orientation_samples": {
+        "bottom_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 0
+        },
+        "top_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 255
+        }
+      },
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Movements/Maps/With Restrictor Gate/Walking/6 - Platform - At The Edge.png",
+      "status": "passed",
+      "width": 256
+    },
+    {
+      "height": 256,
+      "orientation_samples": {
+        "bottom_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 0
+        },
+        "top_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 255
+        }
+      },
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Movements/Maps/Without Restrictor Gate/Crouching/1 - General (Tap Jump Off).png",
+      "status": "passed",
+      "width": 256
+    },
+    {
+      "height": 256,
+      "orientation_samples": {
+        "bottom_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 0
+        },
+        "top_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 255
+        }
+      },
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Movements/Maps/Without Restrictor Gate/Crouching/2 - General.png",
+      "status": "passed",
+      "width": 256
+    },
+    {
+      "height": 256,
+      "orientation_samples": {
+        "bottom_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 0
+        },
+        "top_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 255
+        }
+      },
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Movements/Maps/Without Restrictor Gate/Dashing/Dash to Run/1 - F2 to F6 (Tap Jump Off).png",
+      "status": "passed",
+      "width": 256
+    },
+    {
+      "height": 256,
+      "orientation_samples": {
+        "bottom_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 0
+        },
+        "top_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 255
+        }
+      },
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Movements/Maps/Without Restrictor Gate/Dashing/Dash to Run/2 - F7 to Run Transition-1 (Tap Jump Off).png",
+      "status": "passed",
+      "width": 256
+    },
+    {
+      "height": 256,
+      "orientation_samples": {
+        "bottom_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 0
+        },
+        "top_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 255
+        }
+      },
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Movements/Maps/Without Restrictor Gate/Dashing/Dash to Run/3 - Run Transition (Tap Jump Off).png",
+      "status": "passed",
+      "width": 256
+    },
+    {
+      "height": 256,
+      "orientation_samples": {
+        "bottom_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 0
+        },
+        "top_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 255
+        }
+      },
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Movements/Maps/Without Restrictor Gate/Dashing/Dash to Run/4 - F2 to F6.png",
+      "status": "passed",
+      "width": 256
+    },
+    {
+      "height": 256,
+      "orientation_samples": {
+        "bottom_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 0
+        },
+        "top_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 255
+        }
+      },
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Movements/Maps/Without Restrictor Gate/Dashing/Dash to Run/5 - F2 to F6 (At The Edge).png",
+      "status": "passed",
+      "width": 256
+    },
+    {
+      "height": 256,
+      "orientation_samples": {
+        "bottom_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 0
+        },
+        "top_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 255
+        }
+      },
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Movements/Maps/Without Restrictor Gate/Dashing/Dash to Run/6 - F7 to Run Transition-1.png",
+      "status": "passed",
+      "width": 256
+    },
+    {
+      "height": 256,
+      "orientation_samples": {
+        "bottom_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 0
+        },
+        "top_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 255
+        }
+      },
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Movements/Maps/Without Restrictor Gate/Dashing/Dash to Run/7 - F7 to Run Transition-1 (At The Edge).png",
+      "status": "passed",
+      "width": 256
+    },
+    {
+      "height": 256,
+      "orientation_samples": {
+        "bottom_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 0
+        },
+        "top_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 255
+        }
+      },
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Movements/Maps/Without Restrictor Gate/Dashing/Dash to Run/8 - Run Transition.png",
+      "status": "passed",
+      "width": 256
+    },
+    {
+      "height": 256,
+      "orientation_samples": {
+        "bottom_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 0
+        },
+        "top_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 255
+        }
+      },
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Movements/Maps/Without Restrictor Gate/Dashing/Dash to Run/9 - Run Transition (At The Edge).png",
+      "status": "passed",
+      "width": 256
+    },
+    {
+      "height": 256,
+      "orientation_samples": {
+        "bottom_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 0
+        },
+        "top_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 255
+        }
+      },
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Movements/Maps/Without Restrictor Gate/Dashing/Dash/1 - F15 (Tap Jump Off).png",
+      "status": "passed",
+      "width": 256
+    },
+    {
+      "height": 256,
+      "orientation_samples": {
+        "bottom_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 0
+        },
+        "top_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 255
+        }
+      },
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Movements/Maps/Without Restrictor Gate/Dashing/Dash/2 - F16 Onward (No Tap Jump).png",
+      "status": "passed",
+      "width": 256
+    },
+    {
+      "height": 256,
+      "orientation_samples": {
+        "bottom_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 0
+        },
+        "top_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 255
+        }
+      },
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Movements/Maps/Without Restrictor Gate/Dashing/Dash/3 - F15.png",
+      "status": "passed",
+      "width": 256
+    },
+    {
+      "height": 256,
+      "orientation_samples": {
+        "bottom_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 0
+        },
+        "top_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 255
+        }
+      },
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Movements/Maps/Without Restrictor Gate/Dashing/Dash/4 - F15 (At The Edge).png",
+      "status": "passed",
+      "width": 256
+    },
+    {
+      "height": 256,
+      "orientation_samples": {
+        "bottom_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 0
+        },
+        "top_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 255
+        }
+      },
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Movements/Maps/Without Restrictor Gate/Dashing/Dash/5 - F16 Onward.png",
+      "status": "passed",
+      "width": 256
+    },
+    {
+      "height": 256,
+      "orientation_samples": {
+        "bottom_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 0
+        },
+        "top_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 255
+        }
+      },
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Movements/Maps/Without Restrictor Gate/Dashing/Dash/6 - F16 Onward (At The Edge).png",
+      "status": "passed",
+      "width": 256
+    },
+    {
+      "height": 256,
+      "orientation_samples": {
+        "bottom_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 0
+        },
+        "top_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 255
+        }
+      },
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Movements/Maps/Without Restrictor Gate/Running/1 - General (Tap Jump Off).png",
+      "status": "passed",
+      "width": 256
+    },
+    {
+      "height": 256,
+      "orientation_samples": {
+        "bottom_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 0
+        },
+        "top_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 255
+        }
+      },
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Movements/Maps/Without Restrictor Gate/Running/2 - General.png",
+      "status": "passed",
+      "width": 256
+    },
+    {
+      "height": 256,
+      "orientation_samples": {
+        "bottom_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 0
+        },
+        "top_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 255
+        }
+      },
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Movements/Maps/Without Restrictor Gate/Running/3 - General (At the Edge).png",
+      "status": "passed",
+      "width": 256
+    },
+    {
+      "height": 256,
+      "orientation_samples": {
+        "bottom_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 0
+        },
+        "top_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 255
+        }
+      },
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Movements/Maps/Without Restrictor Gate/Standing/1 - Ground (Tap Jump Off).png",
+      "status": "passed",
+      "width": 256
+    },
+    {
+      "height": 256,
+      "orientation_samples": {
+        "bottom_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 0
+        },
+        "top_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 255
+        }
+      },
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Movements/Maps/Without Restrictor Gate/Standing/2 - Platform (Tap Jump Off).png",
+      "status": "passed",
+      "width": 256
+    },
+    {
+      "height": 256,
+      "orientation_samples": {
+        "bottom_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 0
+        },
+        "top_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 255
+        }
+      },
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Movements/Maps/Without Restrictor Gate/Standing/3 - Teeter (Tap Jump Off).png",
+      "status": "passed",
+      "width": 256
+    },
+    {
+      "height": 256,
+      "orientation_samples": {
+        "bottom_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 0
+        },
+        "top_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 255
+        }
+      },
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Movements/Maps/Without Restrictor Gate/Standing/4 - Ground.png",
+      "status": "passed",
+      "width": 256
+    },
+    {
+      "height": 256,
+      "orientation_samples": {
+        "bottom_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 0
+        },
+        "top_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 255
+        }
+      },
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Movements/Maps/Without Restrictor Gate/Standing/5 - Platform.png",
+      "status": "passed",
+      "width": 256
+    },
+    {
+      "height": 256,
+      "orientation_samples": {
+        "bottom_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 0
+        },
+        "top_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 255
+        }
+      },
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Movements/Maps/Without Restrictor Gate/Standing/6 - Teeter.png",
+      "status": "passed",
+      "width": 256
+    },
+    {
+      "height": 256,
+      "orientation_samples": {
+        "bottom_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 0
+        },
+        "top_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 255
+        }
+      },
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Movements/Maps/Without Restrictor Gate/Walking/1 - Ground (Tap Jump Off).png",
+      "status": "passed",
+      "width": 256
+    },
+    {
+      "height": 256,
+      "orientation_samples": {
+        "bottom_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 0
+        },
+        "top_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 255
+        }
+      },
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Movements/Maps/Without Restrictor Gate/Walking/2 - Platform (Tap Jump Off).png",
+      "status": "passed",
+      "width": 256
+    },
+    {
+      "height": 256,
+      "orientation_samples": {
+        "bottom_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 0
+        },
+        "top_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 255
+        }
+      },
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Movements/Maps/Without Restrictor Gate/Walking/3 - Ground.png",
+      "status": "passed",
+      "width": 256
+    },
+    {
+      "height": 256,
+      "orientation_samples": {
+        "bottom_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 0
+        },
+        "top_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 255
+        }
+      },
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Movements/Maps/Without Restrictor Gate/Walking/4 - Ground - At The Edge.png",
+      "status": "passed",
+      "width": 256
+    },
+    {
+      "height": 256,
+      "orientation_samples": {
+        "bottom_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 0
+        },
+        "top_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 255
+        }
+      },
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Movements/Maps/Without Restrictor Gate/Walking/5 - Platform.png",
+      "status": "passed",
+      "width": 256
+    },
+    {
+      "height": 256,
+      "orientation_samples": {
+        "bottom_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 0
+        },
+        "top_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 255
+        }
+      },
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Movements/Maps/Without Restrictor Gate/Walking/6 - Platform - At The Edge.png",
+      "status": "passed",
+      "width": 256
+    },
+    {
+      "height": 256,
+      "orientation_samples": {
+        "bottom_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 0
+        },
+        "top_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 255
+        }
+      },
+      "path": "IO Stick Maps/IO Stick Maps/Stick-C-Stick Values/Maps/With Restrictor Gate/C-Stick Smash/1 - C-Smash  x Values (Contrasted).png",
+      "status": "passed",
+      "width": 256
+    },
+    {
+      "height": 256,
+      "orientation_samples": {
+        "bottom_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 0
+        },
+        "top_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 255
+        }
+      },
+      "path": "IO Stick Maps/IO Stick Maps/Stick-C-Stick Values/Maps/With Restrictor Gate/C-Stick Smash/2 - C-Smash y Values (Contrasted).png",
+      "status": "passed",
+      "width": 256
+    },
+    {
+      "height": 256,
+      "orientation_samples": {
+        "bottom_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 0
+        },
+        "top_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 255
+        }
+      },
+      "path": "IO Stick Maps/IO Stick Maps/Stick-C-Stick Values/Maps/With Restrictor Gate/C-Stick Smash/3 - C-Smash x Values (Rainbow).png",
+      "status": "passed",
+      "width": 256
+    },
+    {
+      "height": 256,
+      "orientation_samples": {
+        "bottom_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 0
+        },
+        "top_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 255
+        }
+      },
+      "path": "IO Stick Maps/IO Stick Maps/Stick-C-Stick Values/Maps/With Restrictor Gate/C-Stick Smash/4 - C-Smash y Values (Rainbow).png",
+      "status": "passed",
+      "width": 256
+    },
+    {
+      "height": 256,
+      "orientation_samples": {
+        "bottom_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 0
+        },
+        "top_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 255
+        }
+      },
+      "path": "IO Stick Maps/IO Stick Maps/Stick-C-Stick Values/Maps/With Restrictor Gate/C-Stick Tilt/1 - C-Tilt x Values (Contrasted).png",
+      "status": "passed",
+      "width": 256
+    },
+    {
+      "height": 256,
+      "orientation_samples": {
+        "bottom_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 0
+        },
+        "top_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 255
+        }
+      },
+      "path": "IO Stick Maps/IO Stick Maps/Stick-C-Stick Values/Maps/With Restrictor Gate/C-Stick Tilt/2 - C-Tilt  y Values (Contrasted).png",
+      "status": "passed",
+      "width": 256
+    },
+    {
+      "height": 256,
+      "orientation_samples": {
+        "bottom_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 0
+        },
+        "top_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 255
+        }
+      },
+      "path": "IO Stick Maps/IO Stick Maps/Stick-C-Stick Values/Maps/With Restrictor Gate/C-Stick Tilt/3 - C-Tilt x Values (Rainbow).png",
+      "status": "passed",
+      "width": 256
+    },
+    {
+      "height": 256,
+      "orientation_samples": {
+        "bottom_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 0
+        },
+        "top_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 255
+        }
+      },
+      "path": "IO Stick Maps/IO Stick Maps/Stick-C-Stick Values/Maps/With Restrictor Gate/C-Stick Tilt/4 - C-Tilt y Values (Rainbow).png",
+      "status": "passed",
+      "width": 256
+    },
+    {
+      "height": 256,
+      "orientation_samples": {
+        "bottom_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 0
+        },
+        "top_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 255
+        }
+      },
+      "path": "IO Stick Maps/IO Stick Maps/Stick-C-Stick Values/Maps/With Restrictor Gate/Left Stick/1 - x Values (Contrasted).png",
+      "status": "passed",
+      "width": 256
+    },
+    {
+      "height": 256,
+      "orientation_samples": {
+        "bottom_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 0
+        },
+        "top_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 255
+        }
+      },
+      "path": "IO Stick Maps/IO Stick Maps/Stick-C-Stick Values/Maps/With Restrictor Gate/Left Stick/2 - y Values (Contrasted).png",
+      "status": "passed",
+      "width": 256
+    },
+    {
+      "height": 256,
+      "orientation_samples": {
+        "bottom_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 0
+        },
+        "top_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 255
+        }
+      },
+      "path": "IO Stick Maps/IO Stick Maps/Stick-C-Stick Values/Maps/With Restrictor Gate/Left Stick/3 - x Values (Rainbow).png",
+      "status": "passed",
+      "width": 256
+    },
+    {
+      "height": 256,
+      "orientation_samples": {
+        "bottom_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 0
+        },
+        "top_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 255
+        }
+      },
+      "path": "IO Stick Maps/IO Stick Maps/Stick-C-Stick Values/Maps/With Restrictor Gate/Left Stick/4 - y Values (Rainbow).png",
+      "status": "passed",
+      "width": 256
+    },
+    {
+      "height": 256,
+      "orientation_samples": {
+        "bottom_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 0
+        },
+        "top_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 255
+        }
+      },
+      "path": "IO Stick Maps/IO Stick Maps/Stick-C-Stick Values/Maps/With Restrictor Gate/Left Stick/5 - Distances.png",
+      "status": "passed",
+      "width": 256
+    },
+    {
+      "height": 256,
+      "orientation_samples": {
+        "bottom_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 0
+        },
+        "top_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 255
+        }
+      },
+      "path": "IO Stick Maps/IO Stick Maps/Stick-C-Stick Values/Maps/With Restrictor Gate/Left Stick/6 - Angles.png",
+      "status": "passed",
+      "width": 256
+    },
+    {
+      "height": 256,
+      "orientation_samples": {
+        "bottom_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 0
+        },
+        "top_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 255
+        }
+      },
+      "path": "IO Stick Maps/IO Stick Maps/Stick-C-Stick Values/Maps/Without Restrictor Gate/C-Stick Smash/1 - C-Smash x Values (Contrasted).png",
+      "status": "passed",
+      "width": 256
+    },
+    {
+      "height": 256,
+      "orientation_samples": {
+        "bottom_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 0
+        },
+        "top_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 255
+        }
+      },
+      "path": "IO Stick Maps/IO Stick Maps/Stick-C-Stick Values/Maps/Without Restrictor Gate/C-Stick Smash/2 - C-Smash y Values (Contrasted).png",
+      "status": "passed",
+      "width": 256
+    },
+    {
+      "height": 256,
+      "orientation_samples": {
+        "bottom_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 0
+        },
+        "top_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 255
+        }
+      },
+      "path": "IO Stick Maps/IO Stick Maps/Stick-C-Stick Values/Maps/Without Restrictor Gate/C-Stick Smash/3 - C-Smash x Values (Rainbow).png",
+      "status": "passed",
+      "width": 256
+    },
+    {
+      "height": 256,
+      "orientation_samples": {
+        "bottom_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 0
+        },
+        "top_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 255
+        }
+      },
+      "path": "IO Stick Maps/IO Stick Maps/Stick-C-Stick Values/Maps/Without Restrictor Gate/C-Stick Smash/4 - C-Smash y Values (Rainbow).png",
+      "status": "passed",
+      "width": 256
+    },
+    {
+      "height": 256,
+      "orientation_samples": {
+        "bottom_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 0
+        },
+        "top_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 255
+        }
+      },
+      "path": "IO Stick Maps/IO Stick Maps/Stick-C-Stick Values/Maps/Without Restrictor Gate/C-Stick Tilt/1 - C-Tilt x Values (Contrasted).png",
+      "status": "passed",
+      "width": 256
+    },
+    {
+      "height": 256,
+      "orientation_samples": {
+        "bottom_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 0
+        },
+        "top_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 255
+        }
+      },
+      "path": "IO Stick Maps/IO Stick Maps/Stick-C-Stick Values/Maps/Without Restrictor Gate/C-Stick Tilt/2 - C-Tilt y Values (Contrasted).png",
+      "status": "passed",
+      "width": 256
+    },
+    {
+      "height": 256,
+      "orientation_samples": {
+        "bottom_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 0
+        },
+        "top_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 255
+        }
+      },
+      "path": "IO Stick Maps/IO Stick Maps/Stick-C-Stick Values/Maps/Without Restrictor Gate/C-Stick Tilt/3 - C-Tilt x Values (Rainbow).png",
+      "status": "passed",
+      "width": 256
+    },
+    {
+      "height": 256,
+      "orientation_samples": {
+        "bottom_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 0
+        },
+        "top_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 255
+        }
+      },
+      "path": "IO Stick Maps/IO Stick Maps/Stick-C-Stick Values/Maps/Without Restrictor Gate/C-Stick Tilt/4 - C-Tilt y Values (Rainbow).png",
+      "status": "passed",
+      "width": 256
+    },
+    {
+      "height": 256,
+      "orientation_samples": {
+        "bottom_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 0
+        },
+        "top_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 255
+        }
+      },
+      "path": "IO Stick Maps/IO Stick Maps/Stick-C-Stick Values/Maps/Without Restrictor Gate/Left Stick/1 - x Values (Contrasted).png",
+      "status": "passed",
+      "width": 256
+    },
+    {
+      "height": 256,
+      "orientation_samples": {
+        "bottom_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 0
+        },
+        "top_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 255
+        }
+      },
+      "path": "IO Stick Maps/IO Stick Maps/Stick-C-Stick Values/Maps/Without Restrictor Gate/Left Stick/2 - y Values (Contrasted).png",
+      "status": "passed",
+      "width": 256
+    },
+    {
+      "height": 256,
+      "orientation_samples": {
+        "bottom_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 0
+        },
+        "top_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 255
+        }
+      },
+      "path": "IO Stick Maps/IO Stick Maps/Stick-C-Stick Values/Maps/Without Restrictor Gate/Left Stick/3 - x Values (Rainbow).png",
+      "status": "passed",
+      "width": 256
+    },
+    {
+      "height": 256,
+      "orientation_samples": {
+        "bottom_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 0
+        },
+        "top_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 255
+        }
+      },
+      "path": "IO Stick Maps/IO Stick Maps/Stick-C-Stick Values/Maps/Without Restrictor Gate/Left Stick/4 - y Values (Rainbow).png",
+      "status": "passed",
+      "width": 256
+    },
+    {
+      "height": 256,
+      "orientation_samples": {
+        "bottom_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 0
+        },
+        "top_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 255
+        }
+      },
+      "path": "IO Stick Maps/IO Stick Maps/Stick-C-Stick Values/Maps/Without Restrictor Gate/Left Stick/5 - Distances.png",
+      "status": "passed",
+      "width": 256
+    },
+    {
+      "height": 256,
+      "orientation_samples": {
+        "bottom_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 0
+        },
+        "top_left_pixel": {
+          "raw_x": 0,
+          "raw_y": 255
+        }
+      },
+      "path": "IO Stick Maps/IO Stick Maps/Stick-C-Stick Values/Maps/Without Restrictor Gate/Left Stick/6 - Angles.png",
+      "status": "passed",
+      "width": 256
+    }
+  ]
+}

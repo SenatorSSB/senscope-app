@@ -1,0 +1,37 @@
+{
+  "name": "@senscope/glyph-protocol",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./package-body": {
+      "types": "./dist/package-body.d.ts",
+      "import": "./dist/package-body.js"
+    },
+    "./complete-package": {
+      "types": "./dist/complete-package.d.ts",
+      "import": "./dist/complete-package.js"
+    },
+    "./backends": {
+      "types": "./dist/backends.d.ts",
+      "import": "./dist/backends.js"
+    },
+    "./correspondence": {
+      "types": "./dist/correspondence.d.ts",
+      "import": "./dist/correspondence.js"
+    }
+  },
+  "scripts": {
+    "test": "vitest run",
+    "typecheck": "tsc --build"
+  },
+  "devDependencies": {
+    "vitest": "^3.1.4"
+  }
+}

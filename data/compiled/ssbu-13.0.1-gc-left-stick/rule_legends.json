@@ -1,0 +1,757 @@
+{
+  "dataset_id": "ssbu-13.0.1-gc-left-stick",
+  "rule_legends": [
+    {
+      "color_rgb": "#000000",
+      "label": "Action",
+      "map_family_id": "grounded_movements",
+      "raw_fill_encoding": "style=1;fill=2",
+      "row": 1,
+      "sheet_name": "Standing"
+    },
+    {
+      "color_rgb": "#000000",
+      "label": "CENTER - DEADZONE",
+      "map_family_id": "grounded_movements",
+      "raw_fill_encoding": "style=1;fill=2",
+      "row": 2,
+      "sheet_name": "Standing"
+    },
+    {
+      "color_rgb": "#000000",
+      "label": "Deadzone",
+      "map_family_id": "grounded_movements",
+      "raw_fill_encoding": "style=8;fill=2",
+      "row": 3,
+      "sheet_name": "Standing"
+    },
+    {
+      "color_rgb": "#323232",
+      "label": "No Action",
+      "map_family_id": "grounded_movements",
+      "raw_fill_encoding": "style=18;fill=5",
+      "row": 5,
+      "sheet_name": "Standing"
+    },
+    {
+      "color_rgb": "#000000",
+      "label": "UP - JUMP",
+      "map_family_id": "grounded_movements",
+      "raw_fill_encoding": "style=1;fill=2",
+      "row": 6,
+      "sheet_name": "Standing"
+    },
+    {
+      "color_rgb": "#0000FF",
+      "label": "Short Hop",
+      "map_family_id": "grounded_movements",
+      "raw_fill_encoding": "style=20;fill=6",
+      "row": 7,
+      "sheet_name": "Standing"
+    },
+    {
+      "color_rgb": "#000099",
+      "label": "Full Hop",
+      "map_family_id": "grounded_movements",
+      "raw_fill_encoding": "style=21;fill=7",
+      "row": 8,
+      "sheet_name": "Standing"
+    },
+    {
+      "color_rgb": "#000000",
+      "label": "DOWN - CROUCH",
+      "map_family_id": "grounded_movements",
+      "raw_fill_encoding": "style=1;fill=2",
+      "row": 9,
+      "sheet_name": "Standing"
+    },
+    {
+      "color_rgb": "#00FF00",
+      "label": "Crouch",
+      "map_family_id": "grounded_movements",
+      "raw_fill_encoding": "style=22;fill=8",
+      "row": 10,
+      "sheet_name": "Standing"
+    },
+    {
+      "color_rgb": "#009900",
+      "label": "Platform Drop",
+      "map_family_id": "grounded_movements",
+      "raw_fill_encoding": "style=23;fill=9",
+      "row": 11,
+      "sheet_name": "Standing"
+    },
+    {
+      "color_rgb": "#000000",
+      "label": "SIDE - MOVE",
+      "map_family_id": "grounded_movements",
+      "raw_fill_encoding": "style=1;fill=2",
+      "row": 12,
+      "sheet_name": "Standing"
+    },
+    {
+      "color_rgb": "#FF0000",
+      "label": "Walk",
+      "map_family_id": "grounded_movements",
+      "raw_fill_encoding": "style=24;fill=10",
+      "row": 13,
+      "sheet_name": "Standing"
+    },
+    {
+      "color_rgb": "#FF0000",
+      "label": "Walk - Teeter",
+      "map_family_id": "grounded_movements",
+      "raw_fill_encoding": "style=24;fill=10",
+      "row": 14,
+      "sheet_name": "Standing"
+    },
+    {
+      "color_rgb": "#FF0000",
+      "label": "Turnaround",
+      "map_family_id": "grounded_movements",
+      "raw_fill_encoding": "style=24;fill=10",
+      "row": 15,
+      "sheet_name": "Standing"
+    },
+    {
+      "color_rgb": "#990000",
+      "label": "Dash",
+      "map_family_id": "grounded_movements",
+      "raw_fill_encoding": "style=25;fill=11",
+      "row": 16,
+      "sheet_name": "Standing"
+    },
+    {
+      "color_rgb": "#000000",
+      "label": "Action",
+      "map_family_id": "grounded_movements",
+      "raw_fill_encoding": "style=33;fill=2",
+      "row": 1,
+      "sheet_name": "Walking"
+    },
+    {
+      "color_rgb": "#000000",
+      "label": "CENTER - DEADZONE",
+      "map_family_id": "grounded_movements",
+      "raw_fill_encoding": "style=33;fill=2",
+      "row": 2,
+      "sheet_name": "Walking"
+    },
+    {
+      "color_rgb": "#1A1A1A",
+      "label": "Deadzone",
+      "map_family_id": "grounded_movements",
+      "raw_fill_encoding": "style=39;fill=14",
+      "row": 3,
+      "sheet_name": "Walking"
+    },
+    {
+      "color_rgb": "#323232",
+      "label": "No Action",
+      "map_family_id": "grounded_movements",
+      "raw_fill_encoding": "style=41;fill=5",
+      "row": 5,
+      "sheet_name": "Walking"
+    },
+    {
+      "color_rgb": "#000000",
+      "label": "UP - JUMP",
+      "map_family_id": "grounded_movements",
+      "raw_fill_encoding": "style=33;fill=2",
+      "row": 6,
+      "sheet_name": "Walking"
+    },
+    {
+      "color_rgb": "#0000FF",
+      "label": "Short Hop",
+      "map_family_id": "grounded_movements",
+      "raw_fill_encoding": "style=42;fill=6",
+      "row": 7,
+      "sheet_name": "Walking"
+    },
+    {
+      "color_rgb": "#000099",
+      "label": "Full Hop",
+      "map_family_id": "grounded_movements",
+      "raw_fill_encoding": "style=43;fill=7",
+      "row": 8,
+      "sheet_name": "Walking"
+    },
+    {
+      "color_rgb": "#990066",
+      "label": "Buffered Coyote Jump",
+      "map_family_id": "grounded_movements",
+      "raw_fill_encoding": "style=44;fill=15",
+      "row": 9,
+      "sheet_name": "Walking"
+    },
+    {
+      "color_rgb": "#000000",
+      "label": "DOWN - CROUCH",
+      "map_family_id": "grounded_movements",
+      "raw_fill_encoding": "style=33;fill=2",
+      "row": 11,
+      "sheet_name": "Walking"
+    },
+    {
+      "color_rgb": "#00FF00",
+      "label": "Crouch",
+      "map_family_id": "grounded_movements",
+      "raw_fill_encoding": "style=46;fill=8",
+      "row": 12,
+      "sheet_name": "Walking"
+    },
+    {
+      "color_rgb": "#009900",
+      "label": "Platform Drop",
+      "map_family_id": "grounded_movements",
+      "raw_fill_encoding": "style=47;fill=9",
+      "row": 13,
+      "sheet_name": "Walking"
+    },
+    {
+      "color_rgb": "#000000",
+      "label": "SIDE - MOVE",
+      "map_family_id": "grounded_movements",
+      "raw_fill_encoding": "style=33;fill=2",
+      "row": 14,
+      "sheet_name": "Walking"
+    },
+    {
+      "color_rgb": "#FF0000",
+      "label": "Walk",
+      "map_family_id": "grounded_movements",
+      "raw_fill_encoding": "style=48;fill=10",
+      "row": 15,
+      "sheet_name": "Walking"
+    },
+    {
+      "color_rgb": "#FF0000",
+      "label": "Turnaround",
+      "map_family_id": "grounded_movements",
+      "raw_fill_encoding": "style=48;fill=10",
+      "row": 16,
+      "sheet_name": "Walking"
+    },
+    {
+      "color_rgb": "#CC0000",
+      "label": "Dash",
+      "map_family_id": "grounded_movements",
+      "raw_fill_encoding": "style=49;fill=16",
+      "row": 17,
+      "sheet_name": "Walking"
+    },
+    {
+      "color_rgb": "#000000",
+      "label": "Action",
+      "map_family_id": "grounded_movements",
+      "raw_fill_encoding": "style=33;fill=2",
+      "row": 1,
+      "sheet_name": "Running"
+    },
+    {
+      "color_rgb": "#000000",
+      "label": "CENTER - DEADZONE",
+      "map_family_id": "grounded_movements",
+      "raw_fill_encoding": "style=33;fill=2",
+      "row": 2,
+      "sheet_name": "Running"
+    },
+    {
+      "color_rgb": "#000000",
+      "label": "Deadzone",
+      "map_family_id": "grounded_movements",
+      "raw_fill_encoding": "style=30;fill=2",
+      "row": 3,
+      "sheet_name": "Running"
+    },
+    {
+      "color_rgb": "#323232",
+      "label": "No Action",
+      "map_family_id": "grounded_movements",
+      "raw_fill_encoding": "style=41;fill=5",
+      "row": 5,
+      "sheet_name": "Running"
+    },
+    {
+      "color_rgb": "#000000",
+      "label": "UP - JUMP",
+      "map_family_id": "grounded_movements",
+      "raw_fill_encoding": "style=33;fill=2",
+      "row": 6,
+      "sheet_name": "Running"
+    },
+    {
+      "color_rgb": "#0000FF",
+      "label": "Short Hop",
+      "map_family_id": "grounded_movements",
+      "raw_fill_encoding": "style=42;fill=6",
+      "row": 7,
+      "sheet_name": "Running"
+    },
+    {
+      "color_rgb": "#000099",
+      "label": "Full Hop",
+      "map_family_id": "grounded_movements",
+      "raw_fill_encoding": "style=43;fill=7",
+      "row": 8,
+      "sheet_name": "Running"
+    },
+    {
+      "color_rgb": "#5C0066",
+      "label": "Buffered Coyote Jump",
+      "map_family_id": "grounded_movements",
+      "raw_fill_encoding": "style=56;fill=19",
+      "row": 9,
+      "sheet_name": "Running"
+    },
+    {
+      "color_rgb": "#000000",
+      "label": "SIDE - MOVE",
+      "map_family_id": "grounded_movements",
+      "raw_fill_encoding": "style=33;fill=2",
+      "row": 11,
+      "sheet_name": "Running"
+    },
+    {
+      "color_rgb": "#CC0000",
+      "label": "Run-Turnaround",
+      "map_family_id": "grounded_movements",
+      "raw_fill_encoding": "style=49;fill=16",
+      "row": 12,
+      "sheet_name": "Running"
+    },
+    {
+      "color_rgb": "#990000",
+      "label": "Run",
+      "map_family_id": "grounded_movements",
+      "raw_fill_encoding": "style=55;fill=11",
+      "row": 13,
+      "sheet_name": "Running"
+    },
+    {
+      "color_rgb": "#000000",
+      "label": "Action",
+      "map_family_id": "grounded_movements",
+      "raw_fill_encoding": "style=33;fill=2",
+      "row": 1,
+      "sheet_name": "Dashing"
+    },
+    {
+      "color_rgb": "#000000",
+      "label": "CENTER - DEADZONE",
+      "map_family_id": "grounded_movements",
+      "raw_fill_encoding": "style=33;fill=2",
+      "row": 2,
+      "sheet_name": "Dashing"
+    },
+    {
+      "color_rgb": "#1A1A1A",
+      "label": "Deadzone",
+      "map_family_id": "grounded_movements",
+      "raw_fill_encoding": "style=39;fill=14",
+      "row": 3,
+      "sheet_name": "Dashing"
+    },
+    {
+      "color_rgb": "#323232",
+      "label": "No Action",
+      "map_family_id": "grounded_movements",
+      "raw_fill_encoding": "style=41;fill=5",
+      "row": 5,
+      "sheet_name": "Dashing"
+    },
+    {
+      "color_rgb": "#000000",
+      "label": "UP - JUMP",
+      "map_family_id": "grounded_movements",
+      "raw_fill_encoding": "style=33;fill=2",
+      "row": 6,
+      "sheet_name": "Dashing"
+    },
+    {
+      "color_rgb": "#0000FF",
+      "label": "Short Hop",
+      "map_family_id": "grounded_movements",
+      "raw_fill_encoding": "style=42;fill=6",
+      "row": 7,
+      "sheet_name": "Dashing"
+    },
+    {
+      "color_rgb": "#0000CC",
+      "label": "Full Hop",
+      "map_family_id": "grounded_movements",
+      "raw_fill_encoding": "style=51;fill=17",
+      "row": 8,
+      "sheet_name": "Dashing"
+    },
+    {
+      "color_rgb": "#990066",
+      "label": "Buffered Coyote Jump",
+      "map_family_id": "grounded_movements",
+      "raw_fill_encoding": "style=44;fill=15",
+      "row": 9,
+      "sheet_name": "Dashing"
+    },
+    {
+      "color_rgb": "#000000",
+      "label": "SIDE - MOVE",
+      "map_family_id": "grounded_movements",
+      "raw_fill_encoding": "style=33;fill=2",
+      "row": 11,
+      "sheet_name": "Dashing"
+    },
+    {
+      "color_rgb": "#FF0000",
+      "label": "Dash to Run",
+      "map_family_id": "grounded_movements",
+      "raw_fill_encoding": "style=48;fill=10",
+      "row": 12,
+      "sheet_name": "Dashing"
+    },
+    {
+      "color_rgb": "#CC0000",
+      "label": "Run",
+      "map_family_id": "grounded_movements",
+      "raw_fill_encoding": "style=49;fill=16",
+      "row": 13,
+      "sheet_name": "Dashing"
+    },
+    {
+      "color_rgb": "#990000",
+      "label": "Dash",
+      "map_family_id": "grounded_movements",
+      "raw_fill_encoding": "style=55;fill=11",
+      "row": 14,
+      "sheet_name": "Dashing"
+    },
+    {
+      "color_rgb": "#000000",
+      "label": "Action",
+      "map_family_id": "grounded_movements",
+      "raw_fill_encoding": "style=1;fill=2",
+      "row": 1,
+      "sheet_name": "Crouching"
+    },
+    {
+      "color_rgb": "#000000",
+      "label": "CENTER - DEADZONE",
+      "map_family_id": "grounded_movements",
+      "raw_fill_encoding": "style=1;fill=2",
+      "row": 2,
+      "sheet_name": "Crouching"
+    },
+    {
+      "color_rgb": "#000000",
+      "label": "Deadzone",
+      "map_family_id": "grounded_movements",
+      "raw_fill_encoding": "style=8;fill=2",
+      "row": 3,
+      "sheet_name": "Crouching"
+    },
+    {
+      "color_rgb": "#323232",
+      "label": "Uncrouch",
+      "map_family_id": "grounded_movements",
+      "raw_fill_encoding": "style=18;fill=5",
+      "row": 5,
+      "sheet_name": "Crouching"
+    },
+    {
+      "color_rgb": "#000000",
+      "label": "UP - JUMP",
+      "map_family_id": "grounded_movements",
+      "raw_fill_encoding": "style=1;fill=2",
+      "row": 6,
+      "sheet_name": "Crouching"
+    },
+    {
+      "color_rgb": "#0000FF",
+      "label": "Short Hop",
+      "map_family_id": "grounded_movements",
+      "raw_fill_encoding": "style=20;fill=6",
+      "row": 7,
+      "sheet_name": "Crouching"
+    },
+    {
+      "color_rgb": "#000099",
+      "label": "Full Hop",
+      "map_family_id": "grounded_movements",
+      "raw_fill_encoding": "style=21;fill=7",
+      "row": 8,
+      "sheet_name": "Crouching"
+    },
+    {
+      "color_rgb": "#000000",
+      "label": "DOWN - CROUCH",
+      "map_family_id": "grounded_movements",
+      "raw_fill_encoding": "style=1;fill=2",
+      "row": 9,
+      "sheet_name": "Crouching"
+    },
+    {
+      "color_rgb": "#00FF00",
+      "label": "Crouch",
+      "map_family_id": "grounded_movements",
+      "raw_fill_encoding": "style=22;fill=8",
+      "row": 10,
+      "sheet_name": "Crouching"
+    },
+    {
+      "color_rgb": "#00CC00",
+      "label": "Crawl",
+      "map_family_id": "grounded_movements",
+      "raw_fill_encoding": "style=31;fill=12",
+      "row": 11,
+      "sheet_name": "Crouching"
+    },
+    {
+      "color_rgb": "#00A900",
+      "label": "Crawl max speed",
+      "map_family_id": "grounded_movements",
+      "raw_fill_encoding": "style=32;fill=13",
+      "row": 13,
+      "sheet_name": "Crouching"
+    },
+    {
+      "color_rgb": "#000000",
+      "label": "SIDE - MOVE",
+      "map_family_id": "grounded_movements",
+      "raw_fill_encoding": "style=1;fill=2",
+      "row": 15,
+      "sheet_name": "Crouching"
+    },
+    {
+      "color_rgb": "#FF0000",
+      "label": "Walk",
+      "map_family_id": "grounded_movements",
+      "raw_fill_encoding": "style=24;fill=10",
+      "row": 16,
+      "sheet_name": "Crouching"
+    },
+    {
+      "color_rgb": "#990000",
+      "label": "Dash",
+      "map_family_id": "grounded_movements",
+      "raw_fill_encoding": "style=25;fill=11",
+      "row": 17,
+      "sheet_name": "Crouching"
+    },
+    {
+      "color_rgb": "#000000",
+      "label": "Action",
+      "map_family_id": "aerial_movements",
+      "raw_fill_encoding": "style=1;fill=2",
+      "row": 1,
+      "sheet_name": "Airborne"
+    },
+    {
+      "color_rgb": "#000000",
+      "label": "CENTER - DEADZONE",
+      "map_family_id": "aerial_movements",
+      "raw_fill_encoding": "style=1;fill=2",
+      "row": 2,
+      "sheet_name": "Airborne"
+    },
+    {
+      "color_rgb": "#000000",
+      "label": "Deadzone",
+      "map_family_id": "aerial_movements",
+      "raw_fill_encoding": "style=10;fill=2",
+      "row": 3,
+      "sheet_name": "Airborne"
+    },
+    {
+      "color_rgb": "#323232",
+      "label": "No Action",
+      "map_family_id": "aerial_movements",
+      "raw_fill_encoding": "style=20;fill=5",
+      "row": 5,
+      "sheet_name": "Airborne"
+    },
+    {
+      "color_rgb": "#000000",
+      "label": "UP - JUMP",
+      "map_family_id": "aerial_movements",
+      "raw_fill_encoding": "style=1;fill=2",
+      "row": 6,
+      "sheet_name": "Airborne"
+    },
+    {
+      "color_rgb": "#0000FF",
+      "label": "Coyote Jump",
+      "map_family_id": "aerial_movements",
+      "raw_fill_encoding": "style=22;fill=6",
+      "row": 7,
+      "sheet_name": "Airborne"
+    },
+    {
+      "color_rgb": "#000099",
+      "label": "Aerial Jump",
+      "map_family_id": "aerial_movements",
+      "raw_fill_encoding": "style=29;fill=7",
+      "row": 8,
+      "sheet_name": "Airborne"
+    },
+    {
+      "color_rgb": "#000000",
+      "label": "DOWN - FALL",
+      "map_family_id": "aerial_movements",
+      "raw_fill_encoding": "style=1;fill=2",
+      "row": 9,
+      "sheet_name": "Airborne"
+    },
+    {
+      "color_rgb": "#00FF00",
+      "label": "Fast Fall",
+      "map_family_id": "aerial_movements",
+      "raw_fill_encoding": "style=31;fill=8",
+      "row": 10,
+      "sheet_name": "Airborne"
+    },
+    {
+      "color_rgb": "#00FF00",
+      "label": "Don't Catch Ledge",
+      "map_family_id": "aerial_movements",
+      "raw_fill_encoding": "style=31;fill=8",
+      "row": 11,
+      "sheet_name": "Airborne"
+    },
+    {
+      "color_rgb": "#009900",
+      "label": "Go Through Platform",
+      "map_family_id": "aerial_movements",
+      "raw_fill_encoding": "style=34;fill=9",
+      "row": 12,
+      "sheet_name": "Airborne"
+    },
+    {
+      "color_rgb": "#000000",
+      "label": "Action",
+      "map_family_id": "grounded_attacks",
+      "raw_fill_encoding": "style=1;fill=2",
+      "row": 1,
+      "sheet_name": "Standing"
+    },
+    {
+      "color_rgb": "#000000",
+      "label": "NEUTRAL",
+      "map_family_id": "grounded_attacks",
+      "raw_fill_encoding": "style=1;fill=2",
+      "row": 2,
+      "sheet_name": "Standing"
+    },
+    {
+      "color_rgb": "#FFFF00",
+      "label": "Jab",
+      "map_family_id": "grounded_attacks",
+      "raw_fill_encoding": "style=30;fill=6",
+      "row": 3,
+      "sheet_name": "Standing"
+    },
+    {
+      "color_rgb": "#000000",
+      "label": "UP",
+      "map_family_id": "grounded_attacks",
+      "raw_fill_encoding": "style=1;fill=2",
+      "row": 4,
+      "sheet_name": "Standing"
+    },
+    {
+      "color_rgb": "#0000FF",
+      "label": "U-Tilt",
+      "map_family_id": "grounded_attacks",
+      "raw_fill_encoding": "style=32;fill=7",
+      "row": 5,
+      "sheet_name": "Standing"
+    },
+    {
+      "color_rgb": "#0000CC",
+      "label": "\u2514 Turnaround U-Tilt",
+      "map_family_id": "grounded_attacks",
+      "raw_fill_encoding": "style=33;fill=8",
+      "row": 7,
+      "sheet_name": "Standing"
+    },
+    {
+      "color_rgb": "#000099",
+      "label": "U-Smash",
+      "map_family_id": "grounded_attacks",
+      "raw_fill_encoding": "style=34;fill=9",
+      "row": 8,
+      "sheet_name": "Standing"
+    },
+    {
+      "color_rgb": "#000000",
+      "label": "DOWN",
+      "map_family_id": "grounded_attacks",
+      "raw_fill_encoding": "style=1;fill=2",
+      "row": 9,
+      "sheet_name": "Standing"
+    },
+    {
+      "color_rgb": "#00FF00",
+      "label": "D-Tilt",
+      "map_family_id": "grounded_attacks",
+      "raw_fill_encoding": "style=35;fill=10",
+      "row": 10,
+      "sheet_name": "Standing"
+    },
+    {
+      "color_rgb": "#00CC00",
+      "label": "\u2514 Turnaround D-Tilt",
+      "map_family_id": "grounded_attacks",
+      "raw_fill_encoding": "style=36;fill=11",
+      "row": 12,
+      "sheet_name": "Standing"
+    },
+    {
+      "color_rgb": "#009900",
+      "label": "D-Smash",
+      "map_family_id": "grounded_attacks",
+      "raw_fill_encoding": "style=37;fill=12",
+      "row": 13,
+      "sheet_name": "Standing"
+    },
+    {
+      "color_rgb": "#000000",
+      "label": "SIDE",
+      "map_family_id": "grounded_attacks",
+      "raw_fill_encoding": "style=1;fill=2",
+      "row": 14,
+      "sheet_name": "Standing"
+    },
+    {
+      "color_rgb": "#FF0000",
+      "label": "F-Tilt",
+      "map_family_id": "grounded_attacks",
+      "raw_fill_encoding": "style=38;fill=13",
+      "row": 15,
+      "sheet_name": "Standing"
+    },
+    {
+      "color_rgb": "#CC0000",
+      "label": "\u251c Upward F-Tilt",
+      "map_family_id": "grounded_attacks",
+      "raw_fill_encoding": "style=39;fill=14",
+      "row": 16,
+      "sheet_name": "Standing"
+    },
+    {
+      "color_rgb": "#990000",
+      "label": "F-Smash",
+      "map_family_id": "grounded_attacks",
+      "raw_fill_encoding": "style=40;fill=15",
+      "row": 18,
+      "sheet_name": "Standing"
+    },
+    {
+      "color_rgb": "#660000",
+      "label": "\u251c Upward S-Smash",
+      "map_family_id": "grounded_attacks",
+      "raw_fill_encoding": "style=41;fill=16",
+      "row": 19,
+      "sheet_name": "Standing"
+    }
+  ]
+}

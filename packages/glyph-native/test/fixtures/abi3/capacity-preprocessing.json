@@ -1,0 +1,18 @@
+{
+  "mode": "MODE_ULTIMATE",
+  "remaps": [
+    {
+      "physical": "RF3",
+      "activates": "RF3"
+    },
+    {
+      "physical": "RF4",
+      "activates": "RF4"
+    },
+    {
+      "physical": "LT3",
+      "activates": "LT3"
+    }
+  ],
+  "socd": []
+}

@@ -1,0 +1,893 @@
+{
+  "dataset_id": "ssbu-13.0.1-gc-left-stick",
+  "input_source": "LEFT_STICK",
+  "map_variants": [
+    {
+      "context": {
+        "input_family": "MOVEMENT",
+        "movement_surface": "GROUND",
+        "source_state": "Standing",
+        "state_group": "GROUNDED",
+        "tap_jump": "OFF"
+      },
+      "dataset_id": "ssbu-13.0.1-gc-left-stick",
+      "input_source": "LEFT_STICK",
+      "label": "Grounded Movements / Standing / Ground (Tap Jump Off)",
+      "map_family_id": "grounded_movements",
+      "map_variant_id": "grounded_movements.standing.ground.tap_jump_off",
+      "png_paths": [
+        "IO Stick Maps/IO Stick Maps/Grounded Movements/Maps/Without Restrictor Gate/Standing/1 - Ground (Tap Jump Off).png"
+      ],
+      "png_role": "semantic_source",
+      "semantic_lookup_policy": "allowed",
+      "sheet_name": "Standing",
+      "source_authority": "AUTHORITATIVE_WORKBOOK",
+      "workbook_path": "IO Stick Maps/IO Stick Maps/Grounded Movements/Values & Maps.xlsx"
+    },
+    {
+      "context": {
+        "input_family": "MOVEMENT",
+        "movement_surface": "PLATFORM",
+        "source_state": "Standing",
+        "state_group": "GROUNDED",
+        "tap_jump": "OFF"
+      },
+      "dataset_id": "ssbu-13.0.1-gc-left-stick",
+      "input_source": "LEFT_STICK",
+      "label": "Grounded Movements / Standing / Platform (Tap Jump Off)",
+      "map_family_id": "grounded_movements",
+      "map_variant_id": "grounded_movements.standing.platform.tap_jump_off",
+      "png_paths": [
+        "IO Stick Maps/IO Stick Maps/Grounded Movements/Maps/Without Restrictor Gate/Standing/2 - Platform (Tap Jump Off).png"
+      ],
+      "png_role": "semantic_source",
+      "semantic_lookup_policy": "allowed",
+      "sheet_name": "Standing",
+      "source_authority": "AUTHORITATIVE_WORKBOOK",
+      "workbook_path": "IO Stick Maps/IO Stick Maps/Grounded Movements/Values & Maps.xlsx"
+    },
+    {
+      "context": {
+        "edge_context": "TEETER",
+        "input_family": "MOVEMENT",
+        "source_state": "Standing",
+        "state_group": "GROUNDED",
+        "tap_jump": "OFF"
+      },
+      "dataset_id": "ssbu-13.0.1-gc-left-stick",
+      "input_source": "LEFT_STICK",
+      "label": "Grounded Movements / Standing / Teeter (Tap Jump Off)",
+      "map_family_id": "grounded_movements",
+      "map_variant_id": "grounded_movements.standing.teeter.tap_jump_off",
+      "png_paths": [
+        "IO Stick Maps/IO Stick Maps/Grounded Movements/Maps/Without Restrictor Gate/Standing/3 - Teeter (Tap Jump Off).png"
+      ],
+      "png_role": "semantic_source",
+      "semantic_lookup_policy": "allowed",
+      "sheet_name": "Standing",
+      "source_authority": "AUTHORITATIVE_WORKBOOK",
+      "workbook_path": "IO Stick Maps/IO Stick Maps/Grounded Movements/Values & Maps.xlsx"
+    },
+    {
+      "context": {
+        "input_family": "MOVEMENT",
+        "movement_surface": "GROUND",
+        "source_state": "Standing",
+        "state_group": "GROUNDED",
+        "tap_jump": "ON"
+      },
+      "dataset_id": "ssbu-13.0.1-gc-left-stick",
+      "input_source": "LEFT_STICK",
+      "label": "Grounded Movements / Standing / Ground",
+      "map_family_id": "grounded_movements",
+      "map_variant_id": "grounded_movements.standing.ground.tap_jump_on",
+      "png_paths": [
+        "IO Stick Maps/IO Stick Maps/Grounded Movements/Maps/Without Restrictor Gate/Standing/4 - Ground.png"
+      ],
+      "png_role": "semantic_source",
+      "semantic_lookup_policy": "allowed",
+      "sheet_name": "Standing",
+      "source_authority": "AUTHORITATIVE_WORKBOOK",
+      "workbook_path": "IO Stick Maps/IO Stick Maps/Grounded Movements/Values & Maps.xlsx"
+    },
+    {
+      "context": {
+        "input_family": "MOVEMENT",
+        "movement_surface": "PLATFORM",
+        "source_state": "Standing",
+        "state_group": "GROUNDED",
+        "tap_jump": "ON"
+      },
+      "dataset_id": "ssbu-13.0.1-gc-left-stick",
+      "input_source": "LEFT_STICK",
+      "label": "Grounded Movements / Standing / Platform",
+      "map_family_id": "grounded_movements",
+      "map_variant_id": "grounded_movements.standing.platform.tap_jump_on",
+      "png_paths": [
+        "IO Stick Maps/IO Stick Maps/Grounded Movements/Maps/Without Restrictor Gate/Standing/5 - Platform.png"
+      ],
+      "png_role": "semantic_source",
+      "semantic_lookup_policy": "allowed",
+      "sheet_name": "Standing",
+      "source_authority": "AUTHORITATIVE_WORKBOOK",
+      "workbook_path": "IO Stick Maps/IO Stick Maps/Grounded Movements/Values & Maps.xlsx"
+    },
+    {
+      "context": {
+        "edge_context": "TEETER",
+        "input_family": "MOVEMENT",
+        "source_state": "Standing",
+        "state_group": "GROUNDED",
+        "tap_jump": "ON"
+      },
+      "dataset_id": "ssbu-13.0.1-gc-left-stick",
+      "input_source": "LEFT_STICK",
+      "label": "Grounded Movements / Standing / Teeter",
+      "map_family_id": "grounded_movements",
+      "map_variant_id": "grounded_movements.standing.teeter.tap_jump_on",
+      "png_paths": [
+        "IO Stick Maps/IO Stick Maps/Grounded Movements/Maps/Without Restrictor Gate/Standing/6 - Teeter.png"
+      ],
+      "png_role": "semantic_source",
+      "semantic_lookup_policy": "allowed",
+      "sheet_name": "Standing",
+      "source_authority": "AUTHORITATIVE_WORKBOOK",
+      "workbook_path": "IO Stick Maps/IO Stick Maps/Grounded Movements/Values & Maps.xlsx"
+    },
+    {
+      "context": {
+        "input_family": "MOVEMENT",
+        "movement_surface": "GROUND",
+        "source_state": "Walking",
+        "state_group": "GROUNDED",
+        "tap_jump": "OFF"
+      },
+      "dataset_id": "ssbu-13.0.1-gc-left-stick",
+      "input_source": "LEFT_STICK",
+      "label": "Grounded Movements / Walking / Ground (Tap Jump Off)",
+      "map_family_id": "grounded_movements",
+      "map_variant_id": "grounded_movements.walking.ground.tap_jump_off",
+      "png_paths": [
+        "IO Stick Maps/IO Stick Maps/Grounded Movements/Maps/Without Restrictor Gate/Walking/1 - Ground (Tap Jump Off).png"
+      ],
+      "png_role": "semantic_source",
+      "semantic_lookup_policy": "allowed",
+      "sheet_name": "Walking",
+      "source_authority": "AUTHORITATIVE_WORKBOOK",
+      "workbook_path": "IO Stick Maps/IO Stick Maps/Grounded Movements/Values & Maps.xlsx"
+    },
+    {
+      "context": {
+        "input_family": "MOVEMENT",
+        "movement_surface": "PLATFORM",
+        "source_state": "Walking",
+        "state_group": "GROUNDED",
+        "tap_jump": "OFF"
+      },
+      "dataset_id": "ssbu-13.0.1-gc-left-stick",
+      "input_source": "LEFT_STICK",
+      "label": "Grounded Movements / Walking / Platform (Tap Jump Off)",
+      "map_family_id": "grounded_movements",
+      "map_variant_id": "grounded_movements.walking.platform.tap_jump_off",
+      "png_paths": [
+        "IO Stick Maps/IO Stick Maps/Grounded Movements/Maps/Without Restrictor Gate/Walking/2 - Platform (Tap Jump Off).png"
+      ],
+      "png_role": "semantic_source",
+      "semantic_lookup_policy": "allowed",
+      "sheet_name": "Walking",
+      "source_authority": "AUTHORITATIVE_WORKBOOK",
+      "workbook_path": "IO Stick Maps/IO Stick Maps/Grounded Movements/Values & Maps.xlsx"
+    },
+    {
+      "context": {
+        "input_family": "MOVEMENT",
+        "movement_surface": "GROUND",
+        "source_state": "Walking",
+        "state_group": "GROUNDED",
+        "tap_jump": "ON"
+      },
+      "dataset_id": "ssbu-13.0.1-gc-left-stick",
+      "input_source": "LEFT_STICK",
+      "label": "Grounded Movements / Walking / Ground",
+      "map_family_id": "grounded_movements",
+      "map_variant_id": "grounded_movements.walking.ground.tap_jump_on",
+      "png_paths": [
+        "IO Stick Maps/IO Stick Maps/Grounded Movements/Maps/Without Restrictor Gate/Walking/3 - Ground.png"
+      ],
+      "png_role": "semantic_source",
+      "semantic_lookup_policy": "allowed",
+      "sheet_name": "Walking",
+      "source_authority": "AUTHORITATIVE_WORKBOOK",
+      "workbook_path": "IO Stick Maps/IO Stick Maps/Grounded Movements/Values & Maps.xlsx"
+    },
+    {
+      "context": {
+        "edge_context": "AT_EDGE",
+        "input_family": "MOVEMENT",
+        "movement_surface": "GROUND",
+        "source_state": "Walking",
+        "state_group": "GROUNDED",
+        "tap_jump": "ON"
+      },
+      "dataset_id": "ssbu-13.0.1-gc-left-stick",
+      "input_source": "LEFT_STICK",
+      "label": "Grounded Movements / Walking / Ground - At The Edge",
+      "map_family_id": "grounded_movements",
+      "map_variant_id": "grounded_movements.walking.ground.at_edge.tap_jump_on",
+      "png_paths": [
+        "IO Stick Maps/IO Stick Maps/Grounded Movements/Maps/Without Restrictor Gate/Walking/4 - Ground - At The Edge.png"
+      ],
+      "png_role": "semantic_source",
+      "semantic_lookup_policy": "allowed",
+      "sheet_name": "Walking",
+      "source_authority": "AUTHORITATIVE_WORKBOOK",
+      "workbook_path": "IO Stick Maps/IO Stick Maps/Grounded Movements/Values & Maps.xlsx"
+    },
+    {
+      "context": {
+        "input_family": "MOVEMENT",
+        "movement_surface": "PLATFORM",
+        "source_state": "Walking",
+        "state_group": "GROUNDED",
+        "tap_jump": "ON"
+      },
+      "dataset_id": "ssbu-13.0.1-gc-left-stick",
+      "input_source": "LEFT_STICK",
+      "label": "Grounded Movements / Walking / Platform",
+      "map_family_id": "grounded_movements",
+      "map_variant_id": "grounded_movements.walking.platform.tap_jump_on",
+      "png_paths": [
+        "IO Stick Maps/IO Stick Maps/Grounded Movements/Maps/Without Restrictor Gate/Walking/5 - Platform.png"
+      ],
+      "png_role": "semantic_source",
+      "semantic_lookup_policy": "allowed",
+      "sheet_name": "Walking",
+      "source_authority": "AUTHORITATIVE_WORKBOOK",
+      "workbook_path": "IO Stick Maps/IO Stick Maps/Grounded Movements/Values & Maps.xlsx"
+    },
+    {
+      "context": {
+        "edge_context": "AT_EDGE",
+        "input_family": "MOVEMENT",
+        "movement_surface": "PLATFORM",
+        "source_state": "Walking",
+        "state_group": "GROUNDED",
+        "tap_jump": "ON"
+      },
+      "dataset_id": "ssbu-13.0.1-gc-left-stick",
+      "input_source": "LEFT_STICK",
+      "label": "Grounded Movements / Walking / Platform - At The Edge",
+      "map_family_id": "grounded_movements",
+      "map_variant_id": "grounded_movements.walking.platform.at_edge.tap_jump_on",
+      "png_paths": [
+        "IO Stick Maps/IO Stick Maps/Grounded Movements/Maps/Without Restrictor Gate/Walking/6 - Platform - At The Edge.png"
+      ],
+      "png_role": "semantic_source",
+      "semantic_lookup_policy": "allowed",
+      "sheet_name": "Walking",
+      "source_authority": "AUTHORITATIVE_WORKBOOK",
+      "workbook_path": "IO Stick Maps/IO Stick Maps/Grounded Movements/Values & Maps.xlsx"
+    },
+    {
+      "context": {
+        "input_family": "MOVEMENT",
+        "source_state": "Running",
+        "state_group": "GROUNDED",
+        "tap_jump": "OFF"
+      },
+      "dataset_id": "ssbu-13.0.1-gc-left-stick",
+      "input_source": "LEFT_STICK",
+      "label": "Grounded Movements / Running / General (Tap Jump Off)",
+      "map_family_id": "grounded_movements",
+      "map_variant_id": "grounded_movements.running.general.tap_jump_off",
+      "png_paths": [
+        "IO Stick Maps/IO Stick Maps/Grounded Movements/Maps/Without Restrictor Gate/Running/1 - General (Tap Jump Off).png"
+      ],
+      "png_role": "semantic_source",
+      "semantic_lookup_policy": "allowed",
+      "sheet_name": "Running",
+      "source_authority": "AUTHORITATIVE_WORKBOOK",
+      "workbook_path": "IO Stick Maps/IO Stick Maps/Grounded Movements/Values & Maps.xlsx"
+    },
+    {
+      "context": {
+        "input_family": "MOVEMENT",
+        "source_state": "Running",
+        "state_group": "GROUNDED",
+        "tap_jump": "ON"
+      },
+      "dataset_id": "ssbu-13.0.1-gc-left-stick",
+      "input_source": "LEFT_STICK",
+      "label": "Grounded Movements / Running / General",
+      "map_family_id": "grounded_movements",
+      "map_variant_id": "grounded_movements.running.general.tap_jump_on",
+      "png_paths": [
+        "IO Stick Maps/IO Stick Maps/Grounded Movements/Maps/Without Restrictor Gate/Running/2 - General.png"
+      ],
+      "png_role": "semantic_source",
+      "semantic_lookup_policy": "allowed",
+      "sheet_name": "Running",
+      "source_authority": "AUTHORITATIVE_WORKBOOK",
+      "workbook_path": "IO Stick Maps/IO Stick Maps/Grounded Movements/Values & Maps.xlsx"
+    },
+    {
+      "context": {
+        "edge_context": "AT_EDGE",
+        "input_family": "MOVEMENT",
+        "source_state": "Running",
+        "state_group": "GROUNDED",
+        "tap_jump": "ON"
+      },
+      "dataset_id": "ssbu-13.0.1-gc-left-stick",
+      "input_source": "LEFT_STICK",
+      "label": "Grounded Movements / Running / General (At The Edge)",
+      "map_family_id": "grounded_movements",
+      "map_variant_id": "grounded_movements.running.general.at_edge.tap_jump_on",
+      "png_paths": [
+        "IO Stick Maps/IO Stick Maps/Grounded Movements/Maps/Without Restrictor Gate/Running/3 - General (At the Edge).png"
+      ],
+      "png_role": "semantic_source",
+      "semantic_lookup_policy": "allowed",
+      "sheet_name": "Running",
+      "source_authority": "AUTHORITATIVE_WORKBOOK",
+      "workbook_path": "IO Stick Maps/IO Stick Maps/Grounded Movements/Values & Maps.xlsx"
+    },
+    {
+      "context": {
+        "dash_context": "DASH",
+        "edge_context": "NONE",
+        "frame_window": "F15",
+        "input_family": "MOVEMENT",
+        "source_state": "Dashing",
+        "state_group": "GROUNDED",
+        "tap_jump": "OFF"
+      },
+      "dataset_id": "ssbu-13.0.1-gc-left-stick",
+      "input_source": "LEFT_STICK",
+      "label": "Grounded Movements / Dashing / Dash / F15 (No Tap Jump)",
+      "map_family_id": "grounded_movements",
+      "map_variant_id": "grounded_movements.dashing.dash.f15.tap_jump_off",
+      "png_paths": [
+        "IO Stick Maps/IO Stick Maps/Grounded Movements/Maps/Without Restrictor Gate/Dashing/Dash/1 - F15 (Tap Jump Off).png"
+      ],
+      "png_role": "semantic_source",
+      "semantic_lookup_policy": "allowed",
+      "sheet_name": "Dashing",
+      "source_authority": "AUTHORITATIVE_WORKBOOK",
+      "workbook_path": "IO Stick Maps/IO Stick Maps/Grounded Movements/Values & Maps.xlsx"
+    },
+    {
+      "context": {
+        "dash_context": "DASH",
+        "edge_context": "NONE",
+        "frame_window": "F16_ONWARD",
+        "input_family": "MOVEMENT",
+        "source_state": "Dashing",
+        "state_group": "GROUNDED",
+        "tap_jump": "OFF"
+      },
+      "dataset_id": "ssbu-13.0.1-gc-left-stick",
+      "input_source": "LEFT_STICK",
+      "label": "Grounded Movements / Dashing / Dash / F16 Onward (No Tap Jump)",
+      "map_family_id": "grounded_movements",
+      "map_variant_id": "grounded_movements.dashing.dash.f16_onward.tap_jump_off",
+      "png_paths": [
+        "IO Stick Maps/IO Stick Maps/Grounded Movements/Maps/Without Restrictor Gate/Dashing/Dash/2 - F16 Onward (No Tap Jump).png"
+      ],
+      "png_role": "semantic_source",
+      "semantic_lookup_policy": "allowed",
+      "sheet_name": "Dashing",
+      "source_authority": "AUTHORITATIVE_WORKBOOK",
+      "workbook_path": "IO Stick Maps/IO Stick Maps/Grounded Movements/Values & Maps.xlsx"
+    },
+    {
+      "context": {
+        "dash_context": "DASH",
+        "edge_context": "NONE",
+        "frame_window": "F15",
+        "input_family": "MOVEMENT",
+        "source_state": "Dashing",
+        "state_group": "GROUNDED",
+        "tap_jump": "ON"
+      },
+      "dataset_id": "ssbu-13.0.1-gc-left-stick",
+      "input_source": "LEFT_STICK",
+      "label": "Grounded Movements / Dashing / Dash / F15",
+      "map_family_id": "grounded_movements",
+      "map_variant_id": "grounded_movements.dashing.dash.f15.tap_jump_on",
+      "png_paths": [
+        "IO Stick Maps/IO Stick Maps/Grounded Movements/Maps/Without Restrictor Gate/Dashing/Dash/3 - F15.png"
+      ],
+      "png_role": "semantic_source",
+      "semantic_lookup_policy": "allowed",
+      "sheet_name": "Dashing",
+      "source_authority": "AUTHORITATIVE_WORKBOOK",
+      "workbook_path": "IO Stick Maps/IO Stick Maps/Grounded Movements/Values & Maps.xlsx"
+    },
+    {
+      "context": {
+        "dash_context": "DASH",
+        "edge_context": "AT_EDGE",
+        "frame_window": "F15",
+        "input_family": "MOVEMENT",
+        "source_state": "Dashing",
+        "state_group": "GROUNDED",
+        "tap_jump": "ON"
+      },
+      "dataset_id": "ssbu-13.0.1-gc-left-stick",
+      "input_source": "LEFT_STICK",
+      "label": "Grounded Movements / Dashing / Dash / F15 (At The Edge)",
+      "map_family_id": "grounded_movements",
+      "map_variant_id": "grounded_movements.dashing.dash.f15.at_edge.tap_jump_on",
+      "png_paths": [
+        "IO Stick Maps/IO Stick Maps/Grounded Movements/Maps/Without Restrictor Gate/Dashing/Dash/4 - F15 (At The Edge).png"
+      ],
+      "png_role": "semantic_source",
+      "semantic_lookup_policy": "allowed",
+      "sheet_name": "Dashing",
+      "source_authority": "AUTHORITATIVE_WORKBOOK",
+      "workbook_path": "IO Stick Maps/IO Stick Maps/Grounded Movements/Values & Maps.xlsx"
+    },
+    {
+      "context": {
+        "dash_context": "DASH",
+        "edge_context": "NONE",
+        "frame_window": "F16_ONWARD",
+        "input_family": "MOVEMENT",
+        "source_state": "Dashing",
+        "state_group": "GROUNDED",
+        "tap_jump": "ON"
+      },
+      "dataset_id": "ssbu-13.0.1-gc-left-stick",
+      "input_source": "LEFT_STICK",
+      "label": "Grounded Movements / Dashing / Dash / F16 Onward",
+      "map_family_id": "grounded_movements",
+      "map_variant_id": "grounded_movements.dashing.dash.f16_onward.tap_jump_on",
+      "png_paths": [
+        "IO Stick Maps/IO Stick Maps/Grounded Movements/Maps/Without Restrictor Gate/Dashing/Dash/5 - F16 Onward.png"
+      ],
+      "png_role": "semantic_source",
+      "semantic_lookup_policy": "allowed",
+      "sheet_name": "Dashing",
+      "source_authority": "AUTHORITATIVE_WORKBOOK",
+      "workbook_path": "IO Stick Maps/IO Stick Maps/Grounded Movements/Values & Maps.xlsx"
+    },
+    {
+      "context": {
+        "dash_context": "DASH",
+        "edge_context": "AT_EDGE",
+        "frame_window": "F16_ONWARD",
+        "input_family": "MOVEMENT",
+        "source_state": "Dashing",
+        "state_group": "GROUNDED",
+        "tap_jump": "ON"
+      },
+      "dataset_id": "ssbu-13.0.1-gc-left-stick",
+      "input_source": "LEFT_STICK",
+      "label": "Grounded Movements / Dashing / Dash / F16 Onward (At The Edge)",
+      "map_family_id": "grounded_movements",
+      "map_variant_id": "grounded_movements.dashing.dash.f16_onward.at_edge.tap_jump_on",
+      "png_paths": [
+        "IO Stick Maps/IO Stick Maps/Grounded Movements/Maps/Without Restrictor Gate/Dashing/Dash/6 - F16 Onward (At The Edge).png"
+      ],
+      "png_role": "semantic_source",
+      "semantic_lookup_policy": "allowed",
+      "sheet_name": "Dashing",
+      "source_authority": "AUTHORITATIVE_WORKBOOK",
+      "workbook_path": "IO Stick Maps/IO Stick Maps/Grounded Movements/Values & Maps.xlsx"
+    },
+    {
+      "context": {
+        "dash_context": "DASH_TO_RUN",
+        "edge_context": "NONE",
+        "frame_window": "F2_TO_F6",
+        "input_family": "MOVEMENT",
+        "source_state": "Dashing",
+        "state_group": "GROUNDED",
+        "tap_jump": "OFF"
+      },
+      "dataset_id": "ssbu-13.0.1-gc-left-stick",
+      "input_source": "LEFT_STICK",
+      "label": "Grounded Movements / Dashing / Dash to Run / F2 to F6 (No Tap Jump)",
+      "map_family_id": "grounded_movements",
+      "map_variant_id": "grounded_movements.dashing.dash_to_run.f2_to_f6.tap_jump_off",
+      "png_paths": [
+        "IO Stick Maps/IO Stick Maps/Grounded Movements/Maps/Without Restrictor Gate/Dashing/Dash to Run/1 - F2 to F6 (Tap Jump Off).png"
+      ],
+      "png_role": "semantic_source",
+      "semantic_lookup_policy": "allowed",
+      "sheet_name": "Dashing",
+      "source_authority": "AUTHORITATIVE_WORKBOOK",
+      "workbook_path": "IO Stick Maps/IO Stick Maps/Grounded Movements/Values & Maps.xlsx"
+    },
+    {
+      "context": {
+        "dash_context": "DASH_TO_RUN",
+        "edge_context": "NONE",
+        "frame_window": "F7_TO_RUN_TRANSITION_1",
+        "input_family": "MOVEMENT",
+        "source_state": "Dashing",
+        "state_group": "GROUNDED",
+        "tap_jump": "OFF"
+      },
+      "dataset_id": "ssbu-13.0.1-gc-left-stick",
+      "input_source": "LEFT_STICK",
+      "label": "Grounded Movements / Dashing / Dash to Run / F7 to Run Transition-1 (No Tap Jump)",
+      "map_family_id": "grounded_movements",
+      "map_variant_id": "grounded_movements.dashing.dash_to_run.f7_to_run_transition_1.tap_jump_off",
+      "png_paths": [
+        "IO Stick Maps/IO Stick Maps/Grounded Movements/Maps/Without Restrictor Gate/Dashing/Dash to Run/2 - F7 to Run Transition-1 (Tap Jump Off).png"
+      ],
+      "png_role": "semantic_source",
+      "semantic_lookup_policy": "allowed",
+      "sheet_name": "Dashing",
+      "source_authority": "AUTHORITATIVE_WORKBOOK",
+      "workbook_path": "IO Stick Maps/IO Stick Maps/Grounded Movements/Values & Maps.xlsx"
+    },
+    {
+      "context": {
+        "dash_context": "DASH_TO_RUN",
+        "edge_context": "NONE",
+        "frame_window": "RUN_TRANSITION",
+        "input_family": "MOVEMENT",
+        "source_state": "Dashing",
+        "state_group": "GROUNDED",
+        "tap_jump": "OFF"
+      },
+      "dataset_id": "ssbu-13.0.1-gc-left-stick",
+      "input_source": "LEFT_STICK",
+      "label": "Grounded Movements / Dashing / Dash to Run / Run Transition (No Tap Jump)",
+      "map_family_id": "grounded_movements",
+      "map_variant_id": "grounded_movements.dashing.dash_to_run.run_transition.tap_jump_off",
+      "png_paths": [
+        "IO Stick Maps/IO Stick Maps/Grounded Movements/Maps/Without Restrictor Gate/Dashing/Dash to Run/3 - Run Transition (Tap Jump Off).png"
+      ],
+      "png_role": "semantic_source",
+      "semantic_lookup_policy": "allowed",
+      "sheet_name": "Dashing",
+      "source_authority": "AUTHORITATIVE_WORKBOOK",
+      "workbook_path": "IO Stick Maps/IO Stick Maps/Grounded Movements/Values & Maps.xlsx"
+    },
+    {
+      "context": {
+        "dash_context": "DASH_TO_RUN",
+        "edge_context": "NONE",
+        "frame_window": "F2_TO_F6",
+        "input_family": "MOVEMENT",
+        "source_state": "Dashing",
+        "state_group": "GROUNDED",
+        "tap_jump": "ON"
+      },
+      "dataset_id": "ssbu-13.0.1-gc-left-stick",
+      "input_source": "LEFT_STICK",
+      "label": "Grounded Movements / Dashing / Dash to Run / F2 to F6",
+      "map_family_id": "grounded_movements",
+      "map_variant_id": "grounded_movements.dashing.dash_to_run.f2_to_f6.tap_jump_on",
+      "png_paths": [
+        "IO Stick Maps/IO Stick Maps/Grounded Movements/Maps/Without Restrictor Gate/Dashing/Dash to Run/4 - F2 to F6.png"
+      ],
+      "png_role": "semantic_source",
+      "semantic_lookup_policy": "allowed",
+      "sheet_name": "Dashing",
+      "source_authority": "AUTHORITATIVE_WORKBOOK",
+      "workbook_path": "IO Stick Maps/IO Stick Maps/Grounded Movements/Values & Maps.xlsx"
+    },
+    {
+      "context": {
+        "dash_context": "DASH_TO_RUN",
+        "edge_context": "AT_EDGE",
+        "frame_window": "F2_TO_F6",
+        "input_family": "MOVEMENT",
+        "source_state": "Dashing",
+        "state_group": "GROUNDED",
+        "tap_jump": "ON"
+      },
+      "dataset_id": "ssbu-13.0.1-gc-left-stick",
+      "input_source": "LEFT_STICK",
+      "label": "Grounded Movements / Dashing / Dash to Run / F2 to F6 (At The Edge)",
+      "map_family_id": "grounded_movements",
+      "map_variant_id": "grounded_movements.dashing.dash_to_run.f2_to_f6.at_edge.tap_jump_on",
+      "png_paths": [
+        "IO Stick Maps/IO Stick Maps/Grounded Movements/Maps/Without Restrictor Gate/Dashing/Dash to Run/5 - F2 to F6 (At The Edge).png"
+      ],
+      "png_role": "semantic_source",
+      "semantic_lookup_policy": "allowed",
+      "sheet_name": "Dashing",
+      "source_authority": "AUTHORITATIVE_WORKBOOK",
+      "workbook_path": "IO Stick Maps/IO Stick Maps/Grounded Movements/Values & Maps.xlsx"
+    },
+    {
+      "context": {
+        "dash_context": "DASH_TO_RUN",
+        "edge_context": "NONE",
+        "frame_window": "F7_TO_RUN_TRANSITION_1",
+        "input_family": "MOVEMENT",
+        "source_state": "Dashing",
+        "state_group": "GROUNDED",
+        "tap_jump": "ON"
+      },
+      "dataset_id": "ssbu-13.0.1-gc-left-stick",
+      "input_source": "LEFT_STICK",
+      "label": "Grounded Movements / Dashing / Dash to Run / F7 to Run Transition-1",
+      "map_family_id": "grounded_movements",
+      "map_variant_id": "grounded_movements.dashing.dash_to_run.f7_to_run_transition_1.tap_jump_on",
+      "png_paths": [
+        "IO Stick Maps/IO Stick Maps/Grounded Movements/Maps/Without Restrictor Gate/Dashing/Dash to Run/6 - F7 to Run Transition-1.png"
+      ],
+      "png_role": "semantic_source",
+      "semantic_lookup_policy": "allowed",
+      "sheet_name": "Dashing",
+      "source_authority": "AUTHORITATIVE_WORKBOOK",
+      "workbook_path": "IO Stick Maps/IO Stick Maps/Grounded Movements/Values & Maps.xlsx"
+    },
+    {
+      "context": {
+        "dash_context": "DASH_TO_RUN",
+        "edge_context": "AT_EDGE",
+        "frame_window": "F7_TO_RUN_TRANSITION_1",
+        "input_family": "MOVEMENT",
+        "source_state": "Dashing",
+        "state_group": "GROUNDED",
+        "tap_jump": "ON"
+      },
+      "dataset_id": "ssbu-13.0.1-gc-left-stick",
+      "input_source": "LEFT_STICK",
+      "label": "Grounded Movements / Dashing / Dash to Run / F7 to Run Transition-1 (At The Edge)",
+      "map_family_id": "grounded_movements",
+      "map_variant_id": "grounded_movements.dashing.dash_to_run.f7_to_run_transition_1.at_edge.tap_jump_on",
+      "png_paths": [
+        "IO Stick Maps/IO Stick Maps/Grounded Movements/Maps/Without Restrictor Gate/Dashing/Dash to Run/7 - F7 to Run Transition-1 (At The Edge).png"
+      ],
+      "png_role": "semantic_source",
+      "semantic_lookup_policy": "allowed",
+      "sheet_name": "Dashing",
+      "source_authority": "AUTHORITATIVE_WORKBOOK",
+      "workbook_path": "IO Stick Maps/IO Stick Maps/Grounded Movements/Values & Maps.xlsx"
+    },
+    {
+      "context": {
+        "dash_context": "DASH_TO_RUN",
+        "edge_context": "NONE",
+        "frame_window": "RUN_TRANSITION",
+        "input_family": "MOVEMENT",
+        "source_state": "Dashing",
+        "state_group": "GROUNDED",
+        "tap_jump": "ON"
+      },
+      "dataset_id": "ssbu-13.0.1-gc-left-stick",
+      "input_source": "LEFT_STICK",
+      "label": "Grounded Movements / Dashing / Dash to Run / Run Transition",
+      "map_family_id": "grounded_movements",
+      "map_variant_id": "grounded_movements.dashing.dash_to_run.run_transition.tap_jump_on",
+      "png_paths": [
+        "IO Stick Maps/IO Stick Maps/Grounded Movements/Maps/Without Restrictor Gate/Dashing/Dash to Run/8 - Run Transition.png"
+      ],
+      "png_role": "semantic_source",
+      "semantic_lookup_policy": "allowed",
+      "sheet_name": "Dashing",
+      "source_authority": "AUTHORITATIVE_WORKBOOK",
+      "workbook_path": "IO Stick Maps/IO Stick Maps/Grounded Movements/Values & Maps.xlsx"
+    },
+    {
+      "context": {
+        "dash_context": "DASH_TO_RUN",
+        "edge_context": "AT_EDGE",
+        "frame_window": "RUN_TRANSITION",
+        "input_family": "MOVEMENT",
+        "source_state": "Dashing",
+        "state_group": "GROUNDED",
+        "tap_jump": "ON"
+      },
+      "dataset_id": "ssbu-13.0.1-gc-left-stick",
+      "input_source": "LEFT_STICK",
+      "label": "Grounded Movements / Dashing / Dash to Run / Run Transition (At The Edge)",
+      "map_family_id": "grounded_movements",
+      "map_variant_id": "grounded_movements.dashing.dash_to_run.run_transition.at_edge.tap_jump_on",
+      "png_paths": [
+        "IO Stick Maps/IO Stick Maps/Grounded Movements/Maps/Without Restrictor Gate/Dashing/Dash to Run/9 - Run Transition (At The Edge).png"
+      ],
+      "png_role": "semantic_source",
+      "semantic_lookup_policy": "allowed",
+      "sheet_name": "Dashing",
+      "source_authority": "AUTHORITATIVE_WORKBOOK",
+      "workbook_path": "IO Stick Maps/IO Stick Maps/Grounded Movements/Values & Maps.xlsx"
+    },
+    {
+      "context": {
+        "input_family": "MOVEMENT",
+        "source_state": "Crouching",
+        "state_group": "GROUNDED",
+        "tap_jump": "OFF"
+      },
+      "dataset_id": "ssbu-13.0.1-gc-left-stick",
+      "input_source": "LEFT_STICK",
+      "label": "Grounded Movements / Crouching / General (Tap Jump Off)",
+      "map_family_id": "grounded_movements",
+      "map_variant_id": "grounded_movements.crouching.general.tap_jump_off",
+      "png_paths": [
+        "IO Stick Maps/IO Stick Maps/Grounded Movements/Maps/Without Restrictor Gate/Crouching/1 - General (Tap Jump Off).png"
+      ],
+      "png_role": "semantic_source",
+      "semantic_lookup_policy": "allowed",
+      "sheet_name": "Crouching",
+      "source_authority": "AUTHORITATIVE_WORKBOOK",
+      "workbook_path": "IO Stick Maps/IO Stick Maps/Grounded Movements/Values & Maps.xlsx"
+    },
+    {
+      "context": {
+        "input_family": "MOVEMENT",
+        "source_state": "Crouching",
+        "state_group": "GROUNDED",
+        "tap_jump": "ON"
+      },
+      "dataset_id": "ssbu-13.0.1-gc-left-stick",
+      "input_source": "LEFT_STICK",
+      "label": "Grounded Movements / Crouching / General",
+      "map_family_id": "grounded_movements",
+      "map_variant_id": "grounded_movements.crouching.general.tap_jump_on",
+      "png_paths": [
+        "IO Stick Maps/IO Stick Maps/Grounded Movements/Maps/Without Restrictor Gate/Crouching/2 - General.png"
+      ],
+      "png_role": "semantic_source",
+      "semantic_lookup_policy": "allowed",
+      "sheet_name": "Crouching",
+      "source_authority": "AUTHORITATIVE_WORKBOOK",
+      "workbook_path": "IO Stick Maps/IO Stick Maps/Grounded Movements/Values & Maps.xlsx"
+    },
+    {
+      "context": {
+        "input_family": "MOVEMENT",
+        "source_state": "Airborne",
+        "state_group": "AIRBORNE",
+        "tap_jump": "OFF"
+      },
+      "dataset_id": "ssbu-13.0.1-gc-left-stick",
+      "input_source": "LEFT_STICK",
+      "label": "Aerial Movements / General (Tap Jump Off)",
+      "map_family_id": "aerial_movements",
+      "map_variant_id": "aerial_movements.general.tap_jump_off",
+      "png_paths": [
+        "IO Stick Maps/IO Stick Maps/Aerial Movements/Maps/Without Restrictor Gate/1 - General (Tap Jump Off).png"
+      ],
+      "png_role": "semantic_source",
+      "semantic_lookup_policy": "allowed",
+      "sheet_name": "Airborne",
+      "source_authority": "AUTHORITATIVE_WORKBOOK",
+      "workbook_path": "IO Stick Maps/IO Stick Maps/Aerial Movements/Values & Maps.xlsx"
+    },
+    {
+      "context": {
+        "input_family": "MOVEMENT",
+        "source_state": "Airborne",
+        "state_group": "AIRBORNE",
+        "tap_jump": "ON"
+      },
+      "dataset_id": "ssbu-13.0.1-gc-left-stick",
+      "input_source": "LEFT_STICK",
+      "label": "Aerial Movements / General",
+      "map_family_id": "aerial_movements",
+      "map_variant_id": "aerial_movements.general.tap_jump_on",
+      "png_paths": [
+        "IO Stick Maps/IO Stick Maps/Aerial Movements/Maps/Without Restrictor Gate/2 - General.png"
+      ],
+      "png_role": "semantic_source",
+      "semantic_lookup_policy": "allowed",
+      "sheet_name": "Airborne",
+      "source_authority": "AUTHORITATIVE_WORKBOOK",
+      "workbook_path": "IO Stick Maps/IO Stick Maps/Aerial Movements/Values & Maps.xlsx"
+    },
+    {
+      "context": {
+        "air_context": "RUN_OFF_FIRST_4F",
+        "input_family": "MOVEMENT",
+        "source_state": "Airborne",
+        "state_group": "AIRBORNE"
+      },
+      "dataset_id": "ssbu-13.0.1-gc-left-stick",
+      "input_source": "LEFT_STICK",
+      "label": "Airborne / 3 - Run Off First 4F",
+      "map_family_id": "aerial_movements",
+      "map_variant_id": "aerial_movements.airborne.run_off_first_4f",
+      "png_paths": [
+        "IO Stick Maps/IO Stick Maps/Aerial Movements/Maps/Without Restrictor Gate/3 - Run Off First 4F.png"
+      ],
+      "png_role": "semantic_source",
+      "semantic_lookup_policy": "allowed",
+      "sheet_name": "Airborne",
+      "source_authority": "AUTHORITATIVE_WORKBOOK",
+      "workbook_path": "IO Stick Maps/IO Stick Maps/Aerial Movements/Values & Maps.xlsx"
+    },
+    {
+      "context": {
+        "input_family": "ATTACK",
+        "source_state": "Standing",
+        "state_group": "GROUNDED"
+      },
+      "dataset_id": "ssbu-13.0.1-gc-left-stick",
+      "input_source": "LEFT_STICK",
+      "label": "Grounded Attacks / Standing / Neutral",
+      "map_family_id": "grounded_attacks",
+      "map_variant_id": "grounded_attacks.standing.neutral",
+      "png_paths": [
+        "IO Stick Maps/IO Stick Maps/Grounded Attacks/Maps/Without Restrictor Gate/Standing/5 - Neutral.png"
+      ],
+      "png_role": "semantic_source",
+      "semantic_lookup_policy": "allowed",
+      "sheet_name": "Standing",
+      "source_authority": "AUTHORITATIVE_WORKBOOK",
+      "workbook_path": "IO Stick Maps/IO Stick Maps/Grounded Attacks/Values & Maps.xlsx"
+    },
+    {
+      "context": {
+        "facing": "RIGHT",
+        "input_family": "ATTACK",
+        "source_state": "Standing",
+        "state_group": "GROUNDED"
+      },
+      "dataset_id": "ssbu-13.0.1-gc-left-stick",
+      "input_source": "LEFT_STICK",
+      "label": "Grounded Attacks / Standing / Forward",
+      "map_family_id": "grounded_attacks",
+      "map_variant_id": "grounded_attacks.standing.forward",
+      "png_paths": [
+        "IO Stick Maps/IO Stick Maps/Grounded Attacks/Maps/Without Restrictor Gate/Standing/6 - Forward.png"
+      ],
+      "png_role": "semantic_source",
+      "semantic_lookup_policy": "allowed",
+      "sheet_name": "Standing",
+      "source_authority": "AUTHORITATIVE_WORKBOOK",
+      "workbook_path": "IO Stick Maps/IO Stick Maps/Grounded Attacks/Values & Maps.xlsx"
+    },
+    {
+      "context": {
+        "input_family": "SPECIAL",
+        "source_state": "Standing",
+        "special_input_frame": 1,
+        "state_group": "GROUNDED"
+      },
+      "dataset_id": "ssbu-13.0.1-gc-left-stick",
+      "input_source": "LEFT_STICK",
+      "label": "Standing / Frame one",
+      "map_family_id": "special_action_selection",
+      "map_variant_id": "special_action_selection.standing.frame_one",
+      "png_paths": [],
+      "sheet_name": "Specials (need weak up b)",
+      "source_authority": "OWNER_APPROVED_RULE",
+      "workbook_path": "Analog Input Mappings manual checks.xlsx"
+    },
+    {
+      "context": {
+        "input_family": "SPECIAL",
+        "source_state": "Crouching",
+        "special_input_frame": 1,
+        "state_group": "GROUNDED"
+      },
+      "dataset_id": "ssbu-13.0.1-gc-left-stick",
+      "input_source": "LEFT_STICK",
+      "label": "Crouching / Frame one",
+      "map_family_id": "special_action_selection",
+      "map_variant_id": "special_action_selection.crouching.frame_one",
+      "png_paths": [],
+      "sheet_name": "Specials (need weak up b)",
+      "source_authority": "OWNER_APPROVED_RULE",
+      "workbook_path": "Analog Input Mappings manual checks.xlsx"
+    },
+    {
+      "context": {
+        "input_family": "SPECIAL",
+        "source_state": "Airborne",
+        "special_input_frame": 1,
+        "state_group": "AIRBORNE"
+      },
+      "dataset_id": "ssbu-13.0.1-gc-left-stick",
+      "input_source": "LEFT_STICK",
+      "label": "Airborne / Frame one",
+      "map_family_id": "special_action_selection",
+      "map_variant_id": "special_action_selection.airborne.frame_one",
+      "png_paths": [],
+      "sheet_name": "Specials (need weak up b)",
+      "source_authority": "OWNER_APPROVED_RULE",
+      "workbook_path": "Analog Input Mappings manual checks.xlsx"
+    }
+  ]
+}

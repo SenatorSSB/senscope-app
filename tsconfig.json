@@ -1,0 +1,44 @@
+{
+  "files": [],
+  "references": [
+    {
+      "path": "./packages/domain"
+    },
+    {
+      "path": "./packages/modifier-assets"
+    },
+    {
+      "path": "./packages/glyph-native"
+    },
+    {
+      "path": "./packages/glyph-project"
+    },
+    {
+      "path": "./packages/controller-targets"
+    },
+    {
+      "path": "./packages/realization-solvers"
+    },
+    {
+      "path": "./packages/dataset"
+    },
+    {
+      "path": "./packages/export-adapters"
+    },
+    {
+      "path": "./packages/solver"
+    },
+    {
+      "path": "./packages/target-generators"
+    },
+    {
+      "path": "./packages/glyph-protocol"
+    },
+    {
+      "path": "./packages/glyph-device"
+    },
+    {
+      "path": "./apps/web"
+    }
+  ]
+}

@@ -1,0 +1,347 @@
+{
+  "origin": "Glyph 16015011f9c84a82c8c5346a08380c4117331508, tools/fixtures/ultimate_abi3/matrix.py bad_bodies(). Offsets refer to its public fixed profile with a second map, point and two trigger rules.",
+  "base": "474e503503000300e600010402050102020302000401010101000000e7298560afc19a2b38cbf554669262e3fadbd4166c9ee0561bfdcc9e4292fce6a63a104fcd57429905aa1dc0076291342f6cdd2a4a0f49ca5f7193ff81583d29ffffffff0000000000000000010023000000000000010000000200010100000002000000030300110101120001140200000400040000010102020303040405050606070708081c1c801ce41c1c808080e4801ce480e4e4e44d4dd5470001ffff010000000110000000ffffff000000000105000001ffffff00000000010a00000000ffff000001ffff01",
+  "resignedChanges": [
+    {
+      "label": "magic",
+      "offset": 0,
+      "hex": "58585858"
+    },
+    {
+      "label": "encoding",
+      "offset": 4,
+      "hex": "04"
+    },
+    {
+      "label": "abi",
+      "offset": 6,
+      "hex": "04"
+    },
+    {
+      "label": "encoded-size",
+      "offset": 8,
+      "hex": "00"
+    },
+    {
+      "label": "zero-effects",
+      "offset": 17,
+      "hex": "00"
+    },
+    {
+      "label": "dpad",
+      "offset": 19,
+      "hex": "08"
+    },
+    {
+      "label": "policy",
+      "offset": 22,
+      "hex": "06"
+    },
+    {
+      "label": "reserved",
+      "offset": 26,
+      "hex": "01"
+    },
+    {
+      "label": "tail-reserved",
+      "offset": 98,
+      "hex": "01"
+    },
+    {
+      "label": "context",
+      "offset": 28,
+      "hex": "00"
+    },
+    {
+      "label": "bad-gate",
+      "offset": 92,
+      "hex": "0140"
+    },
+    {
+      "label": "descriptor",
+      "offset": 104,
+      "hex": "0080"
+    },
+    {
+      "label": "all-count",
+      "offset": 104,
+      "hex": "03"
+    },
+    {
+      "label": "any-count",
+      "offset": 104,
+      "hex": "14"
+    },
+    {
+      "label": "none-count",
+      "offset": 104,
+      "hex": "4001"
+    },
+    {
+      "label": "zero-token-input",
+      "offset": 106,
+      "hex": "0010"
+    },
+    {
+      "label": "original-menu",
+      "offset": 106,
+      "hex": "31"
+    },
+    {
+      "label": "remapped-menu",
+      "offset": 106,
+      "hex": "3110"
+    },
+    {
+      "label": "forward",
+      "offset": 106,
+      "hex": "0230"
+    },
+    {
+      "label": "self",
+      "offset": 106,
+      "hex": "0130"
+    },
+    {
+      "label": "downstream",
+      "offset": 106,
+      "hex": "0120"
+    },
+    {
+      "label": "history",
+      "offset": 106,
+      "hex": "0140"
+    },
+    {
+      "label": "digital-predicate",
+      "offset": 106,
+      "hex": "0150"
+    },
+    {
+      "label": "modifier-predicate",
+      "offset": 106,
+      "hex": "0160"
+    },
+    {
+      "label": "input-id",
+      "offset": 106,
+      "hex": "3d"
+    },
+    {
+      "label": "predicate-total",
+      "offset": 25,
+      "hex": "03"
+    },
+    {
+      "label": "digital-bit",
+      "offset": 110,
+      "hex": "80"
+    },
+    {
+      "label": "role",
+      "offset": 111,
+      "hex": "ff"
+    },
+    {
+      "label": "bundle-duplicate",
+      "offset": 113,
+      "hex": "00"
+    },
+    {
+      "label": "group-source",
+      "offset": 128,
+      "hex": "3d"
+    },
+    {
+      "label": "group-menu",
+      "offset": 128,
+      "hex": "31"
+    },
+    {
+      "label": "group-order",
+      "offset": 131,
+      "hex": "03"
+    },
+    {
+      "label": "base-ref",
+      "offset": 129,
+      "hex": "ff"
+    },
+    {
+      "label": "ov-count",
+      "offset": 130,
+      "hex": "09"
+    },
+    {
+      "label": "ov-pred",
+      "offset": 140,
+      "hex": "ff"
+    },
+    {
+      "label": "ov-bundle",
+      "offset": 141,
+      "hex": "ff"
+    },
+    {
+      "label": "map-duplicate",
+      "offset": 162,
+      "hex": "000001010202030304040505060607070808"
+    },
+    {
+      "label": "fixed-duplicate",
+      "offset": 182,
+      "hex": "4d4d"
+    },
+    {
+      "label": "effect-target",
+      "offset": 184,
+      "hex": "02"
+    },
+    {
+      "label": "effect-gate",
+      "offset": 186,
+      "hex": "0150"
+    },
+    {
+      "label": "required-role",
+      "offset": 188,
+      "hex": "ffff"
+    },
+    {
+      "label": "conflicting-role",
+      "offset": 190,
+      "hex": "01"
+    },
+    {
+      "label": "asset-ref",
+      "offset": 192,
+      "hex": "ff"
+    },
+    {
+      "label": "x-select",
+      "offset": 193,
+      "hex": "03"
+    },
+    {
+      "label": "y-select",
+      "offset": 193,
+      "hex": "0c"
+    },
+    {
+      "label": "unknown-kind",
+      "offset": 193,
+      "hex": "40"
+    },
+    {
+      "label": "fixed-selector",
+      "offset": 193,
+      "hex": "11"
+    },
+    {
+      "label": "axis-mask",
+      "offset": 194,
+      "hex": "10"
+    },
+    {
+      "label": "priority-duplicate",
+      "offset": 197,
+      "hex": "01"
+    },
+    {
+      "label": "fallback-missing",
+      "offset": 197,
+      "hex": "88"
+    },
+    {
+      "label": "fallback-gate",
+      "offset": 198,
+      "hex": "0000"
+    },
+    {
+      "label": "trigger-target",
+      "offset": 220,
+      "hex": "02"
+    },
+    {
+      "label": "trigger-gate",
+      "offset": 222,
+      "hex": "0150"
+    },
+    {
+      "label": "trigger-priority",
+      "offset": 226,
+      "hex": "00"
+    },
+    {
+      "label": "count-plus-one-0",
+      "offset": 10,
+      "hex": "61"
+    },
+    {
+      "label": "count-plus-one-1",
+      "offset": 11,
+      "hex": "3c"
+    },
+    {
+      "label": "count-plus-one-2",
+      "offset": 12,
+      "hex": "81"
+    },
+    {
+      "label": "count-plus-one-3",
+      "offset": 13,
+      "hex": "bc"
+    },
+    {
+      "label": "count-plus-one-4",
+      "offset": 14,
+      "hex": "11"
+    },
+    {
+      "label": "count-plus-one-5",
+      "offset": 15,
+      "hex": "81"
+    },
+    {
+      "label": "count-plus-one-6",
+      "offset": 16,
+      "hex": "81"
+    },
+    {
+      "label": "count-plus-one-7",
+      "offset": 17,
+      "hex": "81"
+    },
+    {
+      "label": "count-plus-one-8",
+      "offset": 18,
+      "hex": "21"
+    },
+    {
+      "label": "bundle-opposites-0",
+      "offset": 108,
+      "hex": "03"
+    },
+    {
+      "label": "bundle-opposites-1",
+      "offset": 108,
+      "hex": "0c"
+    },
+    {
+      "label": "bundle-opposites-2",
+      "offset": 108,
+      "hex": "30"
+    },
+    {
+      "label": "bundle-opposites-3",
+      "offset": 108,
+      "hex": "c0"
+    },
+    {
+      "label": "clean-mask-overlap",
+      "offset": 194,
+      "hex": "0101"
+    }
+  ],
+  "unusedPoolBody": "474e5035030003009a00000000010001020200000000000000000000e7298560afc19a2b38cbf554669262e3fadbd4166c9ee0561bfdcc9e4292fce696fa25df0e521cc33fddf119adeda7863ba08c1899d68b7c846223a7077af670000000000000000000000000000200000000000000000000000000000000000000004d15808000ffffff000000000110000001ffffff0000000001100000"
+}

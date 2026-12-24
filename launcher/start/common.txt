@@ -1,0 +1,38 @@
+Senscope beta 1 for Glyph Mk6
+
+Getting started
+
+Senscope opens in Google Chrome on this computer. You can keep your usual default browser. Use Open again if you close the tab. For step-by-step lessons, open Handbook in the top bar.
+
+• To try a new layout, choose Create a profile offline. If you have saved profiles, choose New profile. You can test buttons in Controller → Inputs → Try holds.
+• To edit a layout you play with, start with Download from Glyph below.
+• To open a project file, choose Open or import a file or Open / Import in My Profiles.
+
+Save locally keeps a project in this Chrome profile. Use File / Share → Export project backup to keep a separate file before switching computers or clearing browser data.
+
+Edit your Glyph
+
+Use the matching Glyph Ultimate Expanded beta on a Glyph Mk6. Senscope does not install firmware. Before switching from other firmware, back up using its own tools. Fresh Install erases profiles and settings.
+
+1. Plug Glyph into the computer. After startup, press MB1 and choose Connect to Configurator.
+2. In Senscope, choose Glyph → Download from Glyph and select the controller.
+3. Under Profile sets · backups and agent tools, choose Export saved set for a backup.
+4. Choose Edit beside a profile. After editing, choose Prepare for Glyph and replace the original or add a copy. To reorder or remove profiles, work directly in the list.
+5. Check the Working copy and Startup defaults. Upload to Glyph replaces the complete list, even for one change. Click once and keep USB connected until Saved to Glyph appears. Disconnect and restart Glyph before playing.
+
+Long lists can slow down startup, switching and transfers. Recheck RGB brightness after Configurator use. It can revert.
+
+If an upload is interrupted, keep the same Chrome profile and any recovery file. Open Handbook and search for “If an upload stops” to check what was saved before retrying.
+
+Before quitting, save your work and let any upload finish. Choose Quit Senscope in the launcher window.
+
+Optional AI help
+
+You can plan a layout in chat. To have a coding agent build and test a profile, give it the separate Senscope source folder and terminal access. The command-line tools need Node.js and npm. Direct USB access also needs Python and pySerial.
+https://github.com/SenatorSSB/senscope-app#with-an-external-assistant
+
+Report a bug at https://github.com/SenatorSSB/senscope-app/issues
+Keep personal profiles and identifying information private.
+For commercial licensing, email senator.git@gmail.com.
+Thanks to IKA (@ikaboomTV) for the GameCube adapter stick research and Meshima_ (@Meshima_) for Ultimate Params 13.0.1. See Notices/SUPPLEMENT.md for the full credits.
+See Notices for the Senscope Community License, source credits and separate third-party licenses.

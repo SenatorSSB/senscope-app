@@ -1,0 +1,101 @@
+{
+  "resolver_id": "ssbu_13_0_1.special_action_selection.left_stick.v0",
+  "game": "SSBU",
+  "game_version": "13.0.1",
+  "input_source": "LEFT_STICK",
+  "status": "ACCEPTED_SYMBOLIC_RESOLVER_CANDIDATE",
+  "description": "Context-specific B-special action-selection resolver over LEFT_STICK effective x/y. Separate from omnidirectional special vector logic.",
+  "source_refs": [
+    {
+      "kind": "PARAM_WORKBOOK",
+      "path": "Ultimate_params_(Ver._13.0.1).xlsx",
+      "values": {
+        "stick_clamp_max": 120,
+        "special_stick_x": 0.6,
+        "special_stick_y": 0.5,
+        "dash_stick_x": 0.85,
+        "squat_stick_y": -0.66
+      }
+    },
+    {
+      "kind": "MANUAL_TEST_EVIDENCE",
+      "path": "Analog Input Mappings manual checks.xlsx",
+      "notes": [
+        "Manual Specials sheet used as evidence and comparison source, not canonical logic.",
+        "Updated after in-game test of SBD (66,-55), effective (101,-79)."
+      ]
+    },
+    {
+      "kind": "EXACT_LEFT_STICK_MAPPING",
+      "path": "GC Left Stick Values & Vectors.xlsx",
+      "notes": [
+        "Used to map SBD offsets and raw coordinates to effective x/y."
+      ]
+    }
+  ],
+  "thresholds": {
+    "side_min_abs_x": 72,
+    "strong_side_min_abs_x": 102,
+    "vertical_min_abs_y": 60,
+    "crouch_deep_down_max_y": -80
+  },
+  "eligibility_features": {
+    "side_eligible": "abs(x) >= 72",
+    "strong_side_candidate": "abs(x) >= 102",
+    "up_eligible": "y >= 60",
+    "down_eligible": "y <= -60",
+    "crouch_deep_down_override": "y <= -80"
+  },
+  "contexts": {
+    "STANDING": {
+      "priority": [
+        { "condition": "y >= 60", "result": "UP_B" },
+        { "condition": "abs(x) >= 102", "result": "STRONG_SIDE_B" },
+        { "condition": "abs(x) >= 72", "result": "WEAK_SIDE_B" },
+        { "condition": "y <= -60", "result": "DOWN_B" },
+        { "condition": "otherwise", "result": "NEUTRAL_B" }
+      ]
+    },
+    "CROUCHING": {
+      "priority": [
+        { "condition": "y >= 60", "result": "UP_B" },
+        { "condition": "abs(x) >= 72 && y <= -80", "result": "DOWN_B" },
+        { "condition": "abs(x) >= 102", "result": "STRONG_SIDE_B" },
+        { "condition": "abs(x) >= 72", "result": "WEAK_SIDE_B" },
+        { "condition": "y <= -60", "result": "DOWN_B" },
+        { "condition": "otherwise", "result": "NEUTRAL_B" }
+      ]
+    },
+    "AIRBORNE": {
+      "priority": [
+        { "condition": "y >= 60", "result": "UP_B" },
+        { "condition": "y <= -60", "result": "DOWN_B" },
+        { "condition": "abs(x) >= 102", "result": "STRONG_SIDE_B" },
+        { "condition": "abs(x) >= 72", "result": "WEAK_SIDE_B" },
+        { "condition": "otherwise", "result": "NEUTRAL_B" }
+      ]
+    }
+  },
+  "known_corrections": [
+    {
+      "correction_id": "manual_specials_overpaint_sbd_66_-55",
+      "sbd_offset": { "x": 66, "y": -55 },
+      "effective_output": { "x": 101, "y": -79 },
+      "manual_previous_label": {
+        "standing": "STRONG_SIDE_B",
+        "crouching": "STRONG_SIDE_B",
+        "airborne": "DOWN_B"
+      },
+      "confirmed_label": {
+        "standing": "WEAK_SIDE_B",
+        "crouching": "WEAK_SIDE_B",
+        "airborne": "DOWN_B"
+      },
+      "status": "MANUAL_OVERPAINT_CORRECTED",
+      "notes": [
+        "Confirmed by Smash Box in-game test.",
+        "Preserves strong Side-B threshold as abs(effective_x) >= 102 and crouch deep-down override as effective_y <= -80."
+      ]
+    }
+  ]
+}

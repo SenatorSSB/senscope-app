@@ -1,0 +1,19 @@
+.visible-choices {
+  display: grid;
+  gap: 0.3rem;
+  min-width: 0;
+}
+.visible-choices > div {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.3rem;
+}
+.visible-choices > div > button {
+  min-height: 2rem;
+  padding: 0.3rem 0.55rem;
+}
+.visible-choices > div > button[aria-pressed="true"] {
+  color: var(--accent);
+  background: var(--selected);
+  border-color: var(--accent);
+}

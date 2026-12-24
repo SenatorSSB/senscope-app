@@ -1,0 +1,5 @@
+Senscope for Windows
+
+Install desktop Google Chrome first. Use Extract All on the ZIP, then double-click Senscope.exe. Keep the small Senscope window open while you work.
+This beta is unsigned. If Windows blocks the launcher, you can run the editor from source in Chrome without changing your security settings.
+https://github.com/SenatorSSB/senscope-app#run-from-source

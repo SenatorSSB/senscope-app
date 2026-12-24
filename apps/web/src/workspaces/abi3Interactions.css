@@ -1,0 +1,22 @@
+.abi3-interactions { display: grid; min-width: 0; gap: .5rem; }
+.abi3-interactions > * { min-width: 0; }
+.ide .abi3-interactions p { margin: 0; }
+.abi3-interactions .abi3-interaction-legend { color: var(--secondary); font-size: .88rem; }
+.abi3-interactions .abi3-interaction-select {
+  display: grid; gap: 1rem; grid-template-columns: minmax(0, 1fr);
+}
+.abi3-interactions .abi3-interaction-select .profile-controller { min-width: 0; width: 100%; max-width: none; display: block; }
+.abi3-interactions .abi3-selection { display: grid; gap: .6rem; align-content: center; justify-items: start; }
+@container (min-width: 52rem) {
+  .abi3-interactions .abi3-interaction-select { grid-template-columns: minmax(500px, 2fr) minmax(0,1fr); }
+}
+.abi3-interactions table { min-width: 46rem; table-layout: fixed; }
+.abi3-interactions thead th:last-child { width: 6rem; }
+.abi3-interactions .abi3-interaction-pair th { background: var(--field); color: var(--ink); }
+.abi3-interactions .abi3-interaction-pair div {
+  display: flex; flex-wrap: wrap; gap: .5rem; justify-content: space-between; align-items: center;
+}
+.abi3-interactions table th[scope="row"] { color: var(--ink); font-family: var(--mono); }
+.abi3-interactions .abi3-extra-key { white-space: nowrap; color: var(--accent); }
+.abi3-interactions .abi3-match { display: block; font-size: .85rem; }
+.abi3-interactions button { justify-self: start; }

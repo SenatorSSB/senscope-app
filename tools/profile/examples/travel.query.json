@@ -1,0 +1,9 @@
+{
+  "stick": "left",
+  "goals": [
+    {"map":"grounded_movements.standing.ground.tap_jump_off","outcome":"Walk"},
+    {"map":"grounded_attacks.standing.neutral","outcome":"U-Tilt"},
+    {"map":"special_action_selection.standing.frame_one","outcome":"Up-B"}
+  ],
+  "rank":{"metric":"x","order":"max"}
+}

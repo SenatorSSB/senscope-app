@@ -1,0 +1,37 @@
+{
+  "scenarios": [
+    {
+      "name":"Travel up-right from rest, with no action, Attack or Special",
+      "steps":[
+        {"held":["LT5","LF1","LF2"],"expect":{"buttons":[],"leftSlot":9,"leftWinner":"Travel"},
+          "checks":[{"goals":[
+            {"map":"grounded_movements.standing.ground.tap_jump_off","outcome":"Walk"},
+            {"map":"grounded_attacks.standing.neutral","outcome":"U-Tilt"},
+            {"map":"special_action_selection.standing.frame_one","outcome":"Up-B"}
+          ],"rank":{"metric":"x","order":"max"},"coordinateOnly":true}]},
+        {"held":[],"expect":{"leftOffset":[0,0]}},
+        {"held":["LT5","LF1","LF2","RF1"],"expect":{"buttons":["buttonA"]},
+          "checks":[{"goals":[{"map":"grounded_attacks.standing.neutral","outcome":"U-Tilt"}]}]},
+        {"held":[]},
+        {"held":["LT5","LF1","LF2","RF2"],"expect":{"buttons":["buttonB"]},
+          "checks":[{"goals":[{"map":"special_action_selection.standing.frame_one","outcome":"Up-B"}]}]},
+        {"held":["LF1","LF2"],"expect":{"buttons":[],"leftOffset":[67,77]}}
+      ]
+    },
+    {
+      "name":"Travel down-right from rest, then return to Base",
+      "steps":[
+        {"held":["LT5","LF1","LF5"],"expect":{"buttons":[],"leftSlot":3},
+          "checks":[{"goals":[{"map":"grounded_movements.standing.ground.tap_jump_off","outcome":"Walk"}]}]},
+        {"held":[]},
+        {"held":["LT5","LF1","LF5","RF1"],"expect":{"buttons":["buttonA"]},
+          "checks":[{"goals":[{"map":"grounded_attacks.standing.neutral","outcome":"D-Tilt"}]}]},
+        {"held":[]},
+        {"held":["LT5","LF1","LF5","RF2"],"expect":{"buttons":["buttonB"]},
+          "checks":[{"goals":[{"map":"special_action_selection.standing.frame_one","outcome":"Down-B"}]}]},
+        {"held":["LF1","LF5"],"expect":{"buttons":[],"leftOffset":[67,-77]}},
+        {"held":[],"expect":{"leftOffset":[0,0]}}
+      ]
+    }
+  ]
+}

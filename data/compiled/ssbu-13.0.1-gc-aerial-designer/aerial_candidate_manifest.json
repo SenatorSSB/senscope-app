@@ -1,0 +1,141 @@
+{
+  "artifact_version": "aerial_attack_selection.candidate.v1",
+  "dataset_id": "ssbu-13.0.1-gc-left-stick",
+  "distribution": "ISOLATED_COMPILER_CANDIDATE",
+  "files_sha256": {
+    "effective_equivalence.left_stick.json": "33c48a816ab19394bf69bcf22a7d3153a246359cdf87899c7d682783c6717093",
+    "effective_outputs.left_stick.json": "fd7e808f9b0d1896cd2c513b3ef3c8a21e3f948d8ec9fcd357ef3ddc50bf1e1f",
+    "map_variants.left_stick.json": "5ef60de2ff73400222db82e12cd1e1915d5d86a2d82d80c34da3b56fb8eeac59",
+    "raw_to_effective.left_stick.json": "3bff957bb49851b785b0b78a4f41d1a9953aa062a9d510b9e56b8c72e9043a58",
+    "resolved_outcome_lookups.left_stick.json": "7394caf77a6c20bb0073ee3f132e2bc0d6f0ed2a3e1d6170abe2e8c7b4916fe5",
+    "semantic_memberships.left_stick.json": "e5afece300b871fd6530234f05206389295b85eb7c353747164ba7eb777d58a1",
+    "semantic_sources.left_stick.json": "781cc1ba79f3df40b77add7d620504f6c71112f86025f2dab7ad59e4e5e545e9"
+  },
+  "input_source": "LEFT_STICK",
+  "measured_input_sha256": {
+    "effective_equivalence.left_stick.json": "33c48a816ab19394bf69bcf22a7d3153a246359cdf87899c7d682783c6717093",
+    "effective_outputs.left_stick.json": "fd7e808f9b0d1896cd2c513b3ef3c8a21e3f948d8ec9fcd357ef3ddc50bf1e1f",
+    "raw_to_effective.left_stick.json": "3bff957bb49851b785b0b78a4f41d1a9953aa062a9d510b9e56b8c72e9043a58"
+  },
+  "membership_count": 9,
+  "source_count": 2,
+  "sources": [
+    {
+      "context_metadata": {
+        "air_context": "ESTABLISHED_FALL",
+        "attack_button": "A",
+        "controller_transport": "GAMECUBE_ADAPTER",
+        "facing": "EITHER",
+        "fighter": "Mario",
+        "free_to_act": true,
+        "game": "Super Smash Bros. Ultimate",
+        "game_version": "13.0.1",
+        "input_family": "ATTACK",
+        "input_frame": 1,
+        "input_source": "LEFT_STICK",
+        "previous_frame": {
+          "attack_button": "UP",
+          "stick": "CENTERED"
+        },
+        "state_group": "AIRBORNE",
+        "tested_frame": {
+          "attack_button": "NEW_PRESS",
+          "stick": "FRESH_DIRECTION"
+        }
+      },
+      "map_variant_id": "aerial_attack_selection.mario.established_fall_frame_one",
+      "registry_id": "aerial_attack_selection_mario_established_fall_frame_one_left_stick",
+      "rule_provenance": {
+        "manual_evidence": {
+          "authority": "MANUAL_TEST_EVIDENCE",
+          "category_compared_output_id_count": 9989,
+          "comparison_level": "CATEGORY_WITH_COMBINED_VERTICAL",
+          "interpolated_cell_count": 0,
+          "original_painted_cell_count": 6680,
+          "original_reflected_output_id_count": 9989,
+          "rule_only_output_id_count": 252,
+          "sheet": "Attacks - Air",
+          "workbook": "Analog Input Mappings manual checks.xlsx",
+          "workbook_sha256": "7f136323e2e51d6e40d124d1b334af68d664961954c1938aa89ed6590ba566f2"
+        },
+        "neutral_component_exclusive_max": 48,
+        "owner_decision_path": "docs/research/AERIAL_ATTACK_SELECTION_FRAME_ONE_APPROVAL_2026-12-05.md",
+        "vertical_angle_inclusive_min_rad": 0.8727
+      },
+      "source_id": "ssbu_left_stick_aerial_attack_selection_mario_established_fall_frame_one_v1",
+      "validation_counts": {
+        "deterministic_by_output_id": true,
+        "generated_output_id_count": 10241,
+        "generated_raw_count": 65536,
+        "inspected_output_id_count": 9989,
+        "matched_output_id_count": 9989,
+        "mismatched_output_id_count": 0,
+        "raw_override_count": 0
+      }
+    },
+    {
+      "context_metadata": {
+        "air_context": "ESTABLISHED_FALL",
+        "attack_button": "A",
+        "controller_transport": "GAMECUBE_ADAPTER",
+        "facing": "EITHER",
+        "fighter": "Richter",
+        "free_to_act": true,
+        "game": "Super Smash Bros. Ultimate",
+        "game_version": "13.0.1",
+        "input_family": "ATTACK",
+        "input_frame": 1,
+        "input_source": "LEFT_STICK",
+        "previous_frame": {
+          "attack_button": "UP",
+          "stick": "CENTERED"
+        },
+        "state_group": "AIRBORNE",
+        "tested_frame": {
+          "attack_button": "NEW_PRESS",
+          "stick": "FRESH_DIRECTION"
+        }
+      },
+      "map_variant_id": "aerial_attack_selection.richter.established_fall_frame_one",
+      "registry_id": "aerial_attack_selection_richter_established_fall_frame_one_left_stick",
+      "rule_provenance": {
+        "angled_horizontal": {
+          "component_exclusive_min": 24,
+          "lower_inclusive": {
+            "origin": "INFERRED",
+            "radians": 0.26
+          },
+          "upper_inclusive": {
+            "origin": "INFERRED",
+            "radians": 1.1345
+          }
+        },
+        "manual_evidence": {
+          "authority": "MANUAL_TEST_EVIDENCE",
+          "category_compared_output_id_count": 6601,
+          "comparison_level": "CATEGORY_WITH_COMBINED_VERTICAL",
+          "interpolated_cell_count": 375,
+          "original_painted_cell_count": 2661,
+          "original_reflected_output_id_count": 5717,
+          "rule_only_output_id_count": 3640,
+          "sheet": "Aerials - Angled (Richter)",
+          "workbook": "Analog Input Mappings manual checks.xlsx",
+          "workbook_sha256": "7f136323e2e51d6e40d124d1b334af68d664961954c1938aa89ed6590ba566f2"
+        },
+        "neutral_component_exclusive_max": 48,
+        "owner_decision_path": "docs/research/AERIAL_ATTACK_SELECTION_FRAME_ONE_APPROVAL_2026-12-05.md",
+        "vertical_angle_inclusive_min_rad": 0.8727
+      },
+      "source_id": "ssbu_left_stick_aerial_attack_selection_richter_established_fall_frame_one_v1",
+      "validation_counts": {
+        "deterministic_by_output_id": true,
+        "generated_output_id_count": 10241,
+        "generated_raw_count": 65536,
+        "inspected_output_id_count": 6601,
+        "matched_output_id_count": 6601,
+        "mismatched_output_id_count": 0,
+        "raw_override_count": 0
+      }
+    }
+  ]
+}

@@ -1,0 +1,927 @@
+{
+  "file_count": 184,
+  "files": [
+    {
+      "path": "Analog Input Mappings manual checks.xlsx",
+      "sha256": "7f136323e2e51d6e40d124d1b334af68d664961954c1938aa89ed6590ba566f2",
+      "size_bytes": 385813
+    },
+    {
+      "path": "GC Left Stick Values & Vectors.xlsx",
+      "sha256": "f905dd2c9a44fccc2d8ccfa6d311e355a65ebc7b06884db0a149eccfc4baa1e7",
+      "size_bytes": 3504708
+    },
+    {
+      "path": "IO Stick Maps-20260510T183959Z-3-001.zip",
+      "sha256": "22f084676c091e2488aafe5b17faabc725624ba7ba0496c63b6f61e9eb28fb97",
+      "size_bytes": 5577210
+    },
+    {
+      "path": "IO Stick Maps/IO Stick Maps/Aerial Movements/Maps/With Restrictor Gate/1 - General (Tap Jump Off).png",
+      "sha256": "8ff95a1c46bd0040f1a5ab79f79644f93b808e36283534f03fbc1faaed9dda38",
+      "size_bytes": 2266
+    },
+    {
+      "path": "IO Stick Maps/IO Stick Maps/Aerial Movements/Maps/With Restrictor Gate/2 - General.png",
+      "sha256": "6ef552e722e57b39b18d95a7fa92f06b7129005ad6356e1d81bac87794556206",
+      "size_bytes": 2686
+    },
+    {
+      "path": "IO Stick Maps/IO Stick Maps/Aerial Movements/Maps/With Restrictor Gate/3 - Run Off First 4F.png",
+      "sha256": "30493e882d59510616c43872f3ea03e10e37abfa88e69ee10c33448d33572fbb",
+      "size_bytes": 2869
+    },
+    {
+      "path": "IO Stick Maps/IO Stick Maps/Aerial Movements/Maps/Without Restrictor Gate/1 - General (Tap Jump Off).png",
+      "sha256": "d6b290000472809af12aa863121235018c77b48de5b996a00df924463ea963af",
+      "size_bytes": 2577
+    },
+    {
+      "path": "IO Stick Maps/IO Stick Maps/Aerial Movements/Maps/Without Restrictor Gate/2 - General.png",
+      "sha256": "8e82c9048c654b96ffed3947f07ddb5fc111352dd4648df2daf182a5adc732fa",
+      "size_bytes": 3084
+    },
+    {
+      "path": "IO Stick Maps/IO Stick Maps/Aerial Movements/Maps/Without Restrictor Gate/3 - Run Off First 4F.png",
+      "sha256": "b442a36a44e4886f16cc3d2bacba69c7295e5585cf8c1523df08bbd58bea392b",
+      "size_bytes": 3294
+    },
+    {
+      "path": "IO Stick Maps/IO Stick Maps/Aerial Movements/Values & Maps.xlsx",
+      "sha256": "aa24e8e76012898cf21db3cf681b739d54c23b3566a60436810dcc6d330aa46e",
+      "size_bytes": 18590
+    },
+    {
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Attacks/Maps/With Restrictor Gate/Crouching (C-Tilt)/C-Stick Tilt.png",
+      "sha256": "17d33d0604221f933e18a935644b6536b7b4c497eaafadc5cff5a36741318241",
+      "size_bytes": 3621
+    },
+    {
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Attacks/Maps/With Restrictor Gate/Crouching/1 - Down Back.png",
+      "sha256": "2f0ce285f5ebe1b1d7d4e411951bf688e85d49639dbb8ef7f63891ea397000df",
+      "size_bytes": 3221
+    },
+    {
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Attacks/Maps/With Restrictor Gate/Crouching/2 - Down.png",
+      "sha256": "790059146494a1b7931027155a031659d601f1436e2ab8c13da870e3aed8f06f",
+      "size_bytes": 3240
+    },
+    {
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Attacks/Maps/With Restrictor Gate/Crouching/3 - Down Forward.png",
+      "sha256": "b8cf420f7df42cada4808ac9792846dc9cf7270285d70027cf575058281d5a25",
+      "size_bytes": 3227
+    },
+    {
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Attacks/Maps/With Restrictor Gate/Crouching/4 - Back.png",
+      "sha256": "d3f7eedb880663faf4a08622276ce65343cfbed45720d839c0108959c6ac9402",
+      "size_bytes": 4533
+    },
+    {
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Attacks/Maps/With Restrictor Gate/Crouching/5 - Neutral.png",
+      "sha256": "56c2b461cc76102f47c3e09079fe595dcdbbc031a8de7b0d6a330dbebc55ec1d",
+      "size_bytes": 3149
+    },
+    {
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Attacks/Maps/With Restrictor Gate/Crouching/6 - Forward.png",
+      "sha256": "b2960b7d5a30c59d76a2a7dd8f58c7bfe4a1a01d5897f9b2ee5646c73b567b7a",
+      "size_bytes": 4674
+    },
+    {
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Attacks/Maps/With Restrictor Gate/Dashing (C-Smash)/After F6±1.png",
+      "sha256": "6ecb3fa803eb118122cb3e55c1b4aa0bb5ab62a7154e478ab786e87c3160e31d",
+      "size_bytes": 2219
+    },
+    {
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Attacks/Maps/With Restrictor Gate/Dashing (C-Smash)/F3 to F6±1.png",
+      "sha256": "6b175ba8ddc71f2d20fbe2d208389542fd44a90895fc62b92d5348e01e3c82d0",
+      "size_bytes": 2530
+    },
+    {
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Attacks/Maps/With Restrictor Gate/Dashing To Run (C-Smash)/After F6±1.png",
+      "sha256": "be73aad4aeba9396560af89d9d0a905fc3322be61740199ee33e4826af527c26",
+      "size_bytes": 2648
+    },
+    {
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Attacks/Maps/With Restrictor Gate/Dashing To Run (C-Smash)/F2 to F6±1.png",
+      "sha256": "9a5ae594334283fafa893b8cffc5de18c0d8ff01fdd8fe641e8f267f71699ead",
+      "size_bytes": 2886
+    },
+    {
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Attacks/Maps/With Restrictor Gate/Dashing To Run (C-Tilt)/F2+.png",
+      "sha256": "262133f36b0e943cd9548e37f3e9cfb7e40770efc7f173a1647ff0595a75a7c8",
+      "size_bytes": 2296
+    },
+    {
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Attacks/Maps/With Restrictor Gate/Dashing To Run/After F6±1.png",
+      "sha256": "da3e1cc1fe54ab4b088646aa520a79ef9bca78b26c3f490cc2d45e5bf3a460c0",
+      "size_bytes": 2314
+    },
+    {
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Attacks/Maps/With Restrictor Gate/Dashing To Run/F2 to F6±1.png",
+      "sha256": "f97b389231fdfd4d5a828b3e548308118226fc638ecab3e3c4f9593765b7dffc",
+      "size_bytes": 2917
+    },
+    {
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Attacks/Maps/With Restrictor Gate/Dashing To Run/Up - After F6±1.png",
+      "sha256": "881e3ef7f6c61099d75afaba51189b8412cb88aa93e0f6aa31245ccc17767fb2",
+      "size_bytes": 3678
+    },
+    {
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Attacks/Maps/With Restrictor Gate/Dashing To Run/Up - F2 to F6±1.png",
+      "sha256": "66f35c05fe926b968b7bd8e59b3c174fe0b2c6b1d1a19538236936806a8feebe",
+      "size_bytes": 4407
+    },
+    {
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Attacks/Maps/With Restrictor Gate/Dashing/After F6±1.png",
+      "sha256": "d710546e46326970f3f5fe433f8e2c9327053b74dd575a0045dd76de8c450cbd",
+      "size_bytes": 2165
+    },
+    {
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Attacks/Maps/With Restrictor Gate/Dashing/F3 to F6±1.png",
+      "sha256": "fe435164fee3e0c6b8857c5b0d8d7485f14f1f7d9983b78b1e4d4d0b1695fdc5",
+      "size_bytes": 2663
+    },
+    {
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Attacks/Maps/With Restrictor Gate/Dashing/Up - After F6±1.png",
+      "sha256": "4d26c53bbc8eb4900e4f3f5dde6f6e47c762521e402917f95d0dc9d9e159ae79",
+      "size_bytes": 3165
+    },
+    {
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Attacks/Maps/With Restrictor Gate/Dashing/Up - F3 to F6±1.png",
+      "sha256": "31ce5928ee92c34e53bfb8dca84a1c1f3363bfdeb9c62f1f11318fa4f5a90902",
+      "size_bytes": 3921
+    },
+    {
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Attacks/Maps/With Restrictor Gate/Orientation Detection/Orientation Detection.png",
+      "sha256": "3fac5c79ddee51e0f357e5abb3bf9bacc1d2428e15b061df58d3716d7c2f1796",
+      "size_bytes": 2466
+    },
+    {
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Attacks/Maps/With Restrictor Gate/Running (C-Smash)/F2+.png",
+      "sha256": "18db4005a88f498bcbbba96f707d150931d2ebccee450ad4286169ced58ead7c",
+      "size_bytes": 2153
+    },
+    {
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Attacks/Maps/With Restrictor Gate/Running (C-Tilt)/F2+.png",
+      "sha256": "058d57943cd30432b34d20d421d412309e21eec78c87180838b829c5ad62c055",
+      "size_bytes": 1769
+    },
+    {
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Attacks/Maps/With Restrictor Gate/Running/F2+.png",
+      "sha256": "9313153d1ce31f894f64c36f03e7bbcd00d2ad19a28fb02e11ebd073804ff4a3",
+      "size_bytes": 2116
+    },
+    {
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Attacks/Maps/With Restrictor Gate/Running/Up - F2+.png",
+      "sha256": "c8bfa76e73d691679aaefe5bd49651af3cede044a592bb91d4d976cf2a153143",
+      "size_bytes": 3228
+    },
+    {
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Attacks/Maps/With Restrictor Gate/Standing (C-Smash)/General.png",
+      "sha256": "164526bd18cd040955cf75912e572b3222355db79afebf248eaf8cbf38e20a37",
+      "size_bytes": 2504
+    },
+    {
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Attacks/Maps/With Restrictor Gate/Standing (C-Tilt)/General.png",
+      "sha256": "4c3daa0f6c5f6d59df406d06dde0945dc71229829926ad70592f144f0adaae64",
+      "size_bytes": 3574
+    },
+    {
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Attacks/Maps/With Restrictor Gate/Standing/1 - Down Back.png",
+      "sha256": "470108dc1c767dadbebbece3afe29400a2ef4de5d2c255224e747572171ff037",
+      "size_bytes": 3437
+    },
+    {
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Attacks/Maps/With Restrictor Gate/Standing/2 - Down.png",
+      "sha256": "c5294f8d4c11a240355e83f8b7af2087cb665e1f89ce457a4cb75fab55ff1282",
+      "size_bytes": 3448
+    },
+    {
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Attacks/Maps/With Restrictor Gate/Standing/3 - Down Forward.png",
+      "sha256": "bcd3ad725ca2cb605044563fbddea958996da8ae4b002ac4c190373b41debb66",
+      "size_bytes": 3459
+    },
+    {
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Attacks/Maps/With Restrictor Gate/Standing/4 - Back.png",
+      "sha256": "872468bda20029b0c7a7f084dafeae12ce3698b517749b6fc7d569320b669e48",
+      "size_bytes": 3333
+    },
+    {
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Attacks/Maps/With Restrictor Gate/Standing/5 - Neutral.png",
+      "sha256": "1bffad912d159b92ea3fa3118f4d4f547f483461a5b3fae61b1b59df2ea8b288",
+      "size_bytes": 3225
+    },
+    {
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Attacks/Maps/With Restrictor Gate/Standing/6 - Forward.png",
+      "sha256": "45124ce2517e0a8539e0263573d9cf03d11068415502132c88d5c3c40d3d2bf8",
+      "size_bytes": 3263
+    },
+    {
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Attacks/Maps/With Restrictor Gate/Standing/7 - Up Back.png",
+      "sha256": "1131150be9b38d2d00387325ad99add18fd784b6326aa1c9debe25ba9cc73d05",
+      "size_bytes": 3435
+    },
+    {
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Attacks/Maps/With Restrictor Gate/Standing/8 - Up.png",
+      "sha256": "ddb11fe807586bef712f4fdfdbed9a0c27ca96f98f866fb0e0d32f5bae527a30",
+      "size_bytes": 3409
+    },
+    {
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Attacks/Maps/With Restrictor Gate/Standing/9 - Up Forward.png",
+      "sha256": "f5d9f61d0fde112a610a53a463541f5ad88867fab629324ca8022b32792cb0cc",
+      "size_bytes": 3393
+    },
+    {
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Attacks/Maps/With Restrictor Gate/Standing/A+B Smash.png",
+      "sha256": "caeef9f0442c6a57ace4ba26e56545c53da4060d010f80166b0de5cbb65afb1f",
+      "size_bytes": 2568
+    },
+    {
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Attacks/Maps/With Restrictor Gate/Standing/Buffered F-Tilt Direction & Angle.png",
+      "sha256": "8892a04a21c7b188ca03d65022220e0e7444015e0baef8b0fcaac7adc7dda83b",
+      "size_bytes": 2347
+    },
+    {
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Attacks/Maps/With Restrictor Gate/Standing/F-Smash Angle.png",
+      "sha256": "45822c315f3f6eef3789a5f32186ef636963956cff31b152d82db39a31bd9c45",
+      "size_bytes": 3309
+    },
+    {
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Attacks/Maps/Without Restrictor Gate/Crouching (C-Stick)/General.png",
+      "sha256": "30e9c44000c9c5889791a92f029442cdd2d61892142ad461c0bf141eb3c02a47",
+      "size_bytes": 2770
+    },
+    {
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Attacks/Maps/Without Restrictor Gate/Crouching/1 - Down Back.png",
+      "sha256": "8d3a2bb0a86c66aa0146ec88192f23afaa3dab665323a9532ab9f051090a46e2",
+      "size_bytes": 2367
+    },
+    {
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Attacks/Maps/Without Restrictor Gate/Crouching/2 - Down.png",
+      "sha256": "438d397f1a731c4b5b284870b646d3eac10f2059aaf4cd36998dc84d3167fbcb",
+      "size_bytes": 2473
+    },
+    {
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Attacks/Maps/Without Restrictor Gate/Crouching/3 - Down Forward.png",
+      "sha256": "eb17d5184bb07bb57985688ab1771d77833d1bf7cc531da261d3443b5a21a6a2",
+      "size_bytes": 2403
+    },
+    {
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Attacks/Maps/Without Restrictor Gate/Crouching/4 - Back.png",
+      "sha256": "597995da1547f5d61f10566dcc467d23bfbd3aa5082988d42d376f0be4792e4d",
+      "size_bytes": 3726
+    },
+    {
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Attacks/Maps/Without Restrictor Gate/Crouching/5 - Neutral.png",
+      "sha256": "e5353d3bda8a88076f09840e4778450b03a378f5e4200c22dca252c494c1b826",
+      "size_bytes": 2403
+    },
+    {
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Attacks/Maps/Without Restrictor Gate/Crouching/6 - Forward.png",
+      "sha256": "80f3c3f92b6b7076e69a49d97d969e4ed9353728faac9621a15e11497c71fc93",
+      "size_bytes": 3837
+    },
+    {
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Attacks/Maps/Without Restrictor Gate/Dashing (C-Smash)/After F6±1.png",
+      "sha256": "1d70b00f92c6dc0c53d1217561a21d70cd7103ea2bb00bdff64de54935629d1f",
+      "size_bytes": 1474
+    },
+    {
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Attacks/Maps/Without Restrictor Gate/Dashing (C-Smash)/F3 to F6±1.png",
+      "sha256": "492cfd2b54bba6937c3107a5756ba6f4b431bdada31b97ee616ec6deea234811",
+      "size_bytes": 1790
+    },
+    {
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Attacks/Maps/Without Restrictor Gate/Dashing To Run (C-Smash)/After F6±1.png",
+      "sha256": "8ebd70e2a30763fd3fddc5232cea95ebb724c55ceb607c59bb0e8ccda77d6ef1",
+      "size_bytes": 1860
+    },
+    {
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Attacks/Maps/Without Restrictor Gate/Dashing To Run (C-Smash)/F2 to F6±1.png",
+      "sha256": "14bab3e2c0b50256880ae52b58dc87e70166f8e303f5055f2181d6b8e2df7fd2",
+      "size_bytes": 2104
+    },
+    {
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Attacks/Maps/Without Restrictor Gate/Dashing To Run (C-Tilt)/F2+.png",
+      "sha256": "61e30447b196d977ebac78398d43fe310aad4b0f10f6f8e1e77d8bdbd39d41aa",
+      "size_bytes": 1632
+    },
+    {
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Attacks/Maps/Without Restrictor Gate/Dashing To Run/After F6±1.png",
+      "sha256": "12c8f9d0e34249df7d428d28e23695eafadca647b3882f77fe19415323c8632c",
+      "size_bytes": 1450
+    },
+    {
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Attacks/Maps/Without Restrictor Gate/Dashing To Run/F2 to F6±1.png",
+      "sha256": "2451507870b5be926a4a4ab9b850502999c4eaec3528ca6d2bee0205c7508598",
+      "size_bytes": 2127
+    },
+    {
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Attacks/Maps/Without Restrictor Gate/Dashing To Run/Up - After F6±1.png",
+      "sha256": "a7e97c496d0ac112debf9d1e418df8ce61e09c37b77f1f1beeef2864155256ec",
+      "size_bytes": 2931
+    },
+    {
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Attacks/Maps/Without Restrictor Gate/Dashing To Run/Up - F2 to F6±1.png",
+      "sha256": "f72da5c3413169a0f9c8c2606fc4bf1485ab880ec8973fd5cfaa4ca731bcaaa5",
+      "size_bytes": 3597
+    },
+    {
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Attacks/Maps/Without Restrictor Gate/Dashing/After F6±1.png",
+      "sha256": "61cbdfce91dd7c0d65db6ecd783878b496371a2df7b9bf26c6ed6554654943c5",
+      "size_bytes": 1397
+    },
+    {
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Attacks/Maps/Without Restrictor Gate/Dashing/F3 to F6±1.png",
+      "sha256": "fb11e2d10778194651e2b58bcf7f6cf4ec12d4e17726ca405cb0a994cc4a2af7",
+      "size_bytes": 1913
+    },
+    {
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Attacks/Maps/Without Restrictor Gate/Dashing/Up - After F6±1.png",
+      "sha256": "5bd48b2a6ad8f7b5ffd7a9dca64084397eb41b7a8cbffeea1a7d72867ca7f84d",
+      "size_bytes": 2127
+    },
+    {
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Attacks/Maps/Without Restrictor Gate/Dashing/Up - F3 to F6±1.png",
+      "sha256": "33bee574554db407bac8a8431417cb72ba2571f6a0797b0b37c4081ac471b9be",
+      "size_bytes": 3060
+    },
+    {
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Attacks/Maps/Without Restrictor Gate/Orientation Detection/Orientation Detection.png",
+      "sha256": "30b2cca3bf8921a0fe75e17c8004f9784c6b3b7d9aac1dca39b58b0e15c23809",
+      "size_bytes": 1438
+    },
+    {
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Attacks/Maps/Without Restrictor Gate/Running (C-Smash)/F2+.png",
+      "sha256": "ca0afd75c8922c160acaa71309523e80030d9b51659157caaa9484ecb46a51c7",
+      "size_bytes": 1451
+    },
+    {
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Attacks/Maps/Without Restrictor Gate/Running (C-Tilt)/F2+.png",
+      "sha256": "4a0b52ba03a9ce42a86b495dbc22332a3bfb2b43d19fca31797790171128d9d6",
+      "size_bytes": 1105
+    },
+    {
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Attacks/Maps/Without Restrictor Gate/Running/F2+.png",
+      "sha256": "14832f94c9efa900c149f369fb21000e5442d23adf1f5fb94625d0405acf5a7d",
+      "size_bytes": 1368
+    },
+    {
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Attacks/Maps/Without Restrictor Gate/Running/Up - F2+.png",
+      "sha256": "9825da9c3d21cf8a7753f19a5a06a88d5791f36095f22ea743db300b1dea9410",
+      "size_bytes": 1680
+    },
+    {
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Attacks/Maps/Without Restrictor Gate/Standing (C-Smash)/General.png",
+      "sha256": "131778af5fce7aabb1dd072056daf235fb57dc7ad6ceb6fc9d973e1e85abe44c",
+      "size_bytes": 1777
+    },
+    {
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Attacks/Maps/Without Restrictor Gate/Standing (C-Tilt)/General.png",
+      "sha256": "ec5908be9537ffb6d8b69a9013360a666f46e46b007ed6812ab67336933937f5",
+      "size_bytes": 2778
+    },
+    {
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Attacks/Maps/Without Restrictor Gate/Standing/1 - Down Back.png",
+      "sha256": "5068ac94c7a47d2b8a80784ff6cd326ecbcbd07aabfa107bea47b33f934163a5",
+      "size_bytes": 2529
+    },
+    {
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Attacks/Maps/Without Restrictor Gate/Standing/2 - Down.png",
+      "sha256": "657f4c9dcef522960c7fa50482f77f710e619f348673f66b92fc57e29327069e",
+      "size_bytes": 2574
+    },
+    {
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Attacks/Maps/Without Restrictor Gate/Standing/3 - Down Forward.png",
+      "sha256": "fa78b1e112fb8f43cd67e15a35f8e0930dad323285503eb2fb84f65e8426aeff",
+      "size_bytes": 2588
+    },
+    {
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Attacks/Maps/Without Restrictor Gate/Standing/4 - Back.png",
+      "sha256": "0f13e1917b2fad5243b3b2e5e9cfbf215d7cc98cdffa0c7fe6affb88cf4c3f7b",
+      "size_bytes": 2504
+    },
+    {
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Attacks/Maps/Without Restrictor Gate/Standing/5 - Neutral.png",
+      "sha256": "886508c818d0fac168c9179f3c289934b66d74f7003e4a9c5142872393c90b98",
+      "size_bytes": 2449
+    },
+    {
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Attacks/Maps/Without Restrictor Gate/Standing/6 - Forward.png",
+      "sha256": "80e3285936f93909ef79cf94bb7ab446c1eddee0e6d92bff5ec2f1905e9dd7e7",
+      "size_bytes": 2442
+    },
+    {
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Attacks/Maps/Without Restrictor Gate/Standing/7 - Up Back.png",
+      "sha256": "3debdcb015d9446b9bb7b854e534b607b26afa20e5f0be1d8481d71dd1e7f542",
+      "size_bytes": 2563
+    },
+    {
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Attacks/Maps/Without Restrictor Gate/Standing/8 - Up.png",
+      "sha256": "9ea088f651e283c42ef6443f6175c69b3224ab394a2a8e30aa446aec7f5764ea",
+      "size_bytes": 2524
+    },
+    {
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Attacks/Maps/Without Restrictor Gate/Standing/9 - Up Forward.png",
+      "sha256": "e5d9e46b5e053982526d6ceb61a9bc9cca952453e5298d9d2c87a20393f853f8",
+      "size_bytes": 2518
+    },
+    {
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Attacks/Maps/Without Restrictor Gate/Standing/A+B Smash.png",
+      "sha256": "a7300c6452026d27d8273ee7a61450db0c100e7cc0a79c2d8b7e22517aee2a3c",
+      "size_bytes": 1800
+    },
+    {
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Attacks/Maps/Without Restrictor Gate/Standing/Buffered F-Tilt Direction & Angle.png",
+      "sha256": "56e88366dd23850d01262f611283ad2081dccee7ad9c7ea93f98260d505e1e15",
+      "size_bytes": 1434
+    },
+    {
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Attacks/Maps/Without Restrictor Gate/Standing/F-Smash Angle.png",
+      "sha256": "e44d4e6f7aa41836d826b7aa27a14b785bab9dc849f487ecc7ad0da86e30a05a",
+      "size_bytes": 2376
+    },
+    {
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Attacks/Values & Maps.xlsx",
+      "sha256": "0e658673187134150b6bccf0c57da1da6efbbbeaa9ff904c6d64db8e723601d5",
+      "size_bytes": 170090
+    },
+    {
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Movements/Maps/With Restrictor Gate/Crouching/1 - General (Tap Jump Off).png",
+      "sha256": "174110844bd8a4e392bbca2b9df58f65284e4dc3e7188d8ae2ea602a9fadc1f1",
+      "size_bytes": 4590
+    },
+    {
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Movements/Maps/With Restrictor Gate/Crouching/2 - General.png",
+      "sha256": "3810dce557f0603651b79aecd6221282709476ae5f0c88d405397890fd4287d7",
+      "size_bytes": 4935
+    },
+    {
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Movements/Maps/With Restrictor Gate/Dashing/Dash to Run/1 - F2 to F6 (Tap Jump Off).png",
+      "sha256": "f919be6f0f533bbc699bee78482051b5f24fb3ad1b36480942c582e86d821bea",
+      "size_bytes": 2514
+    },
+    {
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Movements/Maps/With Restrictor Gate/Dashing/Dash to Run/2 - F7 to Run Transition-1 (Tap Jump Off).png",
+      "sha256": "0a2643c16f85f4d2e0edcfe9244eedf67bb42fd29f4dfd40eaa4000cc3ae2ba8",
+      "size_bytes": 2098
+    },
+    {
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Movements/Maps/With Restrictor Gate/Dashing/Dash to Run/3 - Run Transition (Tap Jump Off).png",
+      "sha256": "17b4a90e6c7feceeeec465369520668ef05a327d0c627ace09b1ede37d970482",
+      "size_bytes": 2275
+    },
+    {
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Movements/Maps/With Restrictor Gate/Dashing/Dash to Run/4 - F2 to F6.png",
+      "sha256": "dd0ba48c8065e2d08042fba2431bc857a1ab9247b54f0bf59f7d238bc7075c89",
+      "size_bytes": 2851
+    },
+    {
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Movements/Maps/With Restrictor Gate/Dashing/Dash to Run/5 - F2 to F6 (At The Edge).png",
+      "sha256": "eca3a109d4fe8a2c43f111b56ed9c23a036d52cf423a8e7e718fe7c8048c0582",
+      "size_bytes": 2978
+    },
+    {
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Movements/Maps/With Restrictor Gate/Dashing/Dash to Run/6 - F7 to Run Transition-1.png",
+      "sha256": "d4df31a77c714da9e47db920fe9bc5179de303804de017068476231f0d715425",
+      "size_bytes": 2583
+    },
+    {
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Movements/Maps/With Restrictor Gate/Dashing/Dash to Run/7 - F7 to Run Transition-1 (At The Edge).png",
+      "sha256": "4ef9a13d67ee8425859a4c53f00e8d4caa03c7671d4e9474f919ba75e54c4b52",
+      "size_bytes": 2709
+    },
+    {
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Movements/Maps/With Restrictor Gate/Dashing/Dash to Run/8 - Run Transition.png",
+      "sha256": "cee1aa32d9d2217b47ba3f5763be03cdf6553d0a32009effbff0f5faa323018d",
+      "size_bytes": 2663
+    },
+    {
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Movements/Maps/With Restrictor Gate/Dashing/Dash to Run/9 - Run Transition (At The Edge).png",
+      "sha256": "d4c9b9cae34d8cac6ae70eff27b18e8dd927de6bf7dcfa4a91b37b477c6ca0e1",
+      "size_bytes": 2790
+    },
+    {
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Movements/Maps/With Restrictor Gate/Dashing/Dash/1 - F15 (Tap Jump Off).png",
+      "sha256": "2e81e37cf2b0663e56e675cbce87eccae2cb6aa860f9e9dc456d41ba5a10bb92",
+      "size_bytes": 2196
+    },
+    {
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Movements/Maps/With Restrictor Gate/Dashing/Dash/2 - F16 Onward (No Tap Jump).png",
+      "sha256": "051e7519e5f94beb3b5e4aa35acabd1a9b876be0ae114ef2bea7674c4bf38b21",
+      "size_bytes": 2523
+    },
+    {
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Movements/Maps/With Restrictor Gate/Dashing/Dash/3 - F15.png",
+      "sha256": "ef447dfb4e9ac4441f94c334e19ab9cdaef4ae4cdc0d9255b0aff11b76503b1d",
+      "size_bytes": 2697
+    },
+    {
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Movements/Maps/With Restrictor Gate/Dashing/Dash/4 - F15 (At The Edge).png",
+      "sha256": "fedc6a54b458db46cc90d1a700c25a0319fe9302f4a203d46ee877c426d1aab3",
+      "size_bytes": 2836
+    },
+    {
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Movements/Maps/With Restrictor Gate/Dashing/Dash/5 - F16 Onward.png",
+      "sha256": "ce136279562c34fa429b4104baaf563f575f094529e9fb2058df59cf65042681",
+      "size_bytes": 2893
+    },
+    {
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Movements/Maps/With Restrictor Gate/Dashing/Dash/6 - F16 Onward (At The Edge).png",
+      "sha256": "2985bc5e77719b70b8280c2b66c7b077982ffdc34213e27115d1716b5600c948",
+      "size_bytes": 3018
+    },
+    {
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Movements/Maps/With Restrictor Gate/Running/1 - General (Tap Jump Off).png",
+      "sha256": "e1d1a9ca4289ff7d50287e804e609ea0a10d45ed07fae298657f72b9ab29a81f",
+      "size_bytes": 2628
+    },
+    {
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Movements/Maps/With Restrictor Gate/Running/2 - General.png",
+      "sha256": "13c785fcd752c4ca66e19b54ac1aca9b8c57e613da414f170bfa36b8bb46c394",
+      "size_bytes": 2928
+    },
+    {
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Movements/Maps/With Restrictor Gate/Running/3 - General (At the Edge).png",
+      "sha256": "0652b826b4c2c705fe0322959a416cefe60f10b6c5819147509ecad53645534f",
+      "size_bytes": 3026
+    },
+    {
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Movements/Maps/With Restrictor Gate/Standing/1 - Ground (Tap Jump Off).png",
+      "sha256": "4b18eb1bb9ab3b9e69126cd72dd40a04001467e24b8eaaf43cfd9d99140e473f",
+      "size_bytes": 4353
+    },
+    {
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Movements/Maps/With Restrictor Gate/Standing/2 - Platform (Tap Jump Off).png",
+      "sha256": "a839b46f7b1d662dd60d5822b638ea9822cc3664ed835ded1107e8199809b4e0",
+      "size_bytes": 4566
+    },
+    {
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Movements/Maps/With Restrictor Gate/Standing/3 - Teeter (Tap Jump Off).png",
+      "sha256": "7fe6b684cf586185cb43ff76d7f52c09fcb6e8630c9735d4d91256dc4a0fb99f",
+      "size_bytes": 4353
+    },
+    {
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Movements/Maps/With Restrictor Gate/Standing/4 - Ground.png",
+      "sha256": "29859a7a0d9e7ab27aac1b2b25c84af1f4bd9c824fbae1dea024e78bc6ec602c",
+      "size_bytes": 4569
+    },
+    {
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Movements/Maps/With Restrictor Gate/Standing/5 - Platform.png",
+      "sha256": "a89f29c094d917c8ef241b9694d0710b49f0e444158644c0884c96e5d3d9b9c9",
+      "size_bytes": 4782
+    },
+    {
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Movements/Maps/With Restrictor Gate/Standing/6 - Teeter.png",
+      "sha256": "fa7cddbc8c7eeb84fd1e029bb69c176b32f4db45b86b1c45566e35582ce39266",
+      "size_bytes": 4512
+    },
+    {
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Movements/Maps/With Restrictor Gate/Walking/1 - Ground (Tap Jump Off).png",
+      "sha256": "32f2e483f33c3bedd5f5c60ed626a0d93e65bcb3d334d6f0d96f740f631cb31f",
+      "size_bytes": 2538
+    },
+    {
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Movements/Maps/With Restrictor Gate/Walking/2 - Platform (Tap Jump Off).png",
+      "sha256": "177db8b6dad53bb5c5e346eb60f334b3563d5d9da53b1a599dd8055b72b9c364",
+      "size_bytes": 2655
+    },
+    {
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Movements/Maps/With Restrictor Gate/Walking/3 - Ground.png",
+      "sha256": "616a8152bd9cb39b3e71681db2f3c473e714d157f52ab5228a2486aedc49963d",
+      "size_bytes": 2849
+    },
+    {
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Movements/Maps/With Restrictor Gate/Walking/4 - Ground - At The Edge.png",
+      "sha256": "38b4d716de66677ea46834dcd047e7b342937ac293c6301031119247d549e12d",
+      "size_bytes": 2978
+    },
+    {
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Movements/Maps/With Restrictor Gate/Walking/5 - Platform.png",
+      "sha256": "b3fe9af8d50feb8aa9d7cdc70679e7d6092d289ee7b390afbe625d6134c6ad14",
+      "size_bytes": 2960
+    },
+    {
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Movements/Maps/With Restrictor Gate/Walking/6 - Platform - At The Edge.png",
+      "sha256": "03043f76980f878841f941cd44e15e11260bf12a7fb7ead2d55b32c6fc67b296",
+      "size_bytes": 3090
+    },
+    {
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Movements/Maps/Without Restrictor Gate/Crouching/1 - General (Tap Jump Off).png",
+      "sha256": "a97e0e3da74728a6ff3ea97441297543e539a6bdfbdd453fc954cc2c537d648d",
+      "size_bytes": 3648
+    },
+    {
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Movements/Maps/Without Restrictor Gate/Crouching/2 - General.png",
+      "sha256": "f26af287b492bdf2134bf7aa8613b9f2cc01d845885641b3c818a1a526de7f2a",
+      "size_bytes": 3945
+    },
+    {
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Movements/Maps/Without Restrictor Gate/Dashing/Dash to Run/1 - F2 to F6 (Tap Jump Off).png",
+      "sha256": "4fed6531ba724ee15632eb624791e9c1f31b74616d6ca53a96e075b23aeff71b",
+      "size_bytes": 3375
+    },
+    {
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Movements/Maps/Without Restrictor Gate/Dashing/Dash to Run/2 - F7 to Run Transition-1 (Tap Jump Off).png",
+      "sha256": "a7e97c496d0ac112debf9d1e418df8ce61e09c37b77f1f1beeef2864155256ec",
+      "size_bytes": 2931
+    },
+    {
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Movements/Maps/Without Restrictor Gate/Dashing/Dash to Run/3 - Run Transition (Tap Jump Off).png",
+      "sha256": "cc7273231b3fef7747d353d6ba74e0c6664c7db3e2dc890af98e6769e24512d7",
+      "size_bytes": 2889
+    },
+    {
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Movements/Maps/Without Restrictor Gate/Dashing/Dash to Run/4 - F2 to F6.png",
+      "sha256": "9c127f223580725535fd3461e7eb8db98d76e5bb569d3c522acd183b2c12c72d",
+      "size_bytes": 3690
+    },
+    {
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Movements/Maps/Without Restrictor Gate/Dashing/Dash to Run/5 - F2 to F6 (At The Edge).png",
+      "sha256": "3f152e0d55a40d8e948903200b03d9837ef5329ef6ec7a07e6f33c207bb251f2",
+      "size_bytes": 3804
+    },
+    {
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Movements/Maps/Without Restrictor Gate/Dashing/Dash to Run/6 - F7 to Run Transition-1.png",
+      "sha256": "a783750b52cd99650f10972bc51486fe5a44d467f665585a4fcc0895abe30cbe",
+      "size_bytes": 3315
+    },
+    {
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Movements/Maps/Without Restrictor Gate/Dashing/Dash to Run/7 - F7 to Run Transition-1 (At The Edge).png",
+      "sha256": "7bf52f5f69e40aeb22e2b8786e0833c4ec0a33b15d22cbb36624a4e60c9517cc",
+      "size_bytes": 3453
+    },
+    {
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Movements/Maps/Without Restrictor Gate/Dashing/Dash to Run/8 - Run Transition.png",
+      "sha256": "3f30f4806daf81d6008298cc864c99402e7232614d5d02d21283dfabe83b767b",
+      "size_bytes": 3276
+    },
+    {
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Movements/Maps/Without Restrictor Gate/Dashing/Dash to Run/9 - Run Transition (At The Edge).png",
+      "sha256": "a734d6dc6b532f9e3e932e3eff6064cfd82e967057f67925b66247ed010b26db",
+      "size_bytes": 3405
+    },
+    {
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Movements/Maps/Without Restrictor Gate/Dashing/Dash/1 - F15 (Tap Jump Off).png",
+      "sha256": "dbac94cf99f45924b768a3ff3ea8b4204c99d1cb2222a15b207b7bc953dcbc64",
+      "size_bytes": 2649
+    },
+    {
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Movements/Maps/Without Restrictor Gate/Dashing/Dash/2 - F16 Onward (No Tap Jump).png",
+      "sha256": "33bee574554db407bac8a8431417cb72ba2571f6a0797b0b37c4081ac471b9be",
+      "size_bytes": 3060
+    },
+    {
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Movements/Maps/Without Restrictor Gate/Dashing/Dash/3 - F15.png",
+      "sha256": "b7c43ede47aad2a14170b4ce404b76ca98276704b584c1e415488c4428142f60",
+      "size_bytes": 3198
+    },
+    {
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Movements/Maps/Without Restrictor Gate/Dashing/Dash/4 - F15 (At The Edge).png",
+      "sha256": "c5a93e91d4ade46616442dd8fbd3ce62196c589f1e3f0068c0c966dfc9b9df05",
+      "size_bytes": 3339
+    },
+    {
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Movements/Maps/Without Restrictor Gate/Dashing/Dash/5 - F16 Onward.png",
+      "sha256": "d195332ef51008a4ee943f569264f6063170c2db18b90800875bfbf37d99f168",
+      "size_bytes": 3525
+    },
+    {
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Movements/Maps/Without Restrictor Gate/Dashing/Dash/6 - F16 Onward (At The Edge).png",
+      "sha256": "6b0ca6f4e9fa38fc6d4cd022a83427128546be8ee72be8f80b80cd43433a4da3",
+      "size_bytes": 3630
+    },
+    {
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Movements/Maps/Without Restrictor Gate/Running/1 - General (Tap Jump Off).png",
+      "sha256": "a05ac758dfdc8979fb61301a7c6a0b3db39101da2a72fe6304912716df962226",
+      "size_bytes": 3423
+    },
+    {
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Movements/Maps/Without Restrictor Gate/Running/2 - General.png",
+      "sha256": "1641132bc7a772cd658223e2441a9a28f6247d52acf79655506c8b93af493554",
+      "size_bytes": 3645
+    },
+    {
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Movements/Maps/Without Restrictor Gate/Running/3 - General (At the Edge).png",
+      "sha256": "4bef97bcbff0ed23bc66105d2cab8b69b6d6438970e1e956b3a700c0fa01980c",
+      "size_bytes": 3753
+    },
+    {
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Movements/Maps/Without Restrictor Gate/Standing/1 - Ground (Tap Jump Off).png",
+      "sha256": "29b00a44fd772d453363d89ab320599ef8bd272ed552191dfbdb149037043a23",
+      "size_bytes": 3339
+    },
+    {
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Movements/Maps/Without Restrictor Gate/Standing/2 - Platform (Tap Jump Off).png",
+      "sha256": "5f184122efbbdd0fa624df1e9da6cc96e0e247cc6e52dab817b1dc48039b1010",
+      "size_bytes": 3489
+    },
+    {
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Movements/Maps/Without Restrictor Gate/Standing/3 - Teeter (Tap Jump Off).png",
+      "sha256": "24239de36964229970bf26b04ce42bb3328e41d1b187e0ca4754cfb76fa40c2e",
+      "size_bytes": 3468
+    },
+    {
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Movements/Maps/Without Restrictor Gate/Standing/4 - Ground.png",
+      "sha256": "6f11cac2be23235aa19032cf0127e046b6b3d7a5e606f1495793d987d4076255",
+      "size_bytes": 3636
+    },
+    {
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Movements/Maps/Without Restrictor Gate/Standing/5 - Platform.png",
+      "sha256": "2a625e78cd203f514de59b56139bf778c4265ddcd309e8d007461a8a0057e5fd",
+      "size_bytes": 3777
+    },
+    {
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Movements/Maps/Without Restrictor Gate/Standing/6 - Teeter.png",
+      "sha256": "1dfa4d9a2903b0345046d7181299d8df247dcdd9e0da1e9f080cea14c1ccd34e",
+      "size_bytes": 3603
+    },
+    {
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Movements/Maps/Without Restrictor Gate/Walking/1 - Ground (Tap Jump Off).png",
+      "sha256": "e863822d4740b7b57198e00aa86c0964ba842631f6343c0314af86dab0d7ef5e",
+      "size_bytes": 3267
+    },
+    {
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Movements/Maps/Without Restrictor Gate/Walking/2 - Platform (Tap Jump Off).png",
+      "sha256": "5c4dc0be589f9ef5a3f27bb4a7f927bd7d6b72e9ba46ed0b6aee141f6ea61304",
+      "size_bytes": 3393
+    },
+    {
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Movements/Maps/Without Restrictor Gate/Walking/3 - Ground.png",
+      "sha256": "dfc4805d0278900ca00adf2e0b9cabf443d56d3c34bcff91032731f6734490e7",
+      "size_bytes": 3540
+    },
+    {
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Movements/Maps/Without Restrictor Gate/Walking/4 - Ground - At The Edge.png",
+      "sha256": "131e04524b1479a31540917e54ca16550c2406e05caa7de69e59b7738185f9e3",
+      "size_bytes": 3660
+    },
+    {
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Movements/Maps/Without Restrictor Gate/Walking/5 - Platform.png",
+      "sha256": "0afd4808f17eb74feb8ad1b92e07381c3297f23ace5583480c564ba5998a1c7f",
+      "size_bytes": 3663
+    },
+    {
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Movements/Maps/Without Restrictor Gate/Walking/6 - Platform - At The Edge.png",
+      "sha256": "0ea8e3aea4dbea1c36acf186bc747ed8438bef05f7e0ce26fa3638f3a080e1b3",
+      "size_bytes": 3774
+    },
+    {
+      "path": "IO Stick Maps/IO Stick Maps/Grounded Movements/Values & Maps.xlsx",
+      "sha256": "65ad9097f222fbbf82c1b1305021e4be3e0d7c5bae811ac099f3698c8d268691",
+      "size_bytes": 138829
+    },
+    {
+      "path": "IO Stick Maps/IO Stick Maps/Raw values to in-game values formula.xlsx",
+      "sha256": "f97eae4a41acf728fa7dfec1149c804f2b972e18bb9cb0c7b55846b6417802ba",
+      "size_bytes": 2386225
+    },
+    {
+      "path": "IO Stick Maps/IO Stick Maps/Stick-C-Stick Values/Maps/With Restrictor Gate/C-Stick Smash/1 - C-Smash  x Values (Contrasted).png",
+      "sha256": "50746cf8d4d88b87842339d750849885019d2f6500484ef62623ea40198b4f8d",
+      "size_bytes": 23444
+    },
+    {
+      "path": "IO Stick Maps/IO Stick Maps/Stick-C-Stick Values/Maps/With Restrictor Gate/C-Stick Smash/2 - C-Smash y Values (Contrasted).png",
+      "sha256": "0905e7af314f48132f11b4083a00ae19f3788b6f7cf54aecab345395b29fb481",
+      "size_bytes": 20352
+    },
+    {
+      "path": "IO Stick Maps/IO Stick Maps/Stick-C-Stick Values/Maps/With Restrictor Gate/C-Stick Smash/3 - C-Smash x Values (Rainbow).png",
+      "sha256": "a047c21ea97092ca4af842f22621b591fbcfdd7fa2ec0c4b19adc4434345f788",
+      "size_bytes": 23675
+    },
+    {
+      "path": "IO Stick Maps/IO Stick Maps/Stick-C-Stick Values/Maps/With Restrictor Gate/C-Stick Smash/4 - C-Smash y Values (Rainbow).png",
+      "sha256": "8d97fce92a10b90e4f812c7c4ebb553124fcc5baf3212a38c387001c7172b6f4",
+      "size_bytes": 24662
+    },
+    {
+      "path": "IO Stick Maps/IO Stick Maps/Stick-C-Stick Values/Maps/With Restrictor Gate/C-Stick Tilt/1 - C-Tilt x Values (Contrasted).png",
+      "sha256": "9eb7b86dd4b14d3dc0ff07b33a1c72882484e1100b7fc738a483e882c39b1b3e",
+      "size_bytes": 21280
+    },
+    {
+      "path": "IO Stick Maps/IO Stick Maps/Stick-C-Stick Values/Maps/With Restrictor Gate/C-Stick Tilt/2 - C-Tilt  y Values (Contrasted).png",
+      "sha256": "6f4b1ac9ddfcdd8120d0d90168e1cca65217611cdd9db988f5e3143e10c41289",
+      "size_bytes": 16597
+    },
+    {
+      "path": "IO Stick Maps/IO Stick Maps/Stick-C-Stick Values/Maps/With Restrictor Gate/C-Stick Tilt/3 - C-Tilt x Values (Rainbow).png",
+      "sha256": "691740961c97f1f8a7ee9870ebdf08a194c1bd1ce86c63cc7d64ce01f1464e5a",
+      "size_bytes": 20323
+    },
+    {
+      "path": "IO Stick Maps/IO Stick Maps/Stick-C-Stick Values/Maps/With Restrictor Gate/C-Stick Tilt/4 - C-Tilt y Values (Rainbow).png",
+      "sha256": "5a6ab324ff4dfa66ddf4e5b77e9cb1d285c364c4b5fa5a4bbfcf5706b9e4bb21",
+      "size_bytes": 19790
+    },
+    {
+      "path": "IO Stick Maps/IO Stick Maps/Stick-C-Stick Values/Maps/With Restrictor Gate/Left Stick/1 - x Values (Contrasted).png",
+      "sha256": "f812cf5ee3c22e0c13921e3af8ebe9feee4f37d657bee3424814cab1cd12eec7",
+      "size_bytes": 19231
+    },
+    {
+      "path": "IO Stick Maps/IO Stick Maps/Stick-C-Stick Values/Maps/With Restrictor Gate/Left Stick/2 - y Values (Contrasted).png",
+      "sha256": "7d1f83cfc4d590842c9cdf817d97b4576d59cdd652cfc89d36462773b00c1764",
+      "size_bytes": 14721
+    },
+    {
+      "path": "IO Stick Maps/IO Stick Maps/Stick-C-Stick Values/Maps/With Restrictor Gate/Left Stick/3 - x Values (Rainbow).png",
+      "sha256": "6c0161b3d932edd80e488f85a81f1d602f31a3ad46785e6639892c9406e3b555",
+      "size_bytes": 17689
+    },
+    {
+      "path": "IO Stick Maps/IO Stick Maps/Stick-C-Stick Values/Maps/With Restrictor Gate/Left Stick/4 - y Values (Rainbow).png",
+      "sha256": "8c60d8468149762661efbfbeccd16597ee59dcccce54ce063770a9cda6a97977",
+      "size_bytes": 16385
+    },
+    {
+      "path": "IO Stick Maps/IO Stick Maps/Stick-C-Stick Values/Maps/With Restrictor Gate/Left Stick/5 - Distances.png",
+      "sha256": "4b0a2f2cd8bd16ef873a7b89355264f0c3c26e005c15d030690f9007cf658b8f",
+      "size_bytes": 45655
+    },
+    {
+      "path": "IO Stick Maps/IO Stick Maps/Stick-C-Stick Values/Maps/With Restrictor Gate/Left Stick/6 - Angles.png",
+      "sha256": "4ab60f7f5694b8d744fd9cc4e3c072091efe5a5d979dfd355fcb9a9216fed89f",
+      "size_bytes": 51902
+    },
+    {
+      "path": "IO Stick Maps/IO Stick Maps/Stick-C-Stick Values/Maps/Without Restrictor Gate/C-Stick Smash/1 - C-Smash x Values (Contrasted).png",
+      "sha256": "749171653cef3a02ef7e69423b308b0ccd4741e25067712197a02f90313c5483",
+      "size_bytes": 22300
+    },
+    {
+      "path": "IO Stick Maps/IO Stick Maps/Stick-C-Stick Values/Maps/Without Restrictor Gate/C-Stick Smash/2 - C-Smash y Values (Contrasted).png",
+      "sha256": "1f6a38524bb9537da84558042e60601f7819f6f1e61660ae8eefa35799ffc8b3",
+      "size_bytes": 20060
+    },
+    {
+      "path": "IO Stick Maps/IO Stick Maps/Stick-C-Stick Values/Maps/Without Restrictor Gate/C-Stick Smash/3 - C-Smash x Values (Rainbow).png",
+      "sha256": "0073a219c314dd2291284b6b2651ccbb59fbd2a270f9e43adf89114be4ee8cfd",
+      "size_bytes": 22004
+    },
+    {
+      "path": "IO Stick Maps/IO Stick Maps/Stick-C-Stick Values/Maps/Without Restrictor Gate/C-Stick Smash/4 - C-Smash y Values (Rainbow).png",
+      "sha256": "751d27c2da603f049efd7c720b998c154130395e4eb77329d2530af9ed18d057",
+      "size_bytes": 21827
+    },
+    {
+      "path": "IO Stick Maps/IO Stick Maps/Stick-C-Stick Values/Maps/Without Restrictor Gate/C-Stick Tilt/1 - C-Tilt x Values (Contrasted).png",
+      "sha256": "17bb9c788cd24fc2ef90527b5827d4330ac06bc5454bf77160449fa45da84821",
+      "size_bytes": 20128
+    },
+    {
+      "path": "IO Stick Maps/IO Stick Maps/Stick-C-Stick Values/Maps/Without Restrictor Gate/C-Stick Tilt/2 - C-Tilt y Values (Contrasted).png",
+      "sha256": "45941d23a743332f5544f267fc3ebe57b8a21bc9905b0231e275c34eddf454a4",
+      "size_bytes": 17093
+    },
+    {
+      "path": "IO Stick Maps/IO Stick Maps/Stick-C-Stick Values/Maps/Without Restrictor Gate/C-Stick Tilt/3 - C-Tilt x Values (Rainbow).png",
+      "sha256": "efb7dc2dfa694edfaee5d958ae331d81caa47cda898ba4a6f9eac6c77838da21",
+      "size_bytes": 19208
+    },
+    {
+      "path": "IO Stick Maps/IO Stick Maps/Stick-C-Stick Values/Maps/Without Restrictor Gate/C-Stick Tilt/4 - C-Tilt y Values (Rainbow).png",
+      "sha256": "4f5268dd81090fe0593620440db978de81df823443be3349b89a94ebf4a55a5c",
+      "size_bytes": 16853
+    },
+    {
+      "path": "IO Stick Maps/IO Stick Maps/Stick-C-Stick Values/Maps/Without Restrictor Gate/Left Stick/1 - x Values (Contrasted).png",
+      "sha256": "76393b73898bcf57ae66b8c6c722b11b67f0dadfe1d6474a2c6faed0f69ee8fa",
+      "size_bytes": 17391
+    },
+    {
+      "path": "IO Stick Maps/IO Stick Maps/Stick-C-Stick Values/Maps/Without Restrictor Gate/Left Stick/2 - y Values (Contrasted).png",
+      "sha256": "6f238811437891eb0def5c2dbe5d97c333d406abcf437c4a8e99d70472be69ea",
+      "size_bytes": 14255
+    },
+    {
+      "path": "IO Stick Maps/IO Stick Maps/Stick-C-Stick Values/Maps/Without Restrictor Gate/Left Stick/3 - x Values (Rainbow).png",
+      "sha256": "63ca359e5314cac761cb02b53f012c8397f5475b39989c63fb65d499563a429d",
+      "size_bytes": 16076
+    },
+    {
+      "path": "IO Stick Maps/IO Stick Maps/Stick-C-Stick Values/Maps/Without Restrictor Gate/Left Stick/4 - y Values (Rainbow).png",
+      "sha256": "8495f70ab0f4ee90f0b2fb29d588eab308a3a614f1a85e8f6468c001dfd3dc23",
+      "size_bytes": 15113
+    },
+    {
+      "path": "IO Stick Maps/IO Stick Maps/Stick-C-Stick Values/Maps/Without Restrictor Gate/Left Stick/5 - Distances.png",
+      "sha256": "b44bcaabe9ee9bb0a8a04434d09985046808d25f60f7a9cfad1427fdd25c9add",
+      "size_bytes": 43203
+    },
+    {
+      "path": "IO Stick Maps/IO Stick Maps/Stick-C-Stick Values/Maps/Without Restrictor Gate/Left Stick/6 - Angles.png",
+      "sha256": "d5b7a14d63b282aa0ab606fccfbe9a255bc090d05e847f1a9fa03489ffe851e5",
+      "size_bytes": 48699
+    },
+    {
+      "path": "IO Stick Maps/IO Stick Maps/Stick-C-Stick Values/Values & Maps.xlsx",
+      "sha256": "3e226f091586d4d4bba8d1d8584eea7f8a7d4e06daac2c753da9518c9f835699",
+      "size_bytes": 2777366
+    }
+  ],
+  "root": "data/source",
+  "total_size_bytes": 16045270
+}

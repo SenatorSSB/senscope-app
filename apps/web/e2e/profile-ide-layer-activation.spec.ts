@@ -1,0 +1,55 @@
+import {test, expect} from "@playwright/test";
+
+test("Build a long hold and a reusable alternative on the same layout, inherit it and make an independent copy", async ({page}) => {
+  const action = (name:string) => page.getByRole("button",{name,exact:true});
+  const plate = page.getByRole("group",{name:/plate buttons$/});
+  const key = (id:string) => plate.getByRole("button",{name:new RegExp("^"+id+"(?: ·|$)")});
+  const output = page.getByRole("region",{name:"Controller output"});
+  async function addLayer(parent:string, name:string, keys:string[], copy=false) {
+    await action("New sublayer from "+parent).click();
+    await page.getByLabel("Layer name",{exact:true}).fill(name);
+    if (copy) await action("Independent copy").click();
+    await action("Create sublayer").click();
+    for (const id of keys) await key(id).click();
+    await action("Done choosing hold buttons").click();
+  }
+  await page.goto("/");
+  await page.getByRole("button",{name:/^(New profile|Create a profile offline)$/}).click();
+  await page.getByLabel("Start with button assignments").uncheck();
+  await page.getByLabel("Profile name",{exact:true}).fill("Changing holds");
+  await action("Create profile").click();
+  await page.getByRole("link",{name:"Controller",exact:true}).click();
+  await addLayer("Base","Tilt",["LT3","RF2","RF3","LT4","LF2","LF1"]);
+  await key("RF1").click();
+  await action("Digital A").click();
+  await action("Edit activation here").click();
+  await action("Choose buttons for Block if any").click();
+  await key("LF4").click();
+  await action("Choose buttons for Require all").click();
+  await action("New reusable condition").click();
+  await page.getByLabel("Condition name",{exact:true}).fill("One of two");
+  await action("Create and add to require all").click();
+  await action("Choose buttons for Require at least one").click();
+  await key("RF4").click();
+  await key("RF5").click();
+  await action("Back to sublayer").click();
+  await action("Done editing activation").click();
+  await expect(key("RF4")).toHaveAttribute("data-layer-activation","true");
+  await expect(key("LF4")).not.toHaveAttribute("data-layer-activation");
+  await expect(page.getByRole("region",{name:"Selected sublayer activation"})).not.toContainText("Part_");
+  await action("Try this rule with other holds").click();
+  const game = output.getByRole("row",{name:/^Game buttons/});
+  await expect(game).toContainText("Digital A");
+  await key("LF4").click();
+  await expect(game).toContainText("None");
+  await action("Back to editing").click();
+  await addLayer("Tilt","Child",["LF6"]);
+  await expect(key("RF1")).toHaveAccessibleName("RF1 · A");
+  await expect(action("Remove override and inherit")).toHaveCount(0);
+  await key("RF1").click();
+  await action("Digital B").click();
+  await addLayer("Child","Another",["LF7"],true);
+  await action("Try this rule with other holds").click();
+  await expect(output.getByRole("row",{name:/^Held on Glyph/})).toContainText("LF7, RF1");
+  await expect(game).toContainText("Digital A, Digital B");
+});

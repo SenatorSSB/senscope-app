@@ -1,0 +1,53 @@
+{
+  "scenarios": [
+    {
+      "name": "RF1 changes while LT3 is held, even if RF1 was pressed first",
+      "steps": [
+        {"held": ["RF1"], "expect": {"buttons": ["buttonA"], "layers": []}},
+        {"held": ["RF1", "LT3"], "expect": {"buttons": ["buttonX"], "layers": ["Thumb X"]}},
+        {"held": ["RF1"], "expect": {"buttons": ["buttonA"]}},
+        {"held": [], "expect": {"buttons": []}},
+        {"held": ["LT3"], "expect": {"buttons": []}},
+        {"held": ["LT3", "RF1"], "expect": {"buttons": ["buttonX"]}}
+      ]
+    },
+    {
+      "name": "The last horizontal input wins, releasing it restores the first",
+      "steps": [
+        {"held": ["LF1"], "expect": {"leftOffset": [67, 0]}},
+        {"held": ["LF1", "LF3"], "expect": {"leftOffset": [-67, 0]}},
+        {"held": ["LF1"], "expect": {"leftOffset": [67, 0]}},
+        {"held": [], "expect": {"leftOffset": [0, 0]}},
+        {"held": ["LF1", "LF3"], "expect": {"leftOffset": [0, 0]}}
+      ]
+    },
+    {
+      "name": "Either X1 button combines with Mode, forced Up takes priority",
+      "steps": [
+        {"held": ["LF1", "RF8"], "expect": {"leftOffset": [50, 0], "leftWinner": "Mode"}},
+        {"held": ["LF1", "RF8", "LT5"], "expect": {"leftOffset": [20, 0], "leftWinner": "MX1", "leftSlot": 6}},
+        {"held": ["LF1", "LT5"], "expect": {"leftOffset": [40, 0], "leftWinner": "X1"}},
+        {"held": ["LF1", "LT4", "LT5"], "expect": {"modifiers": ["X1"]}},
+        {"held": ["LF1", "LT4", "RF8"], "expect": {"leftWinner": "MX1", "modifiers": ["Mode", "X1"]}},
+        {"held": ["LF1", "LT4", "RF8", "RF5"], "expect": {"buttons": ["buttonA"], "leftOffset": [0, 77]}},
+        {"held": ["LF1", "LT4", "RF8", "RF5", "RF9"], "expect": {"buttons": ["buttonA"], "leftOffset": [0, 0]}}
+      ]
+    },
+    {
+      "name": "RF5 forces Up even while holding Down",
+      "steps": [
+        {"held": ["LF5"], "expect": {"leftOffset": [0, -77]}},
+        {"held": ["LF5", "RF5"], "expect": {"leftOffset": [0, 77], "cleaned": ["leftStickDown"], "buttons": ["buttonA"]}},
+        {"held": ["LF5"], "expect": {"leftOffset": [0, -77], "buttons": []}}
+      ]
+    },
+    {
+      "name": "RF9 centers both sticks and preserves X",
+      "steps": [
+        {"held": ["LF5", "RF3", "RT5"], "expect": {"buttons": ["buttonX"], "leftOffset": [0, -77], "rightOffset": [0, 100]}},
+        {"held": ["LF5", "RF3", "RT5", "RF9"], "expect": {"buttons": ["buttonX"], "leftOffset": [0, 0], "rightOffset": [0, 0]}},
+        {"held": ["LF5", "RF3", "RT5"], "expect": {"buttons": ["buttonX"], "leftOffset": [0, -77], "rightOffset": [0, 100]}}
+      ]
+    }
+  ]
+}

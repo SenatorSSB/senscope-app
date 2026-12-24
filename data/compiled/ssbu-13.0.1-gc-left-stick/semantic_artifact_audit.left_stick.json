@@ -1,0 +1,306 @@
+{
+  "artifact_presence": {
+    "map_variants": true,
+    "resolved_outcome_lookups": true,
+    "semantic_fixture_results": true,
+    "semantic_memberships": true,
+    "semantic_source_candidates": true,
+    "semantic_sources": true
+  },
+  "artifact_version": "m0.semantic_artifact_audit.v1",
+  "candidate_count": 40,
+  "candidate_status_counts": {
+    "unreviewed": 40
+  },
+  "dataset_id": "ssbu-13.0.1-gc-left-stick",
+  "input_source": "LEFT_STICK",
+  "invariant_results": [
+    {
+      "check_id": "promoted_semantic_source_count_matches_expected_baseline",
+      "message": "Promoted semantic source count matches expected baseline 40.",
+      "status": "passed"
+    },
+    {
+      "check_id": "promoted_semantic_membership_count_matches_expected_baseline",
+      "message": "Promoted semantic membership count matches expected baseline 227.",
+      "status": "passed"
+    },
+    {
+      "check_id": "promoted_semantic_source_ids_match_expected_baseline",
+      "message": "Promoted semantic source registry/source IDs match expected baseline set.",
+      "status": "passed"
+    },
+    {
+      "check_id": "no_smash_ids_match_expected_baseline",
+      "message": "No-smash registry/source/membership identifiers match expected baseline IDs.",
+      "status": "passed"
+    },
+    {
+      "check_id": "no_smash_output_id_count_expected",
+      "message": "No-smash output_id_count matches expected 3538.",
+      "status": "passed"
+    },
+    {
+      "check_id": "no_smash_validation_counts_expected",
+      "message": "No-smash validation counts match expected deterministic baseline values.",
+      "status": "passed"
+    },
+    {
+      "check_id": "candidate_count_matches_map_variant_count",
+      "message": "Candidate count matches map variant count.",
+      "status": "passed"
+    },
+    {
+      "check_id": "candidate_currently_promoted_reference_count_matches_expected_baseline",
+      "message": "Candidate currently_promoted_reference count matches expected baseline 40.",
+      "status": "passed"
+    },
+    {
+      "check_id": "candidate_non_promoted_statuses_are_not_promoted",
+      "message": "All non-promoted candidates are marked not_promoted.",
+      "status": "passed"
+    },
+    {
+      "check_id": "candidate_promoted_references_match_expected_promoted_sources",
+      "message": "Promoted candidate references match the promoted semantic source baseline set.",
+      "status": "passed"
+    },
+    {
+      "check_id": "unpromoted_candidates_have_no_promoted_source_reference",
+      "message": "Unpromoted candidates omit promoted_source_reference.",
+      "status": "passed"
+    },
+    {
+      "check_id": "candidate_map_variant_ids_known",
+      "message": "Every candidate references a known map_variant_id.",
+      "status": "passed"
+    },
+    {
+      "check_id": "candidate_fixture_summaries_match_fixture_results",
+      "message": "Fixture-backed candidates match semantic_fixture_results and approved rule candidates have rule provenance.",
+      "status": "passed"
+    },
+    {
+      "check_id": "candidate_ids_unique",
+      "message": "Candidate IDs are unique.",
+      "status": "passed"
+    },
+    {
+      "check_id": "semantic_source_registry_source_ids_unique",
+      "message": "Semantic source registry_id/source_id values are unique.",
+      "status": "passed"
+    },
+    {
+      "check_id": "semantic_membership_ids_unique",
+      "message": "Semantic membership IDs are unique.",
+      "status": "passed"
+    },
+    {
+      "check_id": "semantic_membership_registry_source_pairs_known",
+      "message": "Semantic membership registry/source pairs reference promoted semantic sources.",
+      "status": "passed"
+    },
+    {
+      "check_id": "resolved_outcome_memberships_include_source_outcome_labels",
+      "message": "Resolved-outcome semantic memberships include source_outcome_label values.",
+      "status": "passed"
+    },
+    {
+      "check_id": "semantic_membership_output_ids_known_effective_output_ids",
+      "message": "Semantic membership output IDs all reference known effective outputs.",
+      "status": "passed"
+    },
+    {
+      "check_id": "resolved_outcome_lookups_present",
+      "message": "Resolved outcome lookups are present.",
+      "status": "passed"
+    }
+  ],
+  "no_smash_baseline": {
+    "membership_id": "no_smash_grounded_attacks_standing_neutral_left_stick.excluded_smash_output_ids.v1",
+    "output_id_count": 3538,
+    "registry_id": "no_smash_grounded_attacks_standing_neutral_left_stick",
+    "source_id": "ssbu_left_stick_grounded_attack_standing_neutral_smash_outcomes_v0",
+    "validation_counts": {
+      "deterministic_by_output_id": true,
+      "inspected_output_id_count": 10241,
+      "matched_output_id_count": 10241,
+      "mismatched_output_id_count": 0,
+      "raw_override_count": 1
+    }
+  },
+  "notes": [
+    "Deterministic inspection artifact for human audit and future Codex checks.",
+    "Audit report is non-authoritative and does not promote semantic sources or memberships.",
+    "Any future promotion requires explicit domain/source-authority approval."
+  ],
+  "promoted_membership_ids_sha256": "33069c1c4f190eb33671cb554459df89ca3f0179047af0f6dff4a7c40de87b83",
+  "promoted_semantic_membership_count": 227,
+  "promoted_semantic_source_count": 40,
+  "promoted_source_keys": [
+    {
+      "registry_id": "aerial_movement_airborne_run_off_first_4f_left_stick",
+      "source_id": "ssbu_left_stick_aerial_movement_airborne_run_off_first_4f_v0"
+    },
+    {
+      "registry_id": "aerial_movement_general_tap_jump_off_left_stick",
+      "source_id": "ssbu_left_stick_aerial_movement_general_tap_jump_off_v0"
+    },
+    {
+      "registry_id": "aerial_movement_general_tap_jump_on_left_stick",
+      "source_id": "ssbu_left_stick_aerial_movement_general_tap_jump_on_v0"
+    },
+    {
+      "registry_id": "crouching_grounded_movement_general_tap_jump_off_left_stick",
+      "source_id": "ssbu_left_stick_grounded_movement_crouching_general_tap_jump_off_v0"
+    },
+    {
+      "registry_id": "crouching_grounded_movement_general_tap_jump_on_left_stick",
+      "source_id": "ssbu_left_stick_grounded_movement_crouching_general_tap_jump_on_v0"
+    },
+    {
+      "registry_id": "dashing_grounded_movement_dash_f15_at_edge_tap_jump_on_left_stick",
+      "source_id": "ssbu_left_stick_grounded_movement_dashing_dash_f15_at_edge_tap_jump_on_v0"
+    },
+    {
+      "registry_id": "dashing_grounded_movement_dash_f15_tap_jump_off_left_stick",
+      "source_id": "ssbu_left_stick_grounded_movement_dashing_dash_f15_tap_jump_off_v0"
+    },
+    {
+      "registry_id": "dashing_grounded_movement_dash_f15_tap_jump_on_left_stick",
+      "source_id": "ssbu_left_stick_grounded_movement_dashing_dash_f15_tap_jump_on_v0"
+    },
+    {
+      "registry_id": "dashing_grounded_movement_dash_f16_onward_at_edge_tap_jump_on_left_stick",
+      "source_id": "ssbu_left_stick_grounded_movement_dashing_dash_f16_onward_at_edge_tap_jump_on_v0"
+    },
+    {
+      "registry_id": "dashing_grounded_movement_dash_f16_onward_tap_jump_off_left_stick",
+      "source_id": "ssbu_left_stick_grounded_movement_dashing_dash_f16_onward_tap_jump_off_v0"
+    },
+    {
+      "registry_id": "dashing_grounded_movement_dash_f16_onward_tap_jump_on_left_stick",
+      "source_id": "ssbu_left_stick_grounded_movement_dashing_dash_f16_onward_tap_jump_on_v0"
+    },
+    {
+      "registry_id": "dashing_grounded_movement_dash_to_run_f2_to_f6_at_edge_tap_jump_on_left_stick",
+      "source_id": "ssbu_left_stick_grounded_movement_dashing_dash_to_run_f2_to_f6_at_edge_tap_jump_on_v0"
+    },
+    {
+      "registry_id": "dashing_grounded_movement_dash_to_run_f2_to_f6_tap_jump_off_left_stick",
+      "source_id": "ssbu_left_stick_grounded_movement_dashing_dash_to_run_f2_to_f6_tap_jump_off_v0"
+    },
+    {
+      "registry_id": "dashing_grounded_movement_dash_to_run_f2_to_f6_tap_jump_on_left_stick",
+      "source_id": "ssbu_left_stick_grounded_movement_dashing_dash_to_run_f2_to_f6_tap_jump_on_v0"
+    },
+    {
+      "registry_id": "dashing_grounded_movement_dash_to_run_f7_to_run_transition_1_at_edge_tap_jump_on_left_stick",
+      "source_id": "ssbu_left_stick_grounded_movement_dashing_dash_to_run_f7_to_run_transition_1_at_edge_tap_jump_on_v0"
+    },
+    {
+      "registry_id": "dashing_grounded_movement_dash_to_run_f7_to_run_transition_1_tap_jump_off_left_stick",
+      "source_id": "ssbu_left_stick_grounded_movement_dashing_dash_to_run_f7_to_run_transition_1_tap_jump_off_v0"
+    },
+    {
+      "registry_id": "dashing_grounded_movement_dash_to_run_f7_to_run_transition_1_tap_jump_on_left_stick",
+      "source_id": "ssbu_left_stick_grounded_movement_dashing_dash_to_run_f7_to_run_transition_1_tap_jump_on_v0"
+    },
+    {
+      "registry_id": "dashing_grounded_movement_dash_to_run_run_transition_at_edge_tap_jump_on_left_stick",
+      "source_id": "ssbu_left_stick_grounded_movement_dashing_dash_to_run_run_transition_at_edge_tap_jump_on_v0"
+    },
+    {
+      "registry_id": "dashing_grounded_movement_dash_to_run_run_transition_tap_jump_off_left_stick",
+      "source_id": "ssbu_left_stick_grounded_movement_dashing_dash_to_run_run_transition_tap_jump_off_v0"
+    },
+    {
+      "registry_id": "dashing_grounded_movement_dash_to_run_run_transition_tap_jump_on_left_stick",
+      "source_id": "ssbu_left_stick_grounded_movement_dashing_dash_to_run_run_transition_tap_jump_on_v0"
+    },
+    {
+      "registry_id": "grounded_attacks_standing_forward_left_stick",
+      "source_id": "ssbu_left_stick_grounded_attack_standing_forward_outcomes_v0"
+    },
+    {
+      "registry_id": "no_smash_grounded_attacks_standing_neutral_left_stick",
+      "source_id": "ssbu_left_stick_grounded_attack_standing_neutral_smash_outcomes_v0"
+    },
+    {
+      "registry_id": "running_grounded_movement_general_at_edge_left_stick",
+      "source_id": "ssbu_left_stick_grounded_movement_running_general_at_edge_v0"
+    },
+    {
+      "registry_id": "running_grounded_movement_general_tap_jump_off_left_stick",
+      "source_id": "ssbu_left_stick_grounded_movement_running_general_tap_jump_off_v0"
+    },
+    {
+      "registry_id": "running_grounded_movement_general_tap_jump_on_left_stick",
+      "source_id": "ssbu_left_stick_grounded_movement_running_general_tap_jump_on_v0"
+    },
+    {
+      "registry_id": "special_action_selection_airborne_frame_one_left_stick",
+      "source_id": "ssbu_left_stick_special_action_selection_airborne_frame_one_v1"
+    },
+    {
+      "registry_id": "special_action_selection_crouching_frame_one_left_stick",
+      "source_id": "ssbu_left_stick_special_action_selection_crouching_frame_one_v1"
+    },
+    {
+      "registry_id": "special_action_selection_standing_frame_one_left_stick",
+      "source_id": "ssbu_left_stick_special_action_selection_standing_frame_one_v1"
+    },
+    {
+      "registry_id": "standing_grounded_movement_ground_tap_jump_off_left_stick",
+      "source_id": "ssbu_left_stick_grounded_movement_standing_ground_tap_jump_off_v0"
+    },
+    {
+      "registry_id": "standing_grounded_movement_ground_tap_jump_on_left_stick",
+      "source_id": "ssbu_left_stick_grounded_movement_standing_ground_tap_jump_on_v0"
+    },
+    {
+      "registry_id": "standing_grounded_movement_platform_tap_jump_off_left_stick",
+      "source_id": "ssbu_left_stick_grounded_movement_standing_platform_tap_jump_off_v0"
+    },
+    {
+      "registry_id": "standing_grounded_movement_platform_tap_jump_on_left_stick",
+      "source_id": "ssbu_left_stick_grounded_movement_standing_platform_tap_jump_on_v0"
+    },
+    {
+      "registry_id": "standing_grounded_movement_teeter_tap_jump_off_left_stick",
+      "source_id": "ssbu_left_stick_grounded_movement_standing_teeter_tap_jump_off_v0"
+    },
+    {
+      "registry_id": "standing_grounded_movement_teeter_tap_jump_on_left_stick",
+      "source_id": "ssbu_left_stick_grounded_movement_standing_teeter_tap_jump_on_v0"
+    },
+    {
+      "registry_id": "walking_grounded_movement_ground_at_edge_left_stick",
+      "source_id": "ssbu_left_stick_grounded_movement_walking_ground_at_edge_v0"
+    },
+    {
+      "registry_id": "walking_grounded_movement_ground_tap_jump_off_left_stick",
+      "source_id": "ssbu_left_stick_grounded_movement_walking_ground_tap_jump_off_v0"
+    },
+    {
+      "registry_id": "walking_grounded_movement_ground_tap_jump_on_left_stick",
+      "source_id": "ssbu_left_stick_grounded_movement_walking_ground_tap_jump_on_v0"
+    },
+    {
+      "registry_id": "walking_grounded_movement_platform_at_edge_left_stick",
+      "source_id": "ssbu_left_stick_grounded_movement_walking_platform_at_edge_v0"
+    },
+    {
+      "registry_id": "walking_grounded_movement_platform_tap_jump_off_left_stick",
+      "source_id": "ssbu_left_stick_grounded_movement_walking_platform_tap_jump_off_v0"
+    },
+    {
+      "registry_id": "walking_grounded_movement_platform_tap_jump_on_left_stick",
+      "source_id": "ssbu_left_stick_grounded_movement_walking_platform_tap_jump_on_v0"
+    }
+  ],
+  "promoted_source_keys_sha256": "5985f597976b672df08da59d66b9db59a860e3fb39f46d336b554778f810cbbd",
+  "promotion_status_counts": {
+    "currently_promoted_reference": 40
+  }
+}

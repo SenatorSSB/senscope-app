@@ -1,0 +1,61 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "composite": true,
+    "jsx": "react-jsx",
+    "lib": [
+      "ES2022",
+      "DOM",
+      "DOM.Iterable"
+    ],
+    "module": "ESNext",
+    "moduleResolution": "Bundler",
+    "noEmit": true,
+    "tsBuildInfoFile": "dist/.tsbuildinfo",
+    "types": [
+      "vite/client",
+      "vitest/globals"
+    ]
+  },
+  "include": [
+    "src/**/*.ts",
+    "src/**/*.tsx",
+    "src/builder/installation/observedAbi3Synthetic.json",
+    "vite.config.ts"
+  ],
+  "references": [
+    {
+      "path": "../../packages/domain"
+    },
+    {
+      "path": "../../packages/controller-targets"
+    },
+    {
+      "path": "../../packages/dataset"
+    },
+    {
+      "path": "../../packages/export-adapters"
+    },
+    {
+      "path": "../../packages/realization-solvers"
+    },
+    {
+      "path": "../../packages/solver"
+    },
+    {
+      "path": "../../packages/target-generators"
+    },
+    {
+      "path": "../../packages/modifier-assets"
+    },
+    {
+      "path": "../../packages/glyph-native"
+    },
+    {
+      "path": "../../packages/glyph-project"
+    },
+    {
+      "path": "../../packages/glyph-device"
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+/* Shared UI colors. Controller lighting and dataset colors have their own sources. */
+:root {
+  color-scheme: dark;
+  --canvas: #101316;
+  --rail: #15191c;
+  --surface: #1b2024;
+  --raised: #252b30;
+  --field: #12171a;
+  --edge: #384047;
+  --control-edge: #657079;
+  --ink: #edf1ed;
+  --secondary: #b6c1c2;
+  --muted: #9daaae;
+  --accent: #36f5db;
+  --accent-hover: #7bffea;
+  --on-accent: #062a26;
+  --selected: #173d39;
+  --focus: #9de1ff;
+  --rainbow-ring: #cbadff;
+  --info: #b1dbf5;
+  --info-bg: #1e303b;
+  --success: #97dfb6;
+  --success-bg: #1e362b;
+  --warning: #f0c283;
+  --warning-bg: #382e20;
+  --danger: #ffaea8;
+  --danger-bg: #3b2628;
+  --shadow: 0 12px 32px rgb(0 0 0 / 19%);
+  --mono: ui-monospace, SFMono-Regular, Consolas, monospace;
+  accent-color: var(--accent);
+}
+::selection { color: var(--on-accent); background: var(--accent); }
+:where(a) { color: var(--accent); }
+:where(input, select, textarea) { color: var(--ink); background-color: var(--field); }
+:where(input, textarea)::placeholder { color: var(--muted); opacity: 1; }
+:where(fieldset) { border: 1px solid var(--edge); border-radius: 8px; min-inline-size: 0; }
+:where(legend) { padding-inline: .35em; }
+:where(summary, select, button, input[type="checkbox"], input[type="radio"]) { cursor: pointer; }
+:where(summary)::marker { color: var(--muted); }
+:where(a, button, input, select, textarea, summary, [tabindex]):focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: 3px;
+}
+:where(button, select, input, textarea, a, summary) {
+  transition: border-color 120ms ease-out, box-shadow 120ms ease-out;
+}
+@media (prefers-reduced-motion: reduce) {
+  :where(button, select, input, textarea, a, summary) { transition: none; }
+}
+
+.receipt-recovery {
+  max-width: 46rem;
+  margin: clamp(16px, 5vw, 72px) auto;
+  padding: clamp(18px, 3vw, 40px);
+  border: 1px solid var(--edge);
+  border-radius: 12px;
+  color: var(--ink);
+  background: var(--surface);
+}
+.receipt-recovery h1 { font-size: clamp(26px, 4vw, 38px); line-height: 1.1; }
+.receipt-recovery label { display: grid; gap: .5rem; }
+.receipt-recovery :is(button,input) {
+  border: 1px solid var(--control-edge);
+  border-radius: 6px;
+  padding: .6rem;
+  font: inherit;
+}
+.receipt-recovery button { color: var(--on-accent); background: var(--accent); }
+@media (forced-colors: active) {
+  /* These small samples depict data. Adjacent labels still use system colors. */
+  .design-zone-swatch, .legend-marker, .controller-color-swatch, .controller-color-plane,
+  .controller-plate > button::before { forced-color-adjust: none; }
+  .design-zone-swatch, .legend-marker, .controller-color-swatch { border-color: CanvasText; }
+  :is(a,button)[aria-current], button[aria-pressed="true"], [role=tab][aria-selected="true"] {
+    outline: 2px solid Highlight;
+    outline-offset: -3px;
+  }
+  :is(a, button, input, select, summary, textarea, [tabindex]):focus-visible {
+    outline: 3px dashed Highlight;
+    outline-offset: 2px;
+  }
+}

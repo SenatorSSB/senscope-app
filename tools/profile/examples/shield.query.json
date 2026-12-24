@@ -1,0 +1,10 @@
+{
+  "stick": "left",
+  "goals": [
+    {"metric": "absX", "min": 0, "max": 83},
+    {"metric": "y", "min": -83, "max": 120},
+    {"map": "grounded_movements.standing.ground.tap_jump_off", "outcome": "Walk"},
+    {"map": "grounded_attacks.standing.neutral", "outcome": "F-Tilt"}
+  ],
+  "rank": {"metric": "absX", "order": "max"}
+}

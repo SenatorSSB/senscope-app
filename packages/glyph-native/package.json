@@ -1,0 +1,11 @@
+{
+  "name": "@senscope/glyph-native",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": { ".": { "types": "./dist/index.d.ts", "import": "./dist/index.js" } },
+  "scripts": { "test": "vitest run", "typecheck": "tsc --build" },
+  "devDependencies": { "vitest": "^3.1.4" }
+}
