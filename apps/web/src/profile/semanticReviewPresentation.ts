@@ -59,8 +59,8 @@ const movementNotStatefulNote =
   "Movement context review is source-backed output_id membership review only, not stateful/frame-specific movement logic.";
 const crawlMaxSpeedNote =
   "Crawl max speed is a source outcome label, not manual proof or speed verification.";
-const fusedAerialNote =
-  "Fast Fall / Don't Catch Ledge is a fused source outcome label for the shared Airborne #00FF00 threshold region.";
+const airborneInputNote =
+  "Platform fallthrough and ledge avoidance depend on holding down. Fast fall also requires a quick downward input while falling.";
 const runOffBoundaryNote =
   "Run Off First 4F stays within the Airborne source-backed map and does not model Dashing, Dash-to-run transition timing/history, generic stateful/frame-specific movement logic outside the named source context, ledge-grab behavior, or character-specific behavior. air_context: RUN_OFF_FIRST_4F is a source qualifier under Aerial movement, not a separate movement state.";
 const walkingBoundaryNote =
@@ -331,13 +331,13 @@ function buildMovementBoundaryNote(args: {
   airContext?: "RUN_OFF_FIRST_4F" | undefined;
 }): string {
   if (args.airContext === "RUN_OFF_FIRST_4F") {
-    return args.outcomeLabels.includes("Fast Fall / Don't Catch Ledge")
-      ? `${runOffBoundaryNote} ${fusedAerialNote}`
+    return args.outcomeLabels.includes("Platform fallthrough")
+      ? `${runOffBoundaryNote} ${airborneInputNote}`
       : runOffBoundaryNote;
   }
 
-  if (args.outcomeLabels.includes("Fast Fall / Don't Catch Ledge")) {
-    return fusedAerialNote;
+  if (args.outcomeLabels.includes("Platform fallthrough")) {
+    return airborneInputNote;
   }
 
   if (args.outcomeLabels.includes("Crawl max speed")) {

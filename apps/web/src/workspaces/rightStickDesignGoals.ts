@@ -1,4 +1,5 @@
 import type { DirectionKey, RawCoord } from "@senscope/domain";
+import { movementExclusions } from "./gameplayGoalOptions";
 import { tapJumpVariant } from "./designTapJump";
 import type { DesignChoice } from "./DesignTaxonomyPicker";
 import { preferredHorizontalSide } from "./designerGoals";
@@ -48,6 +49,14 @@ export function rightStickGoalChoices(maps: readonly RightStickDesignMap[]): Rig
     if (entry.kind === "PARAMETER_ELIGIBILITY") {
       const goals = entry.predicates.map(predicate => goal(predicate.predicate_id, predicate.label,
         outputId => entry.matching_predicates_by_output_id[outputId]?.includes(predicate.predicate_id) ?? false, predicate.expression));
+      for (const [key, condition, label, description] of movementExclusions) {
+        const predicate = entry.predicates.find(item => item.label === condition);
+        if (!predicate) continue;
+        goals.push(shortcut("exclude-" + key, label, outputId => {
+          const matched = entry.matching_predicates_by_output_id[outputId];
+          return !!matched && !matched.includes(predicate.predicate_id);
+        }, description));
+      }
       const jump = entry.predicates.find(predicate => predicate.label === "Aerial Jump" && predicate.raw_coordinate_count > 0);
       if (jump) goals.push(shortcut("exclude-jump", "No jump", outputId => {
         const matched = entry.matching_predicates_by_output_id[outputId];
@@ -61,6 +70,12 @@ export function rightStickGoalChoices(maps: readonly RightStickDesignMap[]): Rig
       goals.push(shortcut("either-side", "Side-B (either strength)", outputId => {
         const winner = entry.winner_by_output_id[outputId]?.label;
         return winner === "WEAK_SIDE_B" || winner === "STRONG_SIDE_B";
+      }));
+    }
+    if (entry.context.family === "STANDING_MOVEMENT" && entry.context.movement_surface === "PLATFORM") {
+      goals.push(shortcut("exclude-platform-drop", "No platform drop", outputId => {
+        const winner = entry.winner_by_output_id[outputId]?.label;
+        return winner !== undefined && winner !== "Platform drop";
       }));
     }
     if (entry.context.family === "STANDING_MOVEMENT" && entry.context.tap_jump === "ON" &&

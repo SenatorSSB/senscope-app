@@ -281,14 +281,15 @@ EXPECTED_PROMOTED_AERIAL_CANDIDATE_MAP_VARIANT_IDS = [
 EXPECTED_AERIAL_CANDIDATE_MAP_VARIANT_IDS = [
     *EXPECTED_PROMOTED_AERIAL_CANDIDATE_MAP_VARIANT_IDS,
 ]
-EXPECTED_AERIAL_FUSED_LABEL = "Fast Fall / Don't Catch Ledge"
+AIR_GOALS = ["Platform fallthrough", "Don't catch ledge", "Fast fall eligible"]
+DEEP_REGION = " + ".join(AIR_GOALS)
 EXPECTED_AERIAL_RUN_OFF_FIRST_4F_OUTPUT_LABEL_COUNTS = [
     {"label": "Aerial Jump", "output_id_count": 1274},
     {"label": "Coyote Jump", "output_id_count": 685},
     {"label": "Deadzone", "output_id_count": 441},
-    {"label": EXPECTED_AERIAL_FUSED_LABEL, "output_id_count": 499},
-    {"label": "Go Through Platform", "output_id_count": 1460},
     {"label": "No Action", "output_id_count": 5882},
+    {"label": "Platform fallthrough", "output_id_count": 499},
+    {"label": DEEP_REGION, "output_id_count": 1460},
 ]
 EXPECTED_WALKING_FUSED_LABEL = "Walk / Turnaround"
 EXPECTED_TEETER_FUSED_LABEL = "Walk / Walk - Teeter / Turnaround"
@@ -300,7 +301,7 @@ EXPECTED_NO_SMASH_VALIDATION_COUNTS = {
     "raw_override_count": 1,
 }
 EXPECTED_SEMANTIC_ARTIFACT_AUDIT_VERSION = "m0.semantic_artifact_audit.v1"
-EXPECTED_PROMOTED_MEMBERSHIP_COUNT = 230
+EXPECTED_PROMOTED_MEMBERSHIP_COUNT = 234
 EXPECTED_DASH_TO_RUN_CANDIDATE_COUNT = len(EXPECTED_DASH_TO_RUN_CANDIDATE_MAP_VARIANT_IDS)
 EXPECTED_CANDIDATE_COUNT = 40
 EXPECTED_PROMOTED_CANDIDATE_COUNT = 40
@@ -590,7 +591,7 @@ def test_compiler_emits_selected_semantic_artifacts(tmp_path: Path) -> None:
             "Dash",
             "Deadzone",
             "No Action",
-            "Platform Drop",
+            "Platform drop",
             EXPECTED_WALKING_FUSED_LABEL,
         ],
         [
@@ -608,7 +609,7 @@ def test_compiler_emits_selected_semantic_artifacts(tmp_path: Path) -> None:
             "Deadzone",
             "Full Hop",
             "No Action",
-            "Platform Drop",
+            "Platform drop",
             "Short Hop",
             EXPECTED_WALKING_FUSED_LABEL,
         ],
@@ -682,7 +683,7 @@ def test_compiler_emits_selected_semantic_artifacts(tmp_path: Path) -> None:
             "Deadzone",
             "Full Hop",
             "No Action",
-            "Platform Drop",
+            "Platform drop",
             "Short Hop",
             EXPECTED_WALKING_FUSED_LABEL,
         ],
@@ -934,17 +935,18 @@ def test_compiler_emits_selected_semantic_artifacts(tmp_path: Path) -> None:
         for lookup in dashing_edge_lookups
     ] == [
         [
+            {"label": "Buffered Coyote Jump", "output_id_count": 73},
             {"label": "Dash", "output_id_count": 588},
             {"label": "Deadzone", "output_id_count": 441},
-            {"label": "Full Hop", "output_id_count": 1159},
+            {"label": "Full Hop", "output_id_count": 1086},
             {"label": "No Action", "output_id_count": 7865},
             {"label": "Short Hop", "output_id_count": 188},
         ],
         [
-            {"label": "Buffered Coyote Jump", "output_id_count": 26},
+            {"label": "Buffered Coyote Jump", "output_id_count": 73},
             {"label": "Dash", "output_id_count": 1150},
             {"label": "Deadzone", "output_id_count": 441},
-            {"label": "Full Hop", "output_id_count": 1133},
+            {"label": "Full Hop", "output_id_count": 1086},
             {"label": "No Action", "output_id_count": 7303},
             {"label": "Short Hop", "output_id_count": 188},
         ],
@@ -1084,30 +1086,18 @@ def test_compiler_emits_selected_semantic_artifacts(tmp_path: Path) -> None:
     assert [lookup["map_variant_id"] for lookup in aerial_lookups] == (
         EXPECTED_AERIAL_CANDIDATE_MAP_VARIANT_IDS
     )
-    assert [sorted(set(lookup["outcomes_by_output_id"].values())) for lookup in aerial_lookups] == [
-        ["Deadzone", EXPECTED_AERIAL_FUSED_LABEL, "Go Through Platform", "No Action"],
-        [
-            "Aerial Jump",
-            "Deadzone",
-            EXPECTED_AERIAL_FUSED_LABEL,
-            "Go Through Platform",
-            "No Action",
-        ],
-        [
-            "Aerial Jump",
-            "Coyote Jump",
-            "Deadzone",
-            EXPECTED_AERIAL_FUSED_LABEL,
-            "Go Through Platform",
-            "No Action",
-        ],
-    ]
-    assert all(
-        EXPECTED_AERIAL_FUSED_LABEL in set(lookup["outcomes_by_output_id"].values())
-        and "Fast Fall" not in set(lookup["outcomes_by_output_id"].values())
-        and "Don't Catch Ledge" not in set(lookup["outcomes_by_output_id"].values())
-        for lookup in aerial_lookups
-    )
+    for lookup, jumps in zip(aerial_lookups, ([], ["Aerial Jump"], ["Aerial Jump", "Coyote Jump"]), strict=True):
+        assert set(lookup["outcomes_by_output_id"].values()) == {
+            *jumps, "Deadzone", "No Action", "Platform fallthrough", DEEP_REGION,
+        }
+        assert lookup["outcome_groups"] == {DEEP_REGION: AIR_GOALS}
+        for output in effective_outputs["effective_outputs"]:
+            region = lookup["outcomes_by_output_id"][output["output_id"]]
+            conditions = lookup["outcome_groups"].get(region, [region])
+            y = output["effective_y"]
+            assert ("Platform fallthrough" in conditions) == (y <= -68)
+            assert ("Don't catch ledge" in conditions) == (y <= -80)
+            assert ("Fast fall eligible" in conditions) == (y <= -80)
     assert all(
         len(lookup["outcomes_by_output_id"]) == 10_241
         and lookup["raw_overrides"] == [
@@ -1194,7 +1184,7 @@ def test_compiler_emits_selected_semantic_artifacts(tmp_path: Path) -> None:
             "Dash",
             "Deadzone",
             "No Action",
-            "Platform Drop",
+            "Platform drop",
             EXPECTED_WALKING_FUSED_LABEL,
         ],
         "walking_grounded_movement_ground_tap_jump_on_left_stick": [
@@ -1222,7 +1212,7 @@ def test_compiler_emits_selected_semantic_artifacts(tmp_path: Path) -> None:
             "Deadzone",
             "Full Hop",
             "No Action",
-            "Platform Drop",
+            "Platform drop",
             "Short Hop",
             EXPECTED_WALKING_FUSED_LABEL,
         ],
@@ -1233,7 +1223,7 @@ def test_compiler_emits_selected_semantic_artifacts(tmp_path: Path) -> None:
             "Deadzone",
             "Full Hop",
             "No Action",
-            "Platform Drop",
+            "Platform drop",
             "Short Hop",
             EXPECTED_WALKING_FUSED_LABEL,
         ],
@@ -1279,17 +1269,18 @@ def test_compiler_emits_selected_semantic_artifacts(tmp_path: Path) -> None:
     }
     assert dashing_edge_membership_summaries_by_registry_id == {
         "dashing_grounded_movement_dash_f15_at_edge_tap_jump_on_left_stick": [
+            {"source_outcome_label": "Buffered Coyote Jump", "output_id_count": 73},
             {"source_outcome_label": "Dash", "output_id_count": 588},
             {"source_outcome_label": "Deadzone", "output_id_count": 441},
-            {"source_outcome_label": "Full Hop", "output_id_count": 1159},
+            {"source_outcome_label": "Full Hop", "output_id_count": 1086},
             {"source_outcome_label": "No Action", "output_id_count": 7865},
             {"source_outcome_label": "Short Hop", "output_id_count": 188},
         ],
         "dashing_grounded_movement_dash_f16_onward_at_edge_tap_jump_on_left_stick": [
-            {"source_outcome_label": "Buffered Coyote Jump", "output_id_count": 26},
+            {"source_outcome_label": "Buffered Coyote Jump", "output_id_count": 73},
             {"source_outcome_label": "Dash", "output_id_count": 1150},
             {"source_outcome_label": "Deadzone", "output_id_count": 441},
-            {"source_outcome_label": "Full Hop", "output_id_count": 1133},
+            {"source_outcome_label": "Full Hop", "output_id_count": 1086},
             {"source_outcome_label": "No Action", "output_id_count": 7303},
             {"source_outcome_label": "Short Hop", "output_id_count": 188},
         ],
@@ -1307,9 +1298,10 @@ def test_compiler_emits_selected_semantic_artifacts(tmp_path: Path) -> None:
         {"source_outcome_label": "Aerial Jump", "output_id_count": 1274},
         {"source_outcome_label": "Coyote Jump", "output_id_count": 685},
         {"source_outcome_label": "Deadzone", "output_id_count": 441},
-        {"source_outcome_label": EXPECTED_AERIAL_FUSED_LABEL, "output_id_count": 499},
-        {"source_outcome_label": "Go Through Platform", "output_id_count": 1460},
+        {"source_outcome_label": "Don't catch ledge", "output_id_count": 1460},
+        {"source_outcome_label": "Fast fall eligible", "output_id_count": 1460},
         {"source_outcome_label": "No Action", "output_id_count": 5882},
+        {"source_outcome_label": "Platform fallthrough", "output_id_count": 1959},
     ]
     assert semantic_sources == _read_json(
         COMMITTED_COMPILED_DATASET_DIR / "semantic_sources.left_stick.json"
@@ -1405,10 +1397,11 @@ def test_aerial_run_off_first_4f_candidate_uses_only_approved_local_overrides() 
     assert "edge_context" not in definition.context
     assert "dash_context" not in definition.context
     assert definition.color_label_overrides == {
-        "#00FF00": EXPECTED_AERIAL_FUSED_LABEL,
+        "#00FF00": "Platform fallthrough",
+        "#009900": DEEP_REGION,
         "#FFFFFF": "No Action",
     }
-    assert semantic_artifacts.AERIAL_AIRBORNE_RUN_OFF_FIRST_4F_COLOR_LABEL_OVERRIDES == (
+    assert semantic_artifacts.AIRBORNE_COLOR_LABEL_OVERRIDES == (
         definition.color_label_overrides
     )
     assert not any(
@@ -1920,7 +1913,7 @@ def test_dashing_edge_candidates_are_promoted_with_approved_sources() -> None:
             "#000000": "Deadzone",
             "#000099": "Full Hop",
             "#FFFFFF": "No Action",
-            "#1E1E84": "Full Hop",
+            "#1E1E84": "Buffered Coyote Jump",
             "#5C0066": "Buffered Coyote Jump",
         }
         for definition in definitions
@@ -1993,7 +1986,7 @@ def test_dashing_edge_candidates_are_promoted_with_approved_sources() -> None:
         "#000000": "Deadzone",
         "#000099": "Full Hop",
         "#FFFFFF": "No Action",
-        "#1E1E84": "Full Hop",
+        "#1E1E84": "Buffered Coyote Jump",
         "#5C0066": "Buffered Coyote Jump",
     }
     assert [
@@ -2559,16 +2552,16 @@ def _assert_frame_one_special_artifacts(
 
 
 def _assert_preexisting_semantic_artifact_bytes(output_root: Path) -> None:
-    # Non-special baseline, including the standing side-attack angle correction.
+    # Non-special baseline, including the standing attack and movement corrections.
     expected = (
         ("map_variants", "map_variant_id", EXPECTED_SPECIAL_MAP_IDS,
          "44950fe110eb60504678ac728fbfd6d8ff16a0dfde45e04729232181b0d61422"),
         ("resolved_outcome_lookups", "map_variant_id", EXPECTED_SPECIAL_MAP_IDS,
-         "71adb2ed24d9bdb31f21ffd99e6375b06865f7adea33f2c3770767beb8f34555"),
+         "2acec4fcfe255e9c62e16056be339f69c4611cb290b873b19667ed0a8dd0b3cd"),
         ("semantic_sources", "registry_id", EXPECTED_SPECIAL_REGISTRY_IDS,
          "1d1d8423619034c79e61c405c35ceedc9a06ac70739ca19b040959f00c4d4f82"),
         ("semantic_memberships", "registry_id", EXPECTED_SPECIAL_REGISTRY_IDS,
-         "c437fd31a8708eda30837fa2703321fa8d7c5c47996d0d5458f4e15b6f0f9ac4"),
+         "0cc11f0873584a80e5c0164bac3dd789457b88f3e8d5af4160ee49dfe2b0c3b3"),
         ("semantic_source_candidates", "map_variant_id", EXPECTED_SPECIAL_MAP_IDS,
          "737b74f58e8d0ad855e27c0974390d56f1659b7669ddb30e00b1fa1bf56985ba"),
     )
@@ -3373,7 +3366,7 @@ def _assert_semantic_artifact_audit_invariants(
         "5985f597976b672df08da59d66b9db59a860e3fb39f46d336b554778f810cbbd"
     )
     assert semantic_artifact_audit["promoted_membership_ids_sha256"] == (
-        "c8fc3ca1c119866e1b916cb988b18d7726eaf899440fb355672d8fcb73c06587"
+        "0486ef9ec8d169ae76b92988f503d3c076ab1f4676fbefdb30bc3e6d4de25414"
     )
     assert semantic_artifact_audit["no_smash_baseline"] == {
         "registry_id": EXPECTED_NO_SMASH_REGISTRY_ID,

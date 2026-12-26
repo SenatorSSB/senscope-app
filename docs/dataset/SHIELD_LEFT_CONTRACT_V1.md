@@ -2,7 +2,7 @@
 
 [Accepted numerical source](../research/ultimate-20261214/pikachu-shield/boundaries/adoption.md)
 
-Use [shield.left.v1.json](../../data/compiled/ssbu-13.0.1-gc-shield/shield.left.v1.json) only for numerical questions about a single coordinate. Its SHA-256 is `f70325a2421ac3dbae322ce45f4280ba373bd7917e86834b77295fc2e3e55cb4`. The independent namespace preserves the existing 40 LEFT_STICK sources and 230 memberships. No change to a V0 registry, profile schema, app-local threshold or runtime loader is implied.
+Use [shield.left.v1.json](../../data/compiled/ssbu-13.0.1-gc-shield/shield.left.v1.json) only for numerical questions about a single coordinate. Its SHA-256 is `f70325a2421ac3dbae322ce45f4280ba373bd7917e86834b77295fc2e3e55cb4`. The independent namespace preserves the existing 40 LEFT_STICK sources and 234 memberships. No change to a V0 registry, profile schema, app-local threshold or runtime loader is implied.
 
 ## Domain and provenance
 

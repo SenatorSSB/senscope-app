@@ -25,9 +25,9 @@ export const movementRequirementSeeds = Object.freeze({
   standingPlatformTapJumpOffPlatformDropIn: {
     kind: "standing_grounded_movement_outcome_membership",
     requirement_id: "preset-standing-platform-tap-jump-off-platform-drop-in",
-    label: "Standing Platform / Tap Jump Off resolves to Platform Drop",
+    label: "Standing Platform / Tap Jump Off resolves to Platform drop",
     registry_id: "standing_grounded_movement_platform_tap_jump_off_left_stick",
-    source_outcome_label: "Platform Drop",
+    source_outcome_label: "Platform drop",
     operator: "IN"
   } as const satisfies StandingGroundedMovementOutcomeRequirement,
   standingGroundTapJumpOnShortHopIn: {
@@ -101,19 +101,19 @@ const movementCompoundPresets: readonly MovementCompoundPreset[] = Object.freeze
   },
   {
     presetId: "semantic-standing-platform-drop-compound",
-    label: "Platform (Tap Jump Off): Platform Drop",
+    label: "Platform (Tap Jump Off): Platform drop",
     shortLabel: "Platform Off Drop",
     description:
-      "Require Platform Drop in the Standing Platform / Tap Jump Off source context.",
+      "Require Platform drop in the Standing Platform / Tap Jump Off source context.",
     targetDirectionKey: 6,
-    summary: "Standing Platform / Tap Jump Off: IN Platform Drop.",
+    summary: "Standing Platform / Tap Jump Off: IN Platform drop.",
     intent:
-      "Find a coordinate that resolves to Platform Drop in the Standing Platform / Tap Jump Off source context.",
+      "Find a coordinate that resolves to Platform drop in the Standing Platform / Tap Jump Off source context.",
     detail:
       "Compound source-backed direct requirements over output_id memberships only; not stateful movement logic.",
     compoundRequirement: buildCompoundRequirement({
       requirementId: "compound-standing-platform-tap-jump-off-platform-drop",
-      label: "Standing Platform (Tap Jump Off): Platform Drop",
+      label: "Standing Platform (Tap Jump Off): Platform drop",
       description:
         "All child requirements use exact source-backed final resolved outcome memberships over output_id.",
       requirements: [movementRequirementSeeds.standingPlatformTapJumpOffPlatformDropIn]

@@ -158,7 +158,7 @@ describe("inspectAssignmentSemantics", () => {
       frameWindow: "F15",
       tapJump: "ON",
       mapVariantId: "grounded_movements.dashing.dash.f15.at_edge.tap_jump_on",
-      membershipCount: 5
+      membershipCount: 6
     });
     expect(
       inspection.movementOutcomes.find(
@@ -185,7 +185,7 @@ describe("inspectAssignmentSemantics", () => {
       sourceState: "Airborne",
       airContext: "RUN_OFF_FIRST_4F",
       mapVariantId: "aerial_movements.airborne.run_off_first_4f",
-      membershipCount: 6
+      membershipCount: 7
     });
   });
 
@@ -194,7 +194,7 @@ describe("inspectAssignmentSemantics", () => {
     const platformDropMembership = getStandingGroundedMovementOutcomeMembership(
       dataset,
       "standing_grounded_movement_platform_tap_jump_off_left_stick",
-      "Platform Drop"
+      "Platform drop"
     );
     const dashMembership = getStandingGroundedMovementOutcomeMembership(
       dataset,
@@ -259,18 +259,18 @@ describe("inspectAssignmentSemantics", () => {
     expect(sourceMatch?.matchedOutcomeLabels).toContain("Crawl");
   });
 
-  it("inspects promoted Walking memberships and keeps fused label", () => {
+  it("inspects promoted Walking memberships including all simultaneous conditions", () => {
     const dataset = loadIndexedDatasetBundle(readCommittedM0Bundle());
-    const fusedMembership = getMovementOutcomeMemberships(
+    const fallMembership = getMovementOutcomeMemberships(
       dataset,
       "walking_grounded_movement_ground_tap_jump_off_left_stick"
     ).find((membership) => membership.source_outcome_label === "Walk / Turnaround");
 
-    expect(fusedMembership?.output_ids[0]).toBeDefined();
+    expect(fallMembership?.output_ids[0]).toBeDefined();
     const inspection = inspectAssignmentSemantics({
       dataset,
       request: {
-        rawCoord: firstRawForOutput(dataset, fusedMembership!.output_ids[0]!)
+        rawCoord: firstRawForOutput(dataset, fallMembership!.output_ids[0]!)
       }
     });
     const sourceMatch = inspection.movementOutcomes.find(
@@ -377,21 +377,21 @@ describe("inspectAssignmentSemantics", () => {
     expect(sourceMatch?.matchedOutcomeLabels).toContain("Dash to Run");
   });
 
-  it("inspects promoted airborne movement memberships and keeps fused label", () => {
+  it("inspects promoted airborne movement memberships including all simultaneous conditions", () => {
     const dataset = loadIndexedDatasetBundle(readCommittedM0Bundle());
-    const fusedMembership = getMovementOutcomeMemberships(
+    const fallMembership = getMovementOutcomeMemberships(
       dataset,
       "aerial_movement_general_tap_jump_on_left_stick"
     ).find(
       (membership) =>
-        membership.source_outcome_label === "Fast Fall / Don't Catch Ledge"
+        membership.source_outcome_label === "Fast fall eligible"
     );
 
-    expect(fusedMembership?.output_ids[0]).toBeDefined();
+    expect(fallMembership?.output_ids[0]).toBeDefined();
     const inspection = inspectAssignmentSemantics({
       dataset,
       request: {
-        rawCoord: firstRawForOutput(dataset, fusedMembership!.output_ids[0]!)
+        rawCoord: firstRawForOutput(dataset, fallMembership!.output_ids[0]!)
       }
     });
     const sourceMatch = inspection.movementOutcomes.find(
@@ -400,11 +400,9 @@ describe("inspectAssignmentSemantics", () => {
     );
 
     expect(sourceMatch?.sourceState).toBe("Airborne");
-    expect(sourceMatch?.matchedOutcomeLabels).toContain(
-      "Fast Fall / Don't Catch Ledge"
-    );
-    expect(sourceMatch?.matchedOutcomeLabels).not.toContain("Fast Fall");
-    expect(sourceMatch?.matchedOutcomeLabels).not.toContain("Don't Catch Ledge");
+    expect(sourceMatch?.matchedOutcomeLabels).toEqual([
+      "Don't catch ledge", "Fast fall eligible", "Platform fallthrough"
+    ]);
   });
 
   it("returns diagnostics when raw coordinate cannot be resolved", () => {

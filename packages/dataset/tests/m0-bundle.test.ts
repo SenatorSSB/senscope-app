@@ -248,7 +248,7 @@ describe("committed M0 dataset bundle", () => {
     expect(dataset.resolvedOutcomeLookups).toHaveLength(40);
     expect(dataset.semanticFixtureResults).toHaveLength(37);
     expect(dataset.semanticSources).toHaveLength(40);
-    expect(dataset.semanticMemberships).toHaveLength(230);
+    expect(dataset.semanticMemberships).toHaveLength(234);
     expect(dataset.semanticSourceCandidates).toHaveLength(40);
     expect(dataset.workbookMagnitudeVerification).toMatchObject({
       mismatch_count: 0,
@@ -550,7 +550,7 @@ describe("committed M0 dataset bundle", () => {
       "Deadzone",
       "Full Hop",
       "No Action",
-      "Platform Drop",
+      "Platform drop",
       "Short Hop",
       "Walk / Turnaround"
     ]);
@@ -579,7 +579,7 @@ describe("committed M0 dataset bundle", () => {
       "Deadzone",
       "Full Hop",
       "No Action",
-      "Platform Drop",
+      "Platform drop",
       "Short Hop",
       "Walk / Turnaround"
     ]);
@@ -633,7 +633,7 @@ describe("committed M0 dataset bundle", () => {
         "grounded_attacks_standing_forward_left_stick",
         ...specialRegistryIds
       ],
-      expectedMembershipCount: 230,
+      expectedMembershipCount: 234,
       expectedMembershipCountByRegistryId: {
         standing_grounded_movement_ground_tap_jump_off_left_stick: 5,
         standing_grounded_movement_ground_tap_jump_on_left_stick: 7,
@@ -656,13 +656,13 @@ describe("committed M0 dataset bundle", () => {
         dashing_grounded_movement_dash_f15_tap_jump_off_left_stick: 3,
         dashing_grounded_movement_dash_f16_onward_tap_jump_off_left_stick: 3,
         dashing_grounded_movement_dash_f15_tap_jump_on_left_stick: 5,
-        dashing_grounded_movement_dash_f15_at_edge_tap_jump_on_left_stick: 5,
+        dashing_grounded_movement_dash_f15_at_edge_tap_jump_on_left_stick: 6,
         dashing_grounded_movement_dash_f16_onward_tap_jump_on_left_stick: 5,
         dashing_grounded_movement_dash_f16_onward_at_edge_tap_jump_on_left_stick: 6,
         ...dashToRunMembershipCountByRegistryId,
-        aerial_movement_general_tap_jump_off_left_stick: 4,
-        aerial_movement_general_tap_jump_on_left_stick: 5,
-        aerial_movement_airborne_run_off_first_4f_left_stick: 6,
+        aerial_movement_general_tap_jump_off_left_stick: 5,
+        aerial_movement_general_tap_jump_on_left_stick: 6,
+        aerial_movement_airborne_run_off_first_4f_left_stick: 7,
         grounded_attacks_standing_forward_left_stick: 13,
         ...Object.fromEntries(specialRegistryIds.map((id) => [id, 5]))
       },
@@ -1024,7 +1024,7 @@ function assertSemanticCandidateInventoryInvariants(dataset: IndexedDataset): vo
 
   expect(candidates).toHaveLength(40);
   expect(dataset.semanticSources).toHaveLength(40);
-  expect(dataset.semanticMemberships).toHaveLength(230);
+  expect(dataset.semanticMemberships).toHaveLength(234);
   expect(promotedCandidates).toHaveLength(40);
   expect(unpromotedCandidates).toHaveLength(0);
 
@@ -1167,7 +1167,7 @@ function assertSemanticCandidateInventoryInvariants(dataset: IndexedDataset): vo
     dataset.semanticMemberships.filter((membership) =>
       membership.membership_id.includes("run_off_first_4f")
     )
-  ).toHaveLength(6);
+  ).toHaveLength(7);
   expect(dataset.getMapVariant(aerialRunOffFirst4fCandidateMapVariantId)).toMatchObject({
     context: {
       air_context: "RUN_OFF_FIRST_4F",

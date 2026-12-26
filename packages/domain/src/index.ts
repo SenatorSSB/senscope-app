@@ -398,6 +398,8 @@ export const resolvedOutcomeLookupSchema = z.object({
   input_source: z.literal("LEFT_STICK"),
   strategy: outcomeResolutionStrategySchema,
   outcomes_by_output_id: z.record(outputIdSchema, z.string().min(1)),
+  // A single map color can satisfy multiple independently searchable conditions.
+  outcome_groups: z.record(z.string().min(1), z.array(z.string().min(1)).min(2)).optional(),
   raw_overrides: z.array(rawOutcomeOverrideSchema).optional()
 });
 export type ResolvedOutcomeLookup = z.infer<

@@ -27,6 +27,7 @@ export type SingleSlotSolverDataset = Pick<
   | "getScalarMetric"
   | "getMapVariant"
   | "getResolvedOutcome"
+  | "getOutcomeGroup"
 >;
 
 export class SingleSlotSolverError extends Error {
@@ -266,11 +267,11 @@ function evaluateHardConstraint(
               constraint.map_variant_id,
               context.rawCoord
             );
-      const satisfied =
-        constraint.operator === "EQUALS"
-          ? actualOutcome === constraint.outcome_label
-          : actualOutcome !== undefined &&
-            actualOutcome !== constraint.outcome_label;
+      const group = actualOutcome === undefined
+        ? undefined : dataset.getOutcomeGroup(constraint.map_variant_id, actualOutcome);
+      const matches = group?.includes(constraint.outcome_label) ?? actualOutcome === constraint.outcome_label;
+      const satisfied = actualOutcome !== undefined &&
+        (constraint.operator === "EQUALS" ? matches : !matches);
 
       return {
         constraint_id: constraint.constraint_id,

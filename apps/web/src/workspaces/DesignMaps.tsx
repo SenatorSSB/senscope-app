@@ -602,6 +602,8 @@ export function DesignMaps({
               ))}
               {effectiveColors?.hasMixed && <ZoneColor color={mixedOutputColor}>Depends on raw offset</ZoneColor>}
               </ul>
+              {selectedSource?.map_variant_id.startsWith("aerial_movements.") &&
+                <p className="design-caption">Hold down to pass through a platform or avoid the ledge. Fast fall requires a downward flick while falling.</p>}
             </section>
           )}
           {goalZones && (

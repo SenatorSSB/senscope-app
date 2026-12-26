@@ -193,7 +193,8 @@ describe("D-095 compiler approval oracles", () => {
             const metrics = actual(selected);
             const replay = replayLabels.size === 0 ? metrics : actual(outputIds.filter((id) =>
               (replayLabels.get(id) ?? p.winner_by_output_id[id]?.label) === partition.label));
-            expect(replay, `${p.projection_id} ${partition.label}`).toEqual(expected[key]);
+            // Keep the original workbook spelling in the historical oracle.
+            expect(replay, `${p.projection_id} ${partition.label}`).toEqual(expected[key === "Platform drop" ? "Platform Drop" : key]);
             expect(selected.every((id) => p.winner_by_output_id[id]?.prediction_partition_id === partition.prediction_partition_id)).toBe(true);
             expect(partition).toMatchObject({
               output_id_count: metrics.output_ids,
@@ -204,7 +205,14 @@ describe("D-095 compiler approval oracles", () => {
           }
         } else {
           expect(p.context.family).toBe("GENERAL_AIRBORNE_MOVEMENT");
-          const expectedIds = ["deadzone", "fast_fall_or_ledge_catch_cancel_y_at_most_neg_80", "through_platform_y_at_most_neg_83"];
+          const thresholds: Record<string, (x: number, y: number) => boolean> = {
+            deadzone: (x, y) => Math.max(Math.abs(x), Math.abs(y)) < 24,
+            platform_fallthrough_y_at_most_neg_68: (_, y) => y <= -68,
+            ledge_catch_cancel_y_at_most_neg_80: (_, y) => y <= -80,
+            fast_fall_eligible_y_at_most_neg_80: (_, y) => y <= -80
+          };
+          const expectedIds = Object.keys(thresholds);
+          thresholds.aerial_jump_y_at_least_84 = (_, y) => y >= 84;
           if (p.context.family === "GENERAL_AIRBORNE_MOVEMENT" && p.context.tap_jump === "ON") expectedIds.unshift("aerial_jump_y_at_least_84");
           expect(p.predicates.map((predicate) => predicate.predicate_id)).toEqual(expectedIds);
           expect(Object.keys(p.matching_predicates_by_output_id)).toEqual(outputIds);
@@ -215,7 +223,17 @@ describe("D-095 compiler approval oracles", () => {
           }
           for (const predicate of p.predicates) {
             const metrics = actual(outputIds.filter((id) => p.matching_predicates_by_output_id[id]?.includes(predicate.predicate_id)));
-            expect(metrics).toEqual(oracle.airborne_movement_parameter_eligibility[setting][predicate.predicate_id]);
+            const eligible = thresholds[predicate.predicate_id]!;
+            const expected = outputIds.filter((_, i) => {
+              const [x, y] = table.effective_pairs[i]!;
+              return eligible(x, y);
+            });
+            expect(metrics).toEqual(actual(expected));
+            // Recheck the historical jump, center and shared -80 eligibility sets.
+            const archived = oracle.airborne_movement_parameter_eligibility[setting];
+            const prior = predicate.predicate_id.endsWith("neg_80")
+              ? "fast_fall_or_ledge_catch_cancel_y_at_most_neg_80" : predicate.predicate_id;
+            if (prior !== "platform_fallthrough_y_at_most_neg_68") expect(metrics).toEqual(archived[prior]);
             expect(predicate).toMatchObject({
               output_id_count: metrics.output_ids,
               raw_coordinate_count: metrics.raw,
@@ -232,7 +250,7 @@ describe("D-095 compiler approval oracles", () => {
     }
     expect(ids.size).toBe(36);
     expect(partitions).toBe(143);
-    expect(predicates).toBe(21);
+    expect(predicates).toBe(27);
   }, 30000);
 
   it("preserves the published Standing left-stick outcomes and all symbolic B-special priorities", () => {

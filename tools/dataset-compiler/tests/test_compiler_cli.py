@@ -122,7 +122,7 @@ def test_semantic_audit_check_cli_passes_on_compiled_output(tmp_path: Path) -> N
     assert output["status"] == "passed"
     assert output["candidate_count"] == 40
     assert output["promoted_semantic_source_count"] == 40
-    assert output["promoted_semantic_membership_count"] == 230
+    assert output["promoted_semantic_membership_count"] == 234
     assert output["invariant_count"] > 0
 
 

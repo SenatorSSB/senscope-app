@@ -166,7 +166,11 @@ export type IndexedDataset = LoadedDataset & {
   getMapVariants(): readonly MapVariant[];
   getMapVariant(mapVariantId: string): MapVariant | undefined;
   getResolvedOutcome(mapVariantId: string, rawCoord: RawCoordLookup): string | undefined;
+  /** Region labels for coloring the map. */
   getOutcomeLabels(mapVariantId: string): readonly string[];
+  /** Conditions available to searches, including each member of overlapping regions. */
+  getGoalLabels(mapVariantId: string): readonly string[];
+  getOutcomeGroup(mapVariantId: string, region: string): readonly string[] | undefined;
   getOutcomeColor(mapVariantId: string, outcomeLabel: string): string | undefined;
   getSemanticSourceByRegistryId(registryId: string): CompiledSemanticSource | undefined;
   getSemanticSourceBySourceId(sourceId: string): CompiledSemanticSource | undefined;
@@ -473,6 +477,16 @@ export function indexLoadedDataset(loadedDataset: LoadedDataset): IndexedDataset
         ])
       ).sort((left, right) => left.localeCompare(right));
     },
+    getOutcomeGroup(mapVariantId, region) {
+      const groups = indexes.resolvedOutcomeLookupByMapVariantId.get(mapVariantId)?.outcome_groups;
+      return groups && Object.hasOwn(groups, region) ? groups[region] : undefined;
+    },
+    getGoalLabels(mapVariantId) {
+      const regions = this.getOutcomeLabels(mapVariantId);
+      if (!indexes.resolvedOutcomeLookupByMapVariantId.get(mapVariantId)?.outcome_groups) return regions;
+      const labels = regions.flatMap(region => this.getOutcomeGroup(mapVariantId, region) ?? [region]);
+      return [...new Set(labels)].sort((a, b) => a.localeCompare(b));
+    },
     getOutcomeColor(
       mapVariantId: string,
       outcomeLabel: string
@@ -712,6 +726,16 @@ function buildDatasetIndexes(loadedDataset: LoadedDataset): DatasetIndexes {
       `resolved_outcome_lookups map_variant_id must be unique: ${lookup.map_variant_id}`
     );
 
+    if (lookup.outcome_groups) {
+      const regions = new Set(Object.values(lookup.outcomes_by_output_id));
+      for (const [region, conditions] of Object.entries(lookup.outcome_groups)) {
+        assertDatasetInvariant(
+          regions.has(region) && new Set(conditions).size === conditions.length &&
+            conditions.every(label => !Object.hasOwn(lookup.outcome_groups!, label)),
+          `Invalid or nested outcome group: ${lookup.map_variant_id}/${region}`
+        );
+      }
+    }
     for (const outputId of Object.keys(lookup.outcomes_by_output_id)) {
       assertKnownOutputId(effectiveOutputById, "resolved_outcome_lookups", outputId);
     }
@@ -1012,7 +1036,8 @@ function buildLegendColorByFamilySheetLabel(
       labels = new Map<string, string>();
       result.set(key, labels);
     }
-    labels.set(normalizeLegendLabel(entry.label), entry.color_rgb);
+    const label = normalizeLegendLabel(entry.label);
+    labels.set(label === "Platform Drop" ? "Platform drop" : label, entry.color_rgb);
   }
   return result;
 }

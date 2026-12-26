@@ -585,7 +585,7 @@ def test_dashing_edge_clean_png_palettes_match_approved_candidate_scope() -> Non
         "#000000": "Deadzone",
         "#000099": "Full Hop",
         "#FFFFFF": "No Action",
-        "#1E1E84": "Full Hop",
+        "#1E1E84": "Buffered Coyote Jump",
         "#5C0066": "Buffered Coyote Jump",
     }
     assert [

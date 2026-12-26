@@ -66,11 +66,23 @@ Read the zone name under **Assigned**, **Preview** or **Hover**. The **Roll** go
 
 > The priority tip assumes both actions are available. The map only checks the position you selected. It cannot tell which action happens first or guarantee avoidance during movement to that position.
 
+## Fall through a platform and still grab the ledge
+
+**Platform fallthrough** is for passing through a platform as you fall onto it. **Platform drop** starts with your fighter standing on the platform.
+
+1. In **Design**, choose a left-stick direction. Under **Aerial movement → Airborne → General**, select **Platform fallthrough**.
+2. Select **Add goal**. In the same menu, choose **Allow ledge grab**. Select **Find coordinates**. With all positions available, **2,402** match. Try X **0** and Y **−45**.
+3. To keep the same input from dropping you through a platform while standing, choose **Grounded movement → Standing → Platform → No platform drop** as a goal.
+
+A deeper input such as **[0, −50]** also matches **Don't catch ledge** and **Fast fall eligible**. Holding down keeps you from grabbing the ledge. To fast-fall, flick down while falling. **Avoid fast fall** keeps the position outside that range even if you flick.
+
+The **Platform fallthrough** boundary is inferred from the GameCube maps. Check your chosen input in Training Mode.
+
 ## Avoid a dash or a jump
 
 - For **No dash**, start at **Grounded movement → Standing**, choose the surface, then select **No dash**. This excludes the Dash result. You can still get a crouch or another result. Choose **Walk** if you specifically need to walk.
 - For **No jump**, check **Tap Jump** beside the directions and choose a movement situation. Select **Dashing** and the dash stage or **Running** for movement already underway. Check the excluded jump types under the selected goal. Add another goal to check the same position in a second situation.
-- For **No coyote jump**, choose an edge situation that has a buffered coyote jump, or **Aerial movement → Airborne → 3 - Run Off First 4F**. This excludes only the coyote jump. Other jumps remain possible. A held direction during shield has no Tap Jump prediction here.
+- For **No coyote jump**, choose an edge situation that has a buffered coyote jump, or **Aerial movement → Airborne → 3 - Run Off First 4F**. The **F15 · Edge** and **F16 Onward · Edge** dash maps include a buffered coyote jump below the normal tap-jump range. **No coyote jump** excludes only the coyote jump. Other jumps remain possible. A held direction during shield has no Tap Jump prediction here.
 
 Right-stick goals use the selected setting’s projections. Airborne **No jump** excludes the Aerial Jump threshold. A goal can be absent if the setting can never reach the excluded result.
 

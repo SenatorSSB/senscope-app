@@ -1295,7 +1295,7 @@ function ProSolverControls({
     semanticMapVariants[0]?.map_variant_id ||
     "";
   const semanticOutcomeLabels =
-    selectedSemanticMap.length === 0 ? [] : dataset.getOutcomeLabels(selectedSemanticMap);
+    selectedSemanticMap.length === 0 ? [] : dataset.getGoalLabels(selectedSemanticMap);
   const selectedSemanticOutcome =
     state.hardConstraints.resolvedOutcome.outcomeLabel ||
     semanticOutcomeLabels[0] ||
@@ -1680,7 +1680,7 @@ function ProSolverControls({
                 onChange={(event) => {
                   const nextMapVariantId = event.target.value;
                   const nextOutcome =
-                    dataset.getOutcomeLabels(nextMapVariantId)[0] ?? "";
+                    dataset.getGoalLabels(nextMapVariantId)[0] ?? "";
                   updateResolvedOutcome({
                     mapVariantId: nextMapVariantId,
                     outcomeLabel: nextOutcome

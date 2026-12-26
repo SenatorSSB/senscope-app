@@ -20,7 +20,7 @@ describe("buildDatasetProvenanceViewModel", () => {
     });
     expect(viewModel.semanticBaseline.promotedMembershipCount).toEqual({
       availability: "available",
-      count: 230
+      count: 234
     });
     expect(viewModel.semanticBaseline.noSmashOutputIdCount).toEqual({
       availability: "available",
@@ -29,7 +29,7 @@ describe("buildDatasetProvenanceViewModel", () => {
 
     expect(viewModel.auditBaseline.availability).toBe("available");
     expect(viewModel.auditBaseline.promotedSourceCount).toBe(40);
-    expect(viewModel.auditBaseline.promotedMembershipCount).toBe(230);
+    expect(viewModel.auditBaseline.promotedMembershipCount).toBe(234);
     expect(viewModel.auditBaseline.noSmashOutputIdCount).toBe(3538);
     expect(viewModel.auditBaseline.candidatePromotionStatusCounts).toEqual({
       currently_promoted_reference: 40

@@ -340,7 +340,7 @@ describe("SingleSlotSolverPanel", () => {
     ).toBeTruthy();
     expect(
       within(sourceBackedSection).getByRole("button", {
-        name: /Aerial \/ General \(Tap Jump Off\): Fast Fall \/ Don't Catch Ledge/
+        name: /Aerial \/ General \(Tap Jump Off\): Fast fall eligible/
       })
     ).toBeTruthy();
     expect(
@@ -405,7 +405,7 @@ describe("SingleSlotSolverPanel", () => {
     ).toBeTruthy();
     expect(
       within(sourceBackedSection).getByRole("button", {
-        name: /Walking \/ Platform - At The Edge: Platform Drop/
+        name: /Walking \/ Platform - At The Edge: Platform drop/
       })
     ).toBeTruthy();
     expect(
@@ -614,7 +614,7 @@ describe("SingleSlotSolverPanel", () => {
     ).toBeTruthy();
     expect(
       within(sourceBackedSection).getByRole("button", {
-        name: /Aerial \/ General \(Tap Jump Off\): Fast Fall \/ Don't Catch Ledge/
+        name: /Aerial \/ General \(Tap Jump Off\): Fast fall eligible/
       })
     ).toBeTruthy();
     expect(
@@ -624,7 +624,7 @@ describe("SingleSlotSolverPanel", () => {
     ).toBeTruthy();
     expect(
       within(sourceBackedSection).getByRole("button", {
-        name: /Aerial \/ General: Go Through Platform/
+        name: /Aerial \/ General: Platform fallthrough/
       })
     ).toBeTruthy();
     expect(
@@ -695,7 +695,7 @@ describe("SingleSlotSolverPanel", () => {
     ).toBeTruthy();
     expect(
       within(sourceBackedSection).getByRole("button", {
-        name: /Walking \/ Platform: Platform Drop/
+        name: /Walking \/ Platform: Platform drop/
       })
     ).toBeTruthy();
     expect(
@@ -705,7 +705,7 @@ describe("SingleSlotSolverPanel", () => {
     ).toBeTruthy();
     expect(
       within(sourceBackedSection).getByRole("button", {
-        name: /Walking \/ Platform - At The Edge: Platform Drop/
+        name: /Walking \/ Platform - At The Edge: Platform drop/
       })
     ).toBeTruthy();
     expect(
@@ -1232,7 +1232,7 @@ describe("SingleSlotSolverPanel", () => {
     );
     fireEvent.click(
       within(sourceBackedSection).getByRole("button", {
-        name: /Aerial \/ General: Fast Fall \/ Don't Catch Ledge/
+        name: /Aerial \/ General: Fast fall eligible/
       })
     );
 
@@ -1246,7 +1246,7 @@ describe("SingleSlotSolverPanel", () => {
     expect(within(summary).getByText("None configured")).toBeTruthy();
     expect(within(summary).getByText("Aerial movement")).toBeTruthy();
     expect(within(summary).getByText("Aerial Movements / General / LEFT_STICK")).toBeTruthy();
-    expect(within(summary).getByText("Fast Fall / Don't Catch Ledge")).toBeTruthy();
+    expect(within(summary).getByText("Fast fall eligible")).toBeTruthy();
     expect(within(summary).getByText("2 - Down")).toBeTruthy();
   });
 
@@ -1360,7 +1360,7 @@ describe("SingleSlotSolverPanel", () => {
     expect(within(sourceBackedSection).getByText(/source_id /)).toBeTruthy();
   });
 
-  it("keeps fused aerial source-outcome details in disclosure content only", () => {
+  it("keeps overlapping aerial source-outcome details in disclosure content only", () => {
     renderSolverPanel({
       workflowMode: "simplified",
       dataset: createCommittedSemanticIndexedDataset()
@@ -1372,7 +1372,7 @@ describe("SingleSlotSolverPanel", () => {
     );
     fireEvent.click(
       within(sourceBackedSection).getByRole("button", {
-        name: /Aerial \/ General: Fast Fall \/ Don't Catch Ledge/
+        name: /Aerial \/ General: Fast fall eligible/
       })
     );
 
@@ -1386,7 +1386,7 @@ describe("SingleSlotSolverPanel", () => {
 
     expect(
       within(details!).getByText(
-        "Fast Fall / Don't Catch Ledge is a fused source outcome label for the shared Airborne #00FF00 threshold region."
+        "Platform fallthrough and ledge avoidance depend on holding down. Fast fall also requires a quick downward input while falling."
       )
     ).toBeTruthy();
     expect(
@@ -1467,7 +1467,7 @@ describe("SingleSlotSolverPanel", () => {
     expect(disclosureMatch?.[1]).toBe(disclosureMatch?.[2]);
   });
 
-  it("shows source-backed result explanation for aerial fused-label targets", () => {
+  it("shows source-backed result explanation for overlapping airborne targets", () => {
     renderSolverPanel({
       workflowMode: "simplified",
       dataset: createCommittedSemanticIndexedDataset()
@@ -1479,7 +1479,7 @@ describe("SingleSlotSolverPanel", () => {
     );
     fireEvent.click(
       within(sourceBackedSection).getByRole("button", {
-        name: /Aerial \/ General: Fast Fall \/ Don't Catch Ledge/
+        name: /Aerial \/ General: Fast fall eligible/
       })
     );
     fireEvent.click(screen.getByRole("button", { name: "Run selected target" }));
@@ -1496,7 +1496,7 @@ describe("SingleSlotSolverPanel", () => {
     expect(within(sourceBackedExplanation).getByText(/Aerial movement/)).toBeTruthy();
     expect(
       within(sourceBackedExplanation).getByText(
-        /Required source outcome label\(s\): Fast Fall \/ Don't Catch Ledge/
+        /Required source outcome label\(s\): Fast fall eligible/
       )
     ).toBeTruthy();
     expect(
@@ -1528,7 +1528,7 @@ describe("SingleSlotSolverPanel", () => {
       within(overlapSummary).getByText("Equivalent raw coordinates for this output_id")
     ).toBeTruthy();
     expect(overlapSummary.textContent).toContain(
-      "Airborne / 2 - General: Fast Fall / Don't Catch Ledge"
+      "Airborne / 2 - General: Don't catch ledge, Fast fall eligible, Platform fallthrough"
     );
     expect(overlapSummary.textContent).toContain(
       "No-smash overlap stays scoped to Grounded Attacks / Standing / 5 - Neutral / LEFT_STICK only. It is not no-strong-input."

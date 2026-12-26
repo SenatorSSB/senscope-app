@@ -53,11 +53,13 @@ describe("target requirement presets", () => {
       "target-crouching-general-tap-jump-on-full-hop",
       "target-crouching-general-tap-jump-on-crawl",
       "target-crouching-general-tap-jump-on-crawl-max-speed",
-      "target-aerial-general-tap-jump-off-fast-fall-dont-catch-ledge",
-      "target-aerial-general-tap-jump-off-go-through-platform",
+      "target-aerial-general-tap-jump-off-fast-fall-eligible",
+      "target-aerial-general-tap-jump-off-dont-catch-ledge",
+      "target-aerial-general-tap-jump-off-platform-fallthrough",
       "target-aerial-general-tap-jump-on-aerial-jump",
-      "target-aerial-general-tap-jump-on-fast-fall-dont-catch-ledge",
-      "target-aerial-general-tap-jump-on-go-through-platform",
+      "target-aerial-general-tap-jump-on-fast-fall-eligible",
+      "target-aerial-general-tap-jump-on-dont-catch-ledge",
+      "target-aerial-general-tap-jump-on-platform-fallthrough",
       "target-strong-right",
       "target-strong-left",
       "target-strong-up",
@@ -173,12 +175,12 @@ describe("target requirement presets", () => {
     );
   });
 
-  it("exposes approved aerial movement source-backed targets with fused label wording", () => {
+  it("exposes approved aerial movement targets with the fast-fall timing note", () => {
     const dataset = createCommittedSemanticIndexedDataset();
     const preset = buildTargetRequirementPresetViewModels({ dataset }).find(
       (candidate) =>
         candidate.id ===
-        "target-aerial-general-tap-jump-on-fast-fall-dont-catch-ledge"
+        "target-aerial-general-tap-jump-on-fast-fall-eligible"
     );
 
     expect(preset).toBeDefined();
@@ -190,7 +192,7 @@ describe("target requirement presets", () => {
     expect(preset?.queryPreview.hard_constraints).toEqual([
       expect.objectContaining({
         map_variant_id: "aerial_movements.general.tap_jump_on",
-        outcome_label: "Fast Fall / Don't Catch Ledge",
+        outcome_label: "Fast fall eligible",
         operator: "EQUALS"
       })
     ]);
@@ -205,7 +207,7 @@ describe("target requirement presets", () => {
       "Run Off First 4F is part of the Airborne source qualifier, not a separate movement state family."
     );
     expect(preset?.boundaryNotes.join(" ")).toContain(
-      "Fast Fall / Don't Catch Ledge is a fused source outcome label for the shared Airborne #00FF00 threshold region."
+      "Platform fallthrough and ledge avoidance depend on holding down. Fast fall also requires a quick downward input while falling."
     );
   });
 
@@ -391,6 +393,7 @@ describe("target requirement presets", () => {
       `${runningEdgeCandidateMapVariantId}::Short Hop`
     ]);
     expect(dashingDashInclusionPairs).toEqual([
+      "grounded_movements.dashing.dash.f15.at_edge.tap_jump_on::Buffered Coyote Jump",
       "grounded_movements.dashing.dash.f15.at_edge.tap_jump_on::Dash",
       "grounded_movements.dashing.dash.f15.at_edge.tap_jump_on::Deadzone",
       "grounded_movements.dashing.dash.f15.at_edge.tap_jump_on::Full Hop",
@@ -434,9 +437,10 @@ describe("target requirement presets", () => {
       `${aerialRunOffFirst4fCandidateMapVariantId}::Aerial Jump`,
       `${aerialRunOffFirst4fCandidateMapVariantId}::Coyote Jump`,
       `${aerialRunOffFirst4fCandidateMapVariantId}::Deadzone`,
-      `${aerialRunOffFirst4fCandidateMapVariantId}::Fast Fall / Don't Catch Ledge`,
-      `${aerialRunOffFirst4fCandidateMapVariantId}::Go Through Platform`,
-      `${aerialRunOffFirst4fCandidateMapVariantId}::No Action`
+      `${aerialRunOffFirst4fCandidateMapVariantId}::Don't catch ledge`,
+      `${aerialRunOffFirst4fCandidateMapVariantId}::Fast fall eligible`,
+      `${aerialRunOffFirst4fCandidateMapVariantId}::No Action`,
+      `${aerialRunOffFirst4fCandidateMapVariantId}::Platform fallthrough`
     ]);
     expect(new Set(derivedInclusionPairs).size).toBe(derivedInclusionPairs.length);
   });
@@ -489,11 +493,11 @@ describe("target requirement presets", () => {
     expect(labelsByFamily.get("walking")).toEqual(
       expect.arrayContaining([
         "Walking / Ground (Tap Jump Off): Walk / Turnaround",
-        "Walking / Platform (Tap Jump Off): Platform Drop",
+        "Walking / Platform (Tap Jump Off): Platform drop",
         "Walking / Ground: Short Hop",
-        "Walking / Platform: Platform Drop",
+        "Walking / Platform: Platform drop",
         "Walking / Ground - At The Edge: Walk / Turnaround",
-        "Walking / Platform - At The Edge: Platform Drop"
+        "Walking / Platform - At The Edge: Platform drop"
       ])
     );
     expect(labelsByFamily.get("standing")).toEqual(
@@ -525,7 +529,7 @@ describe("target requirement presets", () => {
       expect.arrayContaining([
         "Aerial / Run Off First 4F: Aerial Jump",
         "Aerial / Run Off First 4F: Coyote Jump",
-        "Aerial / Run Off First 4F: Fast Fall / Don't Catch Ledge"
+        "Aerial / Run Off First 4F: Fast fall eligible"
       ])
     );
   });

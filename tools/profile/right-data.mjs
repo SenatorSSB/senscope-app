@@ -23,6 +23,7 @@ function describe(map) {
     ? {kind:'gameplay', context:map.bundle.source.context, sourceId:map.bundle.source.source_id}
     : {
       kind:map.entry.kind === 'PARAMETER_ELIGIBILITY' ? 'parameter' : 'projection',
+      inferred:inferred || map.entry.kind === 'PARAMETER_ELIGIBILITY',
       context:map.entry.context, sourceId:map.entry.projection_id,
       sourceStick:map.entry.source_rule_input_source, triggerObserved:map.entry.right_stick_trigger_observed,
     };

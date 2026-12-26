@@ -206,7 +206,7 @@ describe("semanticReviewPresentation", () => {
     );
   });
 
-  it("keeps Walking source state context with fused-label boundary wording", () => {
+  it("keeps Walking source state context with overlap wording", () => {
     const inspection = createInspection({
       outputId: "left_stick:walking-turnaround",
       movementOutcomes: [
@@ -287,7 +287,7 @@ describe("semanticReviewPresentation", () => {
     );
   });
 
-  it("keeps airborne source state context and fused aerial outcome labels", () => {
+  it("keeps airborne source state context and overlapping aerial outcome labels", () => {
     const inspection = createInspection({
       outputId: "left_stick:aerial-fast-fall-ledgehop",
       movementOutcomes: [
@@ -298,9 +298,9 @@ describe("semanticReviewPresentation", () => {
           sourceState: "Airborne",
           mapVariantId: "aerial_movements.general.tap_jump_on",
           mapVariantLabel: "Airborne / 2 - General",
-          membershipCount: 2,
-          matchedOutcomeLabels: ["Fast Fall / Don't Catch Ledge"],
-          matchedMembershipIds: ["membership.aerial.fast_fall_dont_catch_ledge"]
+          membershipCount: 6,
+          matchedOutcomeLabels: ["Don't catch ledge", "Fast fall eligible", "Platform fallthrough"],
+          matchedMembershipIds: ["membership.aerial.ledge", "membership.aerial.fast_fall", "membership.aerial.fallthrough"]
         }
       ]
     });
@@ -309,14 +309,12 @@ describe("semanticReviewPresentation", () => {
     expect(contexts).toHaveLength(1);
     expect(contexts[0]?.sourceState).toBe("Airborne");
     expect(contexts[0]?.matchedOutcomeLabels).toEqual([
-      "Fast Fall / Don't Catch Ledge"
+      "Don't catch ledge", "Fast fall eligible", "Platform fallthrough"
     ]);
     expect(contexts[0]?.explanation).toContain("Aerial Movements / General / LEFT_STICK");
     expect(contexts[0]?.explanation).toContain(
-      "Fast Fall / Don't Catch Ledge is a fused source outcome label for the shared Airborne #00FF00 threshold region."
+      "Platform fallthrough and ledge avoidance depend on holding down. Fast fall also requires a quick downward input while falling."
     );
-    expect(contexts[0]?.matchedOutcomeLabels).not.toContain("Fast Fall");
-    expect(contexts[0]?.matchedOutcomeLabels).not.toContain("Don't Catch Ledge");
   });
 
   it("keeps Aerial Run Off First 4F as an air-context source qualifier", () => {

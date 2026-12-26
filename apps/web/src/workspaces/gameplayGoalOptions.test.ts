@@ -84,6 +84,8 @@ it("filters exact per-raw movement winners and unions the two Side-B strengths i
     ["grounded_movements.standing.ground.tap_jump_on","No dash",44513],
     ["grounded_movements.standing.ground.tap_jump_on","No jump",50266],
     ["grounded_movements.running.general.at_edge.tap_jump_on","No coyote jump",64243],
+    ["grounded_movements.dashing.dash.f15.at_edge.tap_jump_on","No coyote jump",64243],
+    ["grounded_movements.dashing.dash.f16_onward.at_edge.tap_jump_on","No coyote jump",64243],
     ["aerial_movements.airborne.run_off_first_4f","No coyote jump",62174],
     ["special_action_selection.standing.frame_one","Side-B (either strength)",26749],
     ["special_action_selection.crouching.frame_one","Side-B (either strength)",20558],
@@ -99,8 +101,34 @@ it("filters exact per-raw movement winners and unions the two Side-B strengths i
       expect(new Set(points.map(p => base.getResolvedOutcome(map,p)))).toEqual(new Set(["Weak Side-B","Strong Side-B"]));
     }
   }
-  expect(choices.some(g => g.design?.label === "No coyote jump" && g.label.includes("F15"))).toBe(false);
+  expect(choices.some(g => g.design?.label === "No coyote jump" &&
+    g.sourceReferences[0]?.mapVariantId === "grounded_movements.dashing.dash.f15.tap_jump_on")).toBe(false);
 }, 15000);
+
+it("matches independent airborne goals and their exclusions on all three maps", () => {
+  const all = designerGoalPresets(base);
+  for (const map of base.getMapVariants().filter(m => m.map_variant_id.startsWith("aerial_movements."))) {
+    const choices = all.filter(g => g.sourceReferences[0]?.mapVariantId === map.map_variant_id);
+    const matcher = (name: string) => {
+      const goal = choices.find(g => (g.design?.label ?? g.sourceReferences[0]?.sourceOutcomeLabel) === name);
+      expect(goal, name).toBeDefined();
+      return createSingleSlotHardConstraintMatcher(query(goal!), base);
+    };
+    for (const [include, exclude, boundary] of [
+      ["Platform fallthrough", "No platform fallthrough", -68],
+      ["Don't catch ledge", "Allow ledge grab", -80],
+      ["Fast fall eligible", "Avoid fast fall", -80],
+    ] as const) {
+      const yes = matcher(include);
+      const no = matcher(exclude);
+      const wrong = base.rawToEffective.find(point => {
+        const match = base.getEffectiveOutput(point.output_id)!.effective_y <= boundary;
+        return yes(point) !== match || no(point) === match;
+      });
+      expect(wrong, map.map_variant_id + " " + include).toBeUndefined();
+    }
+  }
+}, 20000);
 
 it("pairs movement choices by setting, preserving state, frame, surface and outcome", () => {
   const sources = base.semanticSources.filter(source => source.map_variant_id.includes("movements."));

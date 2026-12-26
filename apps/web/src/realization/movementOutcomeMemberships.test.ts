@@ -421,7 +421,7 @@ describe("movementOutcomeMemberships", () => {
       "Deadzone",
       "Full Hop",
       "No Action",
-      "Platform Drop",
+      "Platform drop",
       "Short Hop",
       "Walk / Turnaround"
     ]);
@@ -442,7 +442,7 @@ describe("movementOutcomeMemberships", () => {
       "Deadzone",
       "Full Hop",
       "No Action",
-      "Platform Drop",
+      "Platform drop",
       "Short Hop",
       "Walk / Turnaround"
     ]);
@@ -557,6 +557,7 @@ describe("movementOutcomeMemberships", () => {
       "Short Hop"
     ]);
     expect(f15Edge.map((membership) => membership.source_outcome_label)).toEqual([
+      "Buffered Coyote Jump",
       "Dash",
       "Deadzone",
       "Full Hop",
@@ -603,7 +604,7 @@ describe("movementOutcomeMemberships", () => {
     ]);
   });
 
-  it("exposes fused aerial outcome labels without splitting Fast Fall and Don't Catch Ledge", () => {
+  it("exposes independent overlapping airborne conditions", () => {
     const dataset = loadIndexedDatasetBundle(readCommittedM0Bundle());
 
     const tapJumpOff = getMovementOutcomeMemberships(
@@ -617,24 +618,27 @@ describe("movementOutcomeMemberships", () => {
 
     expect(tapJumpOff.map((membership) => membership.source_outcome_label)).toEqual([
       "Deadzone",
-      "Fast Fall / Don't Catch Ledge",
-      "Go Through Platform",
-      "No Action"
+      "Don't catch ledge",
+      "Fast fall eligible",
+      "No Action",
+      "Platform fallthrough"
     ]);
     expect(tapJumpOn.map((membership) => membership.source_outcome_label)).toEqual([
       "Aerial Jump",
       "Deadzone",
-      "Fast Fall / Don't Catch Ledge",
-      "Go Through Platform",
-      "No Action"
+      "Don't catch ledge",
+      "Fast fall eligible",
+      "No Action",
+      "Platform fallthrough"
     ]);
-    expect(
-      [...tapJumpOff, ...tapJumpOn].some(
-        (membership) =>
-          membership.source_outcome_label === "Fast Fall" ||
-          membership.source_outcome_label === "Don't Catch Ledge"
-      )
-    ).toBe(false);
+    for (const memberships of [tapJumpOff, tapJumpOn]) {
+      const ids = (label: string) => memberships.find(m => m.source_outcome_label === label)!.output_ids;
+      const through = new Set(ids("Platform fallthrough"));
+      const fast = ids("Fast fall eligible");
+      expect(through.size - fast.length).toBe(499);
+      expect(fast.every(id => through.has(id))).toBe(true);
+      expect(ids("Don't catch ledge")).toEqual(fast);
+    }
   });
 
   it("returns promoted Aerial Run Off First 4F memberships with air context", () => {
@@ -664,9 +668,10 @@ describe("movementOutcomeMemberships", () => {
       { label: "Aerial Jump", count: 1274 },
       { label: "Coyote Jump", count: 685 },
       { label: "Deadzone", count: 441 },
-      { label: "Fast Fall / Don't Catch Ledge", count: 499 },
-      { label: "Go Through Platform", count: 1460 },
-      { label: "No Action", count: 5882 }
+      { label: "Don't catch ledge", count: 1460 },
+      { label: "Fast fall eligible", count: 1460 },
+      { label: "No Action", count: 5882 },
+      { label: "Platform fallthrough", count: 1959 }
     ]);
   });
 });

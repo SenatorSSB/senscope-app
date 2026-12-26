@@ -1,10 +1,10 @@
 {
-  "note": "Checked Neutral and Forward in Design. The straight F-Tilt, Walk and shield example in chapter 5 now has 2,448 matches. The Up tilt count, chapter 6 Mod1A coordinates and illustrated controls remain the same.",
+  "note": "Reviewed airborne goals, held input and fast-fall timing, the two dash edge maps and platform actions in Design. Updated chapter 5 and the glossary. Existing pictures show separate goals.",
   "sources": {
-    "apps/web/src": "3bf01ee69108916b3de703e598e0833f0261b2f5afaf2165b22e17c91028a94c",
+    "apps/web/src": "082d04ad491d55a8a4b44ab856a6ac89908d8d83481d3c2adfe8a7436d775591",
     "packages/controller-targets/src": "c1f7beb73e80d801ae369251e03ff635be136d70022d48c6b0306c9ca5a6f2ca",
-    "packages/dataset/src": "76db14ce9d8cfe192c9421fd078a9db1ee256a7025638c04917a143516b3a8e6",
-    "packages/domain/src": "8bdcb8fae068117b076770ec7f3c811ae9ab9280f9f2deff97af9e44cad77fbe",
+    "packages/dataset/src": "c6d03a002648b934db6181bdfce838ed32e60a22e20b0d6f9f9989b3db51a585",
+    "packages/domain/src": "61c0a5629d7f9cce098a6e7613e53719abbecda59c5e7d637d000560db041d94",
     "packages/export-adapters/src": "8e06e6cf944bd2b47b94b424b7508e84b13dfb3ab156db53f2541ce721e23df8",
     "packages/glyph-device/src": "4b9cbfe845ab21befb0f38f202d04470eab1d49fa6a769731180b75381d7d41a",
     "packages/glyph-native/src": "39ab0939314fe4de068accff887ece29859d5d18677fc3ba4d03a0713cc4bea0",
@@ -12,7 +12,7 @@
     "packages/glyph-protocol/src": "6c7633183ff99e3e902bcef812d08bfa5405211f1c0c59eae6a3da7d0f06a341",
     "packages/modifier-assets/src": "12125e4cd52a114e139418616c5a1c307f439ffbb2fe51af01278703d2cfe356",
     "packages/realization-solvers/src": "a25c749cf82b8a20c034775d28439b5e3aa2c48a70b66669866a169e3758d020",
-    "packages/solver/src": "7367a5f65083a4e72f324e64af8fb09bd2adf51f997fc72f915e71d0fd2217d5",
+    "packages/solver/src": "ead14ff4da60c0e41d5783fefdd062e92f2e6570100fe6d0a08e68ae13b4f0d5",
     "packages/target-generators/src": "b52b45d648ea00faf618f625d8bddd85967031948b41ec0cc321fa7fbf7732e9"
   }
 }

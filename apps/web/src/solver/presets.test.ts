@@ -347,7 +347,7 @@ describe("simplified query presets", () => {
         kind: "resolved_outcome",
         constraint_id: "preset-standing-platform-tap-jump-off-platform-drop-in",
         map_variant_id: "grounded_movements.standing.platform.tap_jump_off",
-        outcome_label: "Platform Drop",
+        outcome_label: "Platform drop",
         operator: "EQUALS"
       })
     ]);
@@ -476,12 +476,13 @@ describe("simplified query presets", () => {
           source_authority: "AUTHORITATIVE_WORKBOOK"
         };
       },
+      getOutcomeGroup: () => undefined,
       getResolvedOutcome(mapVariantId, rawCoord) {
         if (mapVariantId !== "grounded_movements.standing.platform.tap_jump_off") {
           return undefined;
         }
         if (rawCoord.raw_x === 128 && rawCoord.raw_y === 120) {
-          return "Platform Drop";
+          return "Platform drop";
         }
         if (rawCoord.raw_x === 200 && rawCoord.raw_y === 128) {
           return "Dash";
@@ -576,6 +577,7 @@ describe("simplified query presets", () => {
           source_authority: "AUTHORITATIVE_WORKBOOK"
         };
       },
+      getOutcomeGroup: () => undefined,
       getResolvedOutcome(mapVariantId, rawCoord) {
         if (mapVariantId !== "grounded_movements.standing.ground.tap_jump_off") {
           return undefined;

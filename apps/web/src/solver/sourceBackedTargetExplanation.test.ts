@@ -50,12 +50,12 @@ describe("source-backed target explanation", () => {
     );
   });
 
-  it("includes fused aerial label and Aerial movement boundary notes", () => {
+  it("includes overlapping aerial label and Aerial movement boundary notes", () => {
     const dataset = createCommittedSemanticIndexedDataset();
     const explanation = buildSourceBackedTargetExplanation({
       dataset,
       preset: getTargetRequirementPreset(
-        "target-aerial-general-tap-jump-on-fast-fall-dont-catch-ledge"
+        "target-aerial-general-tap-jump-on-fast-fall-eligible"
       )
     });
 
@@ -63,10 +63,10 @@ describe("source-backed target explanation", () => {
     expect(explanation.groupId).toBe("aerial-movement");
     expect(explanation.scopeLabels).toContain("Aerial Movements / General / LEFT_STICK");
     expect(explanation.requiredSourceOutcomeLabels).toContain(
-      "Fast Fall / Don't Catch Ledge"
+      "Fast fall eligible"
     );
     expect(explanation.familyNotes).toContain(
-      "Fast Fall / Don't Catch Ledge is a fused source outcome label for the shared Airborne #00FF00 threshold region."
+      "Platform fallthrough and ledge avoidance depend on holding down. Fast fall also requires a quick downward input while falling."
     );
     expect(explanation.familyNotes.join(" ")).not.toMatch(/air_context: RUN_OFF_FIRST_4F/);
   });

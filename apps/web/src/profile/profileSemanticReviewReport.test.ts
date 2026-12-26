@@ -51,11 +51,11 @@ describe("profile semantic review report", () => {
     expect(report).not.toContain("grounded movement only");
   });
 
-  it("includes fused aerial source-outcome wording when matched in assignment details", () => {
+  it("includes overlapping aerial source-outcome wording when matched in assignment details", () => {
     const review = createReviewWithKnownAndUnresolvedAssignments();
     const report = buildProfileSemanticReviewTextReport(review);
 
-    expect(report).toContain("Fast Fall / Don't Catch Ledge");
+    expect(report).toContain("Fast fall eligible");
     expect(report).toContain(
       "Run Off First 4F uses air_context: RUN_OFF_FIRST_4F as a source qualifier under Aerial movement"
     );

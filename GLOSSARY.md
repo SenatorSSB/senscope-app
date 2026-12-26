@@ -29,6 +29,9 @@
 | Direction slot | One entry in a stick table. The numbers follow a keypad, with 5 for no direction, 8 for ↑ and 9 for ↗. Direction 5 can be set away from center. |
 | Raw coordinate | The stored position, from 0 to 255 on each axis. Center is (128, 128). An offset of (+35, 0) means (163, 128). |
 | Goal and candidate | A goal describes the move and situation. A candidate is a stick position that meets the selected requirements in the GameCube adapter data. Timing and the in-game situation still matter. |
+| Platform fallthrough | Hold down as you fall onto a platform to pass through it. |
+| Platform drop | Press down to drop through the platform you’re standing on. |
+| Fast fall eligible | The position reaches far enough down for a fast fall. Flick down while falling to trigger it. |
 | Try holds | A simulation of your presses and releases. It shows what the controller would send. A saved check lets you test the same expectation after editing. |
 | Reusable modifier study | Stick positions you can develop separately in the workbench. You still need a full controller profile to upload. |
 

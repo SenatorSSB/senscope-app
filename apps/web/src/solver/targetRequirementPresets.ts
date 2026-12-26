@@ -48,11 +48,13 @@ export type TargetRequirementPresetId =
   | "target-crouching-general-tap-jump-on-full-hop"
   | "target-crouching-general-tap-jump-on-crawl"
   | "target-crouching-general-tap-jump-on-crawl-max-speed"
-  | "target-aerial-general-tap-jump-off-fast-fall-dont-catch-ledge"
-  | "target-aerial-general-tap-jump-off-go-through-platform"
+  | "target-aerial-general-tap-jump-off-fast-fall-eligible"
+  | "target-aerial-general-tap-jump-off-dont-catch-ledge"
+  | "target-aerial-general-tap-jump-off-platform-fallthrough"
   | "target-aerial-general-tap-jump-on-aerial-jump"
-  | "target-aerial-general-tap-jump-on-fast-fall-dont-catch-ledge"
-  | "target-aerial-general-tap-jump-on-go-through-platform"
+  | "target-aerial-general-tap-jump-on-fast-fall-eligible"
+  | "target-aerial-general-tap-jump-on-dont-catch-ledge"
+  | "target-aerial-general-tap-jump-on-platform-fallthrough"
   | `target-source-backed-${string}`
   | `target-${SimplifiedQueryPresetId}`;
 
@@ -224,7 +226,7 @@ const crouchingBoundaryNotes = Object.freeze([
 const aerialBoundaryNotes = Object.freeze([
   "Uses promoted final resolved outcome membership over output_id.",
   "Scoped to promoted Aerial movement source maps.",
-  "Fast Fall / Don't Catch Ledge is a fused source outcome label for the shared Airborne #00FF00 threshold region.",
+  "Platform fallthrough and ledge avoidance depend on holding down. Fast fall also requires a quick downward input while falling.",
   "Aerial movement target coverage here is not stateful or frame-specific semantics.",
   "Run Off First 4F is part of the Airborne source qualifier, not a separate movement state family."
 ] as const);
@@ -337,53 +339,27 @@ const crouchingMovementPresets: readonly TargetRequirementPreset[] = Object.free
 ]);
 
 const aerialMovementPresets: readonly TargetRequirementPreset[] = Object.freeze([
-  buildAerialMovementPreset({
-    id: "target-aerial-general-tap-jump-off-fast-fall-dont-catch-ledge",
-    label: "Aerial / General (Tap Jump Off): Fast Fall / Don't Catch Ledge",
-    shortLabel: "Aerial Off Fast Fall/Ledge",
-    description:
-      "Require Fast Fall / Don't Catch Ledge in the promoted Aerial / General (Tap Jump Off) source.",
-    targetDirectionKey: 2,
-    source: aerialSourceReferences.tapJumpOff,
-    sourceOutcomeLabel: "Fast Fall / Don't Catch Ledge"
-  }),
-  buildAerialMovementPreset({
-    id: "target-aerial-general-tap-jump-off-go-through-platform",
-    label: "Aerial / General (Tap Jump Off): Go Through Platform",
-    shortLabel: "Aerial Off Through Plat",
-    description:
-      "Require Go Through Platform in the promoted Aerial / General (Tap Jump Off) source.",
-    targetDirectionKey: 2,
-    source: aerialSourceReferences.tapJumpOff,
-    sourceOutcomeLabel: "Go Through Platform"
-  }),
-  buildAerialMovementPreset({
-    id: "target-aerial-general-tap-jump-on-aerial-jump",
-    label: "Aerial / General: Aerial Jump",
-    shortLabel: "Aerial On Jump",
-    description: "Require Aerial Jump in the promoted Aerial / General source.",
-    targetDirectionKey: 8,
-    source: aerialSourceReferences.tapJumpOn,
-    sourceOutcomeLabel: "Aerial Jump"
-  }),
-  buildAerialMovementPreset({
-    id: "target-aerial-general-tap-jump-on-fast-fall-dont-catch-ledge",
-    label: "Aerial / General: Fast Fall / Don't Catch Ledge",
-    shortLabel: "Aerial On Fast Fall/Ledge",
-    description:
-      "Require Fast Fall / Don't Catch Ledge in the promoted Aerial / General source.",
-    targetDirectionKey: 2,
-    source: aerialSourceReferences.tapJumpOn,
-    sourceOutcomeLabel: "Fast Fall / Don't Catch Ledge"
-  }),
-  buildAerialMovementPreset({
-    id: "target-aerial-general-tap-jump-on-go-through-platform",
-    label: "Aerial / General: Go Through Platform",
-    shortLabel: "Aerial On Through Plat",
-    description: "Require Go Through Platform in the promoted Aerial / General source.",
-    targetDirectionKey: 2,
-    source: aerialSourceReferences.tapJumpOn,
-    sourceOutcomeLabel: "Go Through Platform"
+  ...(["off", "on"] as const).flatMap(mode => {
+    const source = mode === "off" ? aerialSourceReferences.tapJumpOff : aerialSourceReferences.tapJumpOn;
+    const context = mode === "off" ? "General (Tap Jump Off)" : "General";
+    const down = [
+      ["fast-fall-eligible", "Fast fall eligible", "Flick down while falling to start a fast fall."],
+      ["dont-catch-ledge", "Don't catch ledge", "Hold down to avoid grabbing the ledge."],
+      ["platform-fallthrough", "Platform fallthrough", "Hold down to pass through a platform from above."]
+    ] as const;
+    return [
+      ...(mode === "on" ? [buildAerialMovementPreset({
+        id: "target-aerial-general-tap-jump-on-aerial-jump",
+        label: "Aerial / General: Aerial Jump", shortLabel: "Aerial On Jump",
+        description: "Require Aerial Jump in the promoted Aerial / General source.",
+        targetDirectionKey: 8, source, sourceOutcomeLabel: "Aerial Jump"
+      })] : []),
+      ...down.map(([key, outcome, description]) => buildAerialMovementPreset({
+        id: `target-aerial-general-tap-jump-${mode}-${key}`,
+        label: `Aerial / ${context}: ${outcome}`, shortLabel: `${context} · ${outcome}`,
+        description, targetDirectionKey: 2, source, sourceOutcomeLabel: outcome
+      }))
+    ];
   })
 ]);
 

@@ -67,7 +67,7 @@ function contextSummary(context: RightStickProjectionContext): string {
     case "STANDING_MOVEMENT": return `Standing on ${context.movement_surface === "GROUND" ? "the ground" : "a platform"} with Tap Jump ${titleCase(context.tap_jump)}.`;
     case "AERIAL_ATTACK": return `${context.fighter} in established fall and free to act, facing either way. Start with the stick centered and A released, then use a fresh direction and A press on frame one.`;
     case "FRAME_ONE_SPECIAL": return `${titleCase(context.situation)} B press on frame one.`;
-    case "GENERAL_AIRBORNE_MOVEMENT": return `Airborne with Tap Jump ${titleCase(context.tap_jump)}. Several movement thresholds can match the same point.`;
+    case "GENERAL_AIRBORNE_MOVEMENT": return `Airborne with Tap Jump ${titleCase(context.tap_jump)}. Several movement thresholds can match the same point. Platform fallthrough uses an inferred boundary. Fast fall requires a downward flick.`;
   }
 }
 

@@ -24,7 +24,7 @@ test("canonical bytes are newline-joined UTF-8 with no trailing newline", () => 
 test("the committed membership artifact passes", async () => {
   const artifact = await readJson(MEMBERSHIP_FILE);
   assert.deepEqual(validateMembershipArtifact(artifact).mismatches, []);
-  assert.equal(artifact.semantic_memberships.length, 230);
+  assert.equal(artifact.semantic_memberships.length, 234);
 });
 
 test("lexical first eligible reorder control preserves shape and fails only checksum", async () => {

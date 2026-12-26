@@ -837,7 +837,7 @@ PROMOTED_SEMANTIC_SOURCE_KEYS: frozenset[tuple[str, str]] = frozenset(
     }
 )
 EXPECTED_PROMOTED_SEMANTIC_SOURCE_COUNT = len(PROMOTED_SEMANTIC_SOURCE_KEYS)
-EXPECTED_PROMOTED_SEMANTIC_MEMBERSHIP_COUNT = 230
+EXPECTED_PROMOTED_SEMANTIC_MEMBERSHIP_COUNT = 234
 WALKING_NON_EDGE_FUSED_LABEL = "Walk / Turnaround"
 WALKING_NON_EDGE_COLOR_LABEL_OVERRIDES: dict[str, str] = {
     "#000000": "Deadzone",
@@ -858,7 +858,8 @@ DASHING_DASH_COLOR_LABEL_OVERRIDES: dict[str, str] = {
 }
 DASHING_EDGE_COLOR_LABEL_OVERRIDES: dict[str, str] = {
     **DASHING_DASH_COLOR_LABEL_OVERRIDES,
-    "#1E1E84": "Full Hop",
+    # Same blue edge overlay on No Action and Dash backgrounds.
+    "#1E1E84": "Buffered Coyote Jump",
     "#5C0066": "Buffered Coyote Jump",
 }
 DASH_TO_RUN_COLOR_LABEL_OVERRIDES: dict[str, str] = {
@@ -868,8 +869,14 @@ DASH_TO_RUN_RUN_TRANSITION_AT_EDGE_COLOR_LABEL_OVERRIDES: dict[str, str] = {
     **DASH_TO_RUN_COLOR_LABEL_OVERRIDES,
     "#7A0066": "Buffered Coyote Jump",
 }
-AERIAL_AIRBORNE_RUN_OFF_FIRST_4F_COLOR_LABEL_OVERRIDES: dict[str, str] = {
-    "#00FF00": "Fast Fall / Don't Catch Ledge",
+# All three unrestricted Airborne maps change color at -68 and -80.
+# The sheet's row 12 copies the grounded drop value. Keep the two painted
+# bands, but expose each condition independently in the deeper band.
+AIRBORNE_DOWN_GOALS = ["Platform fallthrough", "Don't catch ledge", "Fast fall eligible"]
+AIRBORNE_DEEP_LABEL = " + ".join(AIRBORNE_DOWN_GOALS)
+AIRBORNE_COLOR_LABEL_OVERRIDES = {
+    "#00FF00": AIRBORNE_DOWN_GOALS[0],
+    "#009900": AIRBORNE_DEEP_LABEL,
     "#FFFFFF": "No Action",
 }
 
@@ -1607,10 +1614,7 @@ SEMANTIC_MAP_DEFINITIONS: tuple[SemanticMapDefinition, ...] = (
             "tap_jump": "OFF",
             "source_state": "Airborne",
         },
-        color_label_overrides={
-            "#00FF00": "Fast Fall / Don't Catch Ledge",
-            "#FFFFFF": "No Action",
-        },
+        color_label_overrides={**AIRBORNE_COLOR_LABEL_OVERRIDES},
         png_semantic_role="semantic_source",
     ),
     SemanticMapDefinition(
@@ -1629,12 +1633,7 @@ SEMANTIC_MAP_DEFINITIONS: tuple[SemanticMapDefinition, ...] = (
             "tap_jump": "ON",
             "source_state": "Airborne",
         },
-        color_label_overrides={
-            # Source-authorized fusion for the Airborne workbook's shared
-            # #00FF00 threshold region in the two general aerial candidates.
-            "#00FF00": "Fast Fall / Don't Catch Ledge",
-            "#FFFFFF": "No Action",
-        },
+        color_label_overrides={**AIRBORNE_COLOR_LABEL_OVERRIDES},
         png_semantic_role="semantic_source",
     ),
     SemanticMapDefinition(
@@ -1653,9 +1652,7 @@ SEMANTIC_MAP_DEFINITIONS: tuple[SemanticMapDefinition, ...] = (
             "source_state": "Airborne",
             "air_context": "RUN_OFF_FIRST_4F",
         },
-        color_label_overrides={
-            **AERIAL_AIRBORNE_RUN_OFF_FIRST_4F_COLOR_LABEL_OVERRIDES,
-        },
+        color_label_overrides={**AIRBORNE_COLOR_LABEL_OVERRIDES},
         png_semantic_role="semantic_source",
     ),
     SemanticMapDefinition(
@@ -2346,8 +2343,10 @@ def _semantic_memberships(
         )
 
         output_ids_by_outcome_label: defaultdict[str, list[str]] = defaultdict(list)
-        for output_id, outcome_label in lookup["outcomes_by_output_id"].items():
-            output_ids_by_outcome_label[outcome_label].append(output_id)
+        groups = lookup.get("outcome_groups", {})
+        for output_id, region in lookup["outcomes_by_output_id"].items():
+            for outcome_label in groups.get(region, [region]):
+                output_ids_by_outcome_label[outcome_label].append(output_id)
 
         for outcome_label in sorted(output_ids_by_outcome_label):
             output_ids = sorted(output_ids_by_outcome_label[outcome_label])
@@ -2895,6 +2894,8 @@ def _legend_labels_by_family_sheet_color(
     labels: defaultdict[tuple[str, str], dict[str, str]] = defaultdict(dict)
     for entry in rule_legends:
         label = _normalize_legend_label(str(entry["label"]))
+        if label == "Platform Drop":
+            label = "Platform drop"
         if _is_category_label(label):
             continue
         labels[(entry["map_family_id"], entry["sheet_name"])][entry["color_rgb"]] = label
@@ -3006,6 +3007,8 @@ def _resolved_lookup(
         "outcomes_by_output_id": outcomes_by_output_id,
         "strategy": "FIXTURE_EXTRACTED",
     }
+    if definition.map_family_id == "aerial_movements":
+        lookup["outcome_groups"] = {AIRBORNE_DEEP_LABEL: AIRBORNE_DOWN_GOALS}
     if overrides:
         lookup["raw_overrides"] = overrides
 

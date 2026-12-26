@@ -63,6 +63,32 @@ test('standing side attacks retain the input context and use signed angles', t =
   assert.equal(search('Downward S-Smash').feasibleCount, 2739);
 });
 
+test('airborne eligibility overlaps and remains separate from a grounded platform drop', t => {
+  const {run} = workspace(t);
+  const map = 'aerial_movements.general.tap_jump_off';
+  const ground = 'grounded_movements.standing.platform.tap_jump_off';
+  const through = 'Platform fallthrough';
+  const deep = [through, "Don't catch ledge", 'Fast fall eligible'];
+  for (const [y,air,drop] of [
+    [-44,['No Action'],false],[-45,[through],false],[-49,[through],false],
+    [-50,deep,false],[-51,deep,true],[-80,deep,true],
+  ]) {
+    const point = run('evaluate', {offset:[0,y],maps:[map,ground]});
+    assert.deepEqual(point.results[0].outcomes,air);
+    assert.equal(point.results[1].outcomes.includes('Platform drop'),drop);
+  }
+  const solve = goals => run('solve', {goals}, '--limit','1').feasibleCount;
+  assert.equal(solve([{map,outcome:through}]),18888);
+  assert.equal(solve([{map,outcome:through},{map,exclude:["Don't catch ledge"]}]),2402);
+  assert.equal(solve(deep.map(outcome => ({map,outcome}))),16486);
+  assert.equal(solve([{map,outcome:through},{map:ground,exclude:['Platform drop']}]),3061);
+  const maps = ['f15','f16_onward'].map(frame => 'grounded_movements.dashing.dash.'+frame+'.at_edge.tap_jump_on');
+  for (const x of [54,60]) {
+    const point = run('evaluate', {offset:[x,45],maps});
+    assert.deepEqual(point.results.map(r => r.outcomes), [['Buffered Coyote Jump'],['Buffered Coyote Jump']]);
+  }
+});
+
 test('walk, up tilt and Up-B intersect at 205 raw positions, ranked by signed effective X', t => {
   const {run, fail, read} = workspace(t);
   const receipt = run('solve', travel, '--limit', 'all', '--out', 'matches.json');
@@ -146,10 +172,10 @@ test('right-stick setting controls conversion and keeps predictions separate fro
   }
   const map = 'aerial_movements.general.tap_jump_off';
   const point = run('evaluate', {...smash, offset:[0,-127], goals:[
-    {map, anyOf:['Deadzone','Go Through Platform']}, {map, outcome:"Fast Fall / Don't Catch Ledge"},
+    {map, anyOf:['Deadzone','Platform fallthrough']}, {map, outcome:"Fast fall eligible"},
   ]});
   assert.equal(point.results[0].kind, 'parameter');
-  assert.equal(point.results[0].outcomes.length, 2);
+  assert.deepEqual(point.results[0].outcomes, ["Platform fallthrough", "Don't catch ledge", "Fast fall eligible"]);
   assert.equal(point.satisfied, true);
 });
 

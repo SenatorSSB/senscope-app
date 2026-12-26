@@ -23,10 +23,17 @@ export function sourcePath(source: CompiledSemanticSource): string[] {
   return [category, ...contexts];
 }
 
+export const movementExclusions = [
+  ["platform-fallthrough", "Platform fallthrough", "No platform fallthrough", "Land on a platform when falling onto it."],
+  ["ledge", "Don't catch ledge", "Allow ledge grab", "Keep the stick outside the ledge grab cancellation range."],
+  ["fast-fall", "Fast fall eligible", "Avoid fast fall", "Stay outside the fast-fall range even on a quick input."],
+  ["platform-drop", "Platform drop", "No platform drop", "Stay outside the drop range while standing on a platform."],
+] as const;
+
 const jumpWinners = ["Full Hop", "Short Hop", "Buffered Coyote Jump", "Coyote Jump", "Aerial Jump"];
 const eitherSide = ["Weak Side-B", "Strong Side-B"];
 
-// Work with the final winner at each raw position, including raw overrides.
+// Movement conditions can overlap. Only B-special selection uses a single winner.
 // NOT_EQUALS fails on missing outcomes. On a resolved, single-winner map,
 // excluding every other label implements the union without changing the map.
 export function gameplayGoalOptions(dataset: IndexedDataset): DesignPreset[] {
@@ -36,7 +43,7 @@ export function gameplayGoalOptions(dataset: IndexedDataset): DesignPreset[] {
     const movement = map.startsWith("grounded_movements.") || map.startsWith("aerial_movements.");
     const special = map.startsWith("special_action_selection.") && map.endsWith(".frame_one");
     if (!movement && !special) continue;
-    const winners = dataset.getOutcomeLabels(map);
+    const winners = dataset.getGoalLabels(map);
     function add(key: string, label: string, excluded: string[], description: string) {
       if (!excluded.length || excluded.length === winners.length) return;
       const id = `target-source-backed-${map.replaceAll(".", "-")}-${key}` as const;
@@ -61,6 +68,9 @@ export function gameplayGoalOptions(dataset: IndexedDataset): DesignPreset[] {
       continue;
     }
     if (winners.includes("Dash")) add("no-dash", "No dash", ["Dash"], "Excludes the Dash result in this situation. Dash to Run is a separate result.");
+    for (const [key, condition, label, description] of movementExclusions) {
+      if (winners.includes(condition)) add("exclude-" + key, label, [condition], description);
+    }
     const jumps = jumpWinners.filter(label => winners.includes(label));
     const coyote = jumps.filter(label => label.includes("Coyote"));
     add("no-jump", "No jump", jumps, "Excludes " + jumps.join(", ") + " in this situation.");

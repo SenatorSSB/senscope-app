@@ -93,7 +93,7 @@ describe("ProfileAssignmentSemanticDetails", () => {
     expect(screen.getByText(/included outcomes: Walk/)).toBeTruthy();
   });
 
-  it("renders airborne movement scope and fused-label boundary wording", () => {
+  it("renders airborne movement scope and overlap wording", () => {
     const fixture = createProfileReviewFixturePair({
       dataset: loadCommittedSemanticDatasetFixture()
     });
@@ -123,9 +123,9 @@ describe("ProfileAssignmentSemanticDetails", () => {
               sourceState: "Airborne",
               mapVariantId: "aerial_movements.general.tap_jump_on",
               mapVariantLabel: "Airborne / 2 - General",
-              membershipCount: 2,
-              matchedOutcomeLabels: ["Fast Fall / Don't Catch Ledge"],
-              matchedMembershipIds: ["membership.aerial.fast_fall_dont_catch_ledge"]
+              membershipCount: 6,
+              matchedOutcomeLabels: ["Don't catch ledge", "Fast fall eligible", "Platform fallthrough"],
+              matchedMembershipIds: ["membership.aerial.ledge", "membership.aerial.fast_fall", "membership.aerial.fallthrough"]
             }
           ]
         }}
@@ -139,7 +139,7 @@ describe("ProfileAssignmentSemanticDetails", () => {
     ).toBeTruthy();
     expect(
       screen.getByText(
-        /Boundary: Fast Fall \/ Don't Catch Ledge is a fused source outcome label/
+        /Boundary: Platform fallthrough and ledge avoidance depend on holding down/
       )
     ).toBeTruthy();
   });

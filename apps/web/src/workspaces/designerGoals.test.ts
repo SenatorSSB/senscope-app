@@ -64,6 +64,7 @@ const dataset: SingleSlotSolverDataset = {
     : undefined,
   getMapVariant: () => undefined,
   getResolvedOutcome: () => undefined,
+  getOutcomeGroup: () => undefined,
 };
 
 it("recommends the greatest effective magnitude when the chosen goals only filter", () => {

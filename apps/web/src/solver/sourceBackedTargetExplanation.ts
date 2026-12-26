@@ -64,8 +64,8 @@ const promotedMembershipBoundaryNote =
   "Source-backed targets here are promoted final resolved outcome memberships over output_id.";
 const crawlMaxSpeedBoundaryNote =
   "Crawl max speed is a source outcome label from workbook/clean fixture normalization, not manual proof or speed verification.";
-const fusedAerialBoundaryNote =
-  "Fast Fall / Don't Catch Ledge is a fused source outcome label for the shared Airborne #00FF00 threshold region.";
+const airborneInputBoundaryNote =
+  "Platform fallthrough and ledge avoidance depend on holding down. Fast fall also requires a quick downward input while falling.";
 const fusedWalkingBoundaryNote =
   "Walk / Turnaround is an approved Walking-only fused source outcome label for same-color source rows.";
 const walkingContextBoundaryNote =
@@ -436,7 +436,7 @@ function buildFamilyNotes(args: {
   }
 
   if (args.groupId === "aerial-movement") {
-    notes.push(fusedAerialBoundaryNote);
+    notes.push(airborneInputBoundaryNote);
     if (
       args.sourceReferences.some(
         (reference) => reference.airContext === "RUN_OFF_FIRST_4F"

@@ -66,15 +66,16 @@ describe("D-095 conditional projections", () => {
     });
   });
 
-  it("returns both overlapping Airborne predicates and never assigns a winner", () => {
+  it("returns all overlapping Airborne predicates and never assigns a winner", () => {
     const selection = select(airborne);
     const falling = bundle.lookup({ ...selection, raw: { raw_x: 219, raw_y: 0 } });
     expect(falling).toMatchObject({
       kind: "PARAMETER_ELIGIBILITY",
       effective: { x: 54, y: -83 },
       matchingPredicateIds: [
-        "fast_fall_or_ledge_catch_cancel_y_at_most_neg_80",
-        "through_platform_y_at_most_neg_83"
+        "fast_fall_eligible_y_at_most_neg_80",
+        "ledge_catch_cancel_y_at_most_neg_80",
+        "platform_fallthrough_y_at_most_neg_68"
       ]
     });
     expect(falling).not.toHaveProperty("winner");

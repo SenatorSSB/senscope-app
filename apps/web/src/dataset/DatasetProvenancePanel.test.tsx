@@ -37,7 +37,7 @@ describe("DatasetProvenancePanel", () => {
     expect(semanticSourceDetails?.textContent).toContain(
       "Promoted semantic memberships"
     );
-    expect(semanticSourceDetails?.textContent).toContain("230");
+    expect(semanticSourceDetails?.textContent).toContain("234");
     fireEvent.click(screen.getByText("Candidate inventory details"));
     const candidateInventoryDetails = screen
       .getByLabelText("Candidate inventory status")

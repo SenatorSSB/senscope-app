@@ -731,19 +731,19 @@ export const simplifiedQueryPresets: readonly SimplifiedQueryPreset[] = [
   },
   {
     id: "semantic-standing-platform-drop",
-    label: "Standing Platform (Tap Jump Off): Platform Drop",
-    shortLabel: "Platform Drop",
+    label: "Standing Platform (Tap Jump Off): Platform drop",
+    shortLabel: "Platform drop",
     description:
-      "Require the Standing Platform (Tap Jump Off) promoted source to resolve to Platform Drop.",
+      "Require the Standing Platform (Tap Jump Off) promoted source to resolve to Platform drop.",
     targetDirectionKey: 6,
     availability: "pro",
     categoryId: "semantic",
     tags: ["semantic", "standing", "platform", "tap-jump-off", "platform-drop"],
-    summary: "Standing Platform / Tap Jump Off = Platform Drop.",
+    summary: "Standing Platform / Tap Jump Off = Platform drop.",
     intent:
-      "Find a coordinate that resolves to Platform Drop in the Standing Platform / Tap Jump Off source context.",
+      "Find a coordinate that resolves to Platform drop in the Standing Platform / Tap Jump Off source context.",
     detail:
-      "Uses direct source-backed final resolved outcome membership for standing_grounded_movement_platform_tap_jump_off_left_stick / Platform Drop.",
+      "Uses direct source-backed final resolved outcome membership for standing_grounded_movement_platform_tap_jump_off_left_stick / Platform drop.",
     hardConstraints: [
       requirementToSingleSlotResolvedOutcomeConstraint(
         movementRequirementSeeds.standingPlatformTapJumpOffPlatformDropIn

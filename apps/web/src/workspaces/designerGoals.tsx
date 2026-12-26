@@ -15,7 +15,7 @@ export type DesignerGoal = { id: string; label: string; query: SingleSlotQuery }
 export function hasGoalEvidence(query: SingleSlotQuery, dataset: IndexedDataset) {
   return query.hard_constraints.every(constraint => constraint.kind !== "resolved_outcome"
     || (dataset.getMapVariant(constraint.map_variant_id) !== undefined
-      && dataset.getOutcomeLabels(constraint.map_variant_id).includes(constraint.outcome_label)));
+      && dataset.getGoalLabels(constraint.map_variant_id).includes(constraint.outcome_label)));
 }
 
 export function preferredHorizontalSide(direction: DirectionKey) {
@@ -73,7 +73,7 @@ export function standingNeutralSource(dataset: IndexedDataset) {
   const source = dataset.getSemanticSourceByRegistryId(NO_SMASH_SEMANTIC_SOURCE_REGISTRY_ID);
   if (source?.map_variant_id === standingNeutralId && source.input_source === "LEFT_STICK"
     && dataset.getMapVariant(standingNeutralId)?.semantic_lookup_policy === "allowed"
-    && dataset.getOutcomeLabels(standingNeutralId).length) return source;
+    && dataset.getGoalLabels(standingNeutralId).length) return source;
   return undefined;
 }
 
@@ -90,7 +90,7 @@ export function designerGoalPresets(dataset: IndexedDataset): DesignPreset[] {
 
   // Only the exclusion has a precomputed membership. Use the map's raw lookup
   // for individual moves. Exact center stays "No Attack" on the map.
-  const moves = dataset.getOutcomeLabels(standingNeutralId).filter(label => label !== "No Attack");
+  const moves = dataset.getGoalLabels(standingNeutralId).filter(label => label !== "No Attack");
   const attacks = moves.map((label): TargetRequirementPreset => {
     const id = `target-source-backed-grounded-attacks-standing-neutral-left-stick-${label.toLowerCase().replace(/[^a-z0-9]+/g, "-")}` as const;
     return {

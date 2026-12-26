@@ -97,7 +97,8 @@ test("Find an edge jump exclusion, a dash exclusion and a combined Side-B", asyn
   for (const [context,label,count] of [
     [["Grounded movement","Running","General · Edge"],"No coyote jump","64,243"],
     [["Grounded movement","Standing","Ground"],"No jump","50,266"],
-    [["Grounded movement","Dashing","Dash","F16 Onward · Edge"],"No coyote jump","64,646"],
+    [["Grounded movement","Dashing","Dash","F15 · Edge"],"No coyote jump","64,243"],
+    [["Grounded movement","Dashing","Dash","F16 Onward · Edge"],"No coyote jump","64,243"],
     [["Aerial movement","Airborne","3 - Run Off First 4F"],"No coyote jump","62,174"],
     [standingWalk,"No dash","44,513"],
     [["Special attacks","Standing"],"Side-B (either strength)","26,749"],
@@ -106,6 +107,31 @@ test("Find an edge jump exclusion, a dash exclusion and a combined Side-B", asyn
     await page.getByRole("button",{name:"Find coordinates",exact:true}).click();
     await expect(page.getByText(count + " coordinates match this query.", {exact:true})).toBeVisible();
   }
+});
+
+test("Platform fallthrough shares the deeper band with fast fall and ledge avoidance", async ({page}) => {
+  await openNewModifierStudy(page);
+  const air = ["Aerial movement","Airborne","General"];
+  const button = (name: string) => page.getByRole("button", {name,exact:true});
+  async function check(count: string) {
+    await button("Find coordinates").click();
+    await expect(page.getByText(count + " coordinates match this query.", {exact:true})).toBeVisible();
+  }
+  await chooseGoal(page, "Color map", ["Aerial movement","Airborne"], "General");
+  const legend = page.getByRole("list", {name:"Map legend"});
+  await expect(legend).toContainText("Platform fallthrough + Don't catch ledge + Fast fall eligible");
+  await chooseGoal(page, "Goal", air, "Platform fallthrough");
+  await check("18,888");
+  await button("Add goal").click();
+  await chooseGoal(page, "Goal 2", air, "Allow ledge grab");
+  await check("2,402");
+  await chooseGoal(page, "Goal 2", air, "Fast fall eligible");
+  await check("16,486");
+  await chooseGoal(page, "Goal 2", ["Grounded movement","Standing","Platform"], "No platform drop");
+  await check("3,061");
+  await page.setViewportSize({width:430, height:880});
+  await chooseGoal(page, "Goal 2", ["Grounded movement","Standing","Platform"], "Platform drop");
+  await check("15,827");
 });
 
 test("A setting change cannot silently drop a right-stick exclusion from the goal colors", async ({page}) => {

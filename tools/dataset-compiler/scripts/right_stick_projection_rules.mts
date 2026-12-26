@@ -86,7 +86,7 @@ const movementRules = {
   short_hop: { label: "Short Hop", rows: [7], matches: ([, y]: Pair) => y >= 84 },
   full_hop: { label: "Full Hop", rows: [8], matches: ([, y]: Pair) => y >= 90 },
   crouch: { label: "Crouch", rows: [10], matches: ([, y]: Pair) => y <= -80 },
-  platform_drop: { label: "Platform Drop", rows: [11], matches: ([, y]: Pair) => y <= -83 },
+  platform_drop: { label: "Platform drop", rows: [11], matches: ([, y]: Pair) => y <= -83 },
   no_action: { label: "No Action", rows: [5], matches: () => true }
 } as const;
 
@@ -225,19 +225,28 @@ const aerialJump: Predicate = {
   source_rows: [8],
   matches: ([, y]) => y >= 84
 };
-const fallAndLedge: Predicate = {
-  predicate_id: "fast_fall_or_ledge_catch_cancel_y_at_most_neg_80",
-  label: "Fast Fall / Don't Catch Ledge",
+// The airborne pass-through band begins at -68 on the unrestricted maps.
+// -83 is pass_stick_y for dropping through a platform from the ground.
+const platform: Predicate = {
+  predicate_id: "platform_fallthrough_y_at_most_neg_68",
+  label: "Platform fallthrough",
+  expression: "y <= -68 (inferred from airborne maps)",
+  source_rows: [12],
+  matches: ([, y]) => y <= -68
+};
+const ledge: Predicate = {
+  predicate_id: "ledge_catch_cancel_y_at_most_neg_80",
+  label: "Don't catch ledge",
   expression: "y <= -80",
-  source_rows: [10, 11],
+  source_rows: [11],
   matches: ([, y]) => y <= -80
 };
-const platform: Predicate = {
-  predicate_id: "through_platform_y_at_most_neg_83",
-  label: "Go Through Platform",
-  expression: "y <= -83",
-  source_rows: [12],
-  matches: ([, y]) => y <= -83
+const fall: Predicate = {
+  predicate_id: "fast_fall_eligible_y_at_most_neg_80",
+  label: "Fast fall eligible",
+  expression: "y <= -80 (requires a downward flick)",
+  source_rows: [10],
+  matches: ([, y]) => y <= -80
 };
 
 export const airborneMovement: readonly EligibilityDefinition[] = (["OFF", "ON"] as const).map((tapJump) => ({
@@ -249,5 +258,5 @@ export const airborneMovement: readonly EligibilityDefinition[] = (["OFF", "ON"]
     tap_jump: tapJump
   },
   sources: [airborneWorkbook],
-  predicates: tapJump === "ON" ? [aerialJump, deadzone, fallAndLedge, platform] : [deadzone, fallAndLedge, platform]
+  predicates: tapJump === "ON" ? [aerialJump, deadzone, platform, ledge, fall] : [deadzone, platform, ledge, fall]
 }));

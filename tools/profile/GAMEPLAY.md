@@ -94,6 +94,22 @@ Run `npm run --silent profile -- solve tools/profile/examples/shield.query.json 
 
 For **No jump**, exclude all jump winners present in the selected movement map, including any buffered coyote jump. For **No coyote jump**, exclude only the exact **Buffered Coyote Jump** or **Coyote Jump** label for that context. Keep the settings, surface and animation frames explicit. For **Side-B (either strength)** and **No dash**, see the `anyOf` and `exclude` examples above.
 
+### Platform fallthrough and Platform drop
+
+Use **Platform fallthrough** for passing through a platform from above. **Platform drop** starts on the platform. This left-stick query keeps the option to catch the ledge and avoids a drop from standing. It finds 2,402 positions, including `[0,-45]`.
+
+```json
+{
+  "goals": [
+    {"map":"aerial_movements.general.tap_jump_off","outcome":"Platform fallthrough"},
+    {"map":"aerial_movements.general.tap_jump_off","exclude":["Don't catch ledge"]},
+    {"map":"grounded_movements.standing.platform.tap_jump_off","exclude":["Platform drop"]}
+  ]
+}
+```
+
+A single airborne position can match **Platform fallthrough**, **Don't catch ledge** and **Fast fall eligible** together. Read the full `outcomes` array. Use `exclude` with any of those labels independently. Ledge avoidance and fast-fall eligibility share the same stick range. A fast fall also requires a quick downward input while falling. The platform fallthrough threshold is inferred from the maps. Right-stick results are conditional projections.
+
 ### Evaluate a point
 
 Save the following as a JSON file and run `evaluate` on it. Use offsets from −128 to +127. The default with only an offset lists every supported context on the chosen stick. Include `maps` to narrow the output. If `goals` are supplied the report includes their maps plus any explicitly requested ones. A metric-only check needs no map. Read `matches` in goal order, `satisfied` for the conjunction and `results` for the actual outcomes.
