@@ -49,6 +49,20 @@ test('discover exact left-stick contexts, including supported fighters and the n
   assert.equal(catalog.presets['no-smash'].exclude.length, 5);
 });
 
+test('standing side attacks retain the input context and use signed angles', t => {
+  const {run} = workspace(t);
+  const forward = 'grounded_attacks.standing.forward';
+  const maps = [neutral,forward];
+  const outcomes = offset => run('evaluate', {offset,maps}).results.map(result => result.outcomes[0]);
+  assert.deepEqual(outcomes([53,-27]), ['Downward F-Tilt','Downward F-Tilt']);
+  assert.deepEqual(outcomes([-66,30]), ['Upward S-Smash','Upward S-Smash']);
+  assert.deepEqual(outcomes([60,0]), ['F-Smash','F-Tilt']);
+  const search = outcome => run('solve', {goals:[{map:forward,outcome}]}, '--limit','1');
+  assert.equal(search('Downward F-Tilt').feasibleCount, 5280);
+  assert.equal(search('Upward F-Tilt').feasibleCount, 5280);
+  assert.equal(search('Downward S-Smash').feasibleCount, 2739);
+});
+
 test('walk, up tilt and Up-B intersect at 205 raw positions, ranked by signed effective X', t => {
   const {run, fail, read} = workspace(t);
   const receipt = run('solve', travel, '--limit', 'all', '--out', 'matches.json');

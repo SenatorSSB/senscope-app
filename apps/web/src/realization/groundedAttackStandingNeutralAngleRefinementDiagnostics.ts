@@ -89,7 +89,7 @@ export type GroundedAttackStandingNeutralAngleRefinementDiagnostics = {
   };
   fixtureShimComparison: {
     source: "tools/dataset-compiler/dataset_compiler/semantic_artifacts.py";
-    differsFromCurrentFTiltRefinement: true;
+    differsFromCurrentFTiltRefinement: false;
     summary: string;
   };
   candidateModeComparisons: readonly GroundedAttackStandingNeutralCandidateModeComparison[];
@@ -100,7 +100,7 @@ type EvaluatedOutput = {
   output: EffectiveOutput;
   expectedFixtureLabel: string | null;
   currentResolved: GroundedAttackStandingNeutralResolvedOutcome;
-  sideRelativeResolved: GroundedAttackStandingNeutralResolvedOutcome;
+  absoluteResolved: GroundedAttackStandingNeutralResolvedOutcome;
   currentLabel: string;
 };
 
@@ -130,24 +130,12 @@ export function buildGroundedAttackStandingNeutralAngleRefinementDiagnostics(arg
     return blockedShadowedDiagnostics(outputs.length);
   }
   const evaluated = outputs.map((output) => {
-    const currentResolved = resolveGroundedAttackStandingNeutral(
-      {
-        effective_x: output.effective_x,
-        effective_y: output.effective_y
-      },
-      { angleMode: "absolute" }
-    );
+    const currentResolved = resolveGroundedAttackStandingNeutral(output);
     return {
       output,
       expectedFixtureLabel: fixtureLookup?.outcomes_by_output_id[output.output_id] ?? null,
       currentResolved,
-      sideRelativeResolved: resolveGroundedAttackStandingNeutral(
-        {
-          effective_x: output.effective_x,
-          effective_y: output.effective_y
-        },
-        { angleMode: "side_relative" }
-      ),
+      absoluteResolved: resolveGroundedAttackStandingNeutral(output, { angleMode: "absolute" }),
       currentLabel: currentResolved.sourceLabel
     };
   });
@@ -218,23 +206,23 @@ export function buildGroundedAttackStandingNeutralAngleRefinementDiagnostics(arg
     sideRelativeComparison: {
       evaluatedMismatchCount: mismatches.length,
       differsFromAbsoluteCount: mismatches.filter(
-        (entry) => entry.sideRelativeResolved.ruleId !== entry.currentResolved.ruleId
+        (entry) => entry.absoluteResolved.ruleId !== entry.currentResolved.ruleId
       ).length,
       matchesExpectedFixtureCount: mismatches.filter(
-        (entry) => entry.sideRelativeResolved.sourceLabel === entry.expectedFixtureLabel
+        (entry) => entry.currentResolved.sourceLabel === entry.expectedFixtureLabel
       ).length,
       matchesExpectedFixtureRate:
         mismatches.length === 0
           ? 0
           : mismatches.filter(
-              (entry) => entry.sideRelativeResolved.sourceLabel === entry.expectedFixtureLabel
+              (entry) => entry.currentResolved.sourceLabel === entry.expectedFixtureLabel
             ).length / mismatches.length
     },
     fixtureShimComparison: {
       source: "tools/dataset-compiler/dataset_compiler/semantic_artifacts.py",
-      differsFromCurrentFTiltRefinement: true,
+      differsFromCurrentFTiltRefinement: false,
       summary:
-        "The fixture shim promotes F-Smash to angled S-Smash labels and demotes downward-angled outputs already labeled Upward F-Tilt to Downward F-Tilt; it does not promote straight F-Tilt labels to Upward F-Tilt."
+        "The compiler and the resolver apply the same side-relative angle thresholds after the vertical deadzone."
     },
     candidateModeComparisons,
     exactCandidateModes: candidateModeComparisons
@@ -292,7 +280,7 @@ function blockedShadowedDiagnostics(
     },
     fixtureShimComparison: {
       source: "tools/dataset-compiler/dataset_compiler/semantic_artifacts.py",
-      differsFromCurrentFTiltRefinement: true,
+      differsFromCurrentFTiltRefinement: false,
       summary:
         "Shadowed standalone PNG lookup is blocked from semantic validation, so angle-refinement diagnostics are suppressed until a clean semantic source is available."
     },

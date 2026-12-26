@@ -300,7 +300,7 @@ EXPECTED_NO_SMASH_VALIDATION_COUNTS = {
     "raw_override_count": 1,
 }
 EXPECTED_SEMANTIC_ARTIFACT_AUDIT_VERSION = "m0.semantic_artifact_audit.v1"
-EXPECTED_PROMOTED_MEMBERSHIP_COUNT = 227
+EXPECTED_PROMOTED_MEMBERSHIP_COUNT = 230
 EXPECTED_DASH_TO_RUN_CANDIDATE_COUNT = len(EXPECTED_DASH_TO_RUN_CANDIDATE_MAP_VARIANT_IDS)
 EXPECTED_CANDIDATE_COUNT = 40
 EXPECTED_PROMOTED_CANDIDATE_COUNT = 40
@@ -2335,92 +2335,73 @@ def test_unknown_semantic_fixture_colors_fail(tmp_path: Path, monkeypatch: pytes
         compile_m0_artifacts(_repo_root() / "data" / "source", tmp_path / "unused")
 
 
-def test_neutral_upward_f_tilt_grouped_color_refines_by_effective_angle_gates() -> None:
+@pytest.mark.parametrize("context", ["neutral", "forward"])
+def test_standing_attack_angles_use_the_pressed_side_and_vertical_deadzone(context: str) -> None:
     from dataset_compiler import semantic_artifacts
 
     definition = next(
-        item
-        for item in semantic_artifacts.SEMANTIC_MAP_DEFINITIONS
-        if item.map_variant_id == "grounded_attacks.standing.neutral"
+        item for item in semantic_artifacts.SEMANTIC_MAP_DEFINITIONS
+        if item.map_variant_id == f"grounded_attacks.standing.{context}"
     )
-    outputs = {
-        "left_stick:00001": EffectiveOutput(
-            output_id="left_stick:00001",
-            input_source="LEFT_STICK",
-            effective_x=-101,
-            effective_y=-34,
-        ),
-        "left_stick:00002": EffectiveOutput(
-            output_id="left_stick:00002",
-            input_source="LEFT_STICK",
-            effective_x=101,
-            effective_y=35,
-        ),
-        "left_stick:00003": EffectiveOutput(
-            output_id="left_stick:00003",
-            input_source="LEFT_STICK",
-            effective_x=101,
-            effective_y=-35,
-        ),
-    }
+    cases = [
+        ("F-Tilt", 55, 23, "F-Tilt"),
+        ("Upward F-Tilt", 55, 24, "Upward F-Tilt"),
+        ("Upward F-Tilt", 87, -25, "F-Tilt"),
+        ("Upward F-Tilt", 87, -27, "Downward F-Tilt"),
+        ("Upward F-Tilt", 87, 27, "Upward F-Tilt"),
+        ("F-Smash", 118, 32, "F-Smash"),
+        ("F-Smash", 118, 34, "Upward S-Smash"),
+        ("F-Smash", 118, -34, "Downward S-Smash"),
+        ("U-Tilt", 30, 50, "U-Tilt"),
+    ]
+    for sign in (-1, 1):
+        for label, x, y, expected in cases:
+            key = "left_stick:00001"
+            output = EffectiveOutput(
+                output_id=key, input_source="LEFT_STICK", effective_x=sign * x, effective_y=y
+            )
+            assert semantic_artifacts._refine_outcome_labels_for_definition(
+                definition=definition,
+                outcomes_by_output_id={key: label},
+                effective_output_by_id={key: output},
+            ) == {key: expected}
 
-    refined = semantic_artifacts._refine_outcome_labels_for_definition(
-        definition=definition,
-        outcomes_by_output_id={
-            "left_stick:00001": "Upward F-Tilt",
-            "left_stick:00002": "Upward F-Tilt",
-            "left_stick:00003": "Upward F-Tilt",
-        },
-        effective_output_by_id=outputs,
+
+def test_shipped_side_attack_labels_match_unrestricted_standing_maps() -> None:
+    from dataset_compiler.png_fixtures import read_png_image
+
+    root = _repo_root() / "data/source/IO Stick Maps/IO Stick Maps/Grounded Attacks/Maps"
+    root = root / "Without Restrictor Gate/Standing"
+    if not root.is_dir():
+        pytest.skip("Requires the original I/O Stick Maps")
+    smash = read_png_image(root / "F-Smash Angle.png").pixels
+    raw = json.loads((COMMITTED_COMPILED_DATASET_DIR / "raw_to_effective.left_stick.json").read_text())
+    lookups = json.loads(
+        (COMMITTED_COMPILED_DATASET_DIR / "resolved_outcome_lookups.left_stick.json").read_text()
     )
-
-    assert refined["left_stick:00001"] == "F-Tilt"
-    assert refined["left_stick:00002"] == "Upward F-Tilt"
-    assert refined["left_stick:00003"] == "Downward F-Tilt"
-
-
-def test_neutral_f_smash_refinement_behavior_is_preserved() -> None:
-    from dataset_compiler import semantic_artifacts
-
-    definition = next(
-        item
-        for item in semantic_artifacts.SEMANTIC_MAP_DEFINITIONS
-        if item.map_variant_id == "grounded_attacks.standing.neutral"
-    )
-    outputs = {
-        "left_stick:00001": EffectiveOutput(
-            output_id="left_stick:00001",
-            input_source="LEFT_STICK",
-            effective_x=101,
-            effective_y=35,
-        ),
-        "left_stick:00002": EffectiveOutput(
-            output_id="left_stick:00002",
-            input_source="LEFT_STICK",
-            effective_x=101,
-            effective_y=-35,
-        ),
-        "left_stick:00003": EffectiveOutput(
-            output_id="left_stick:00003",
-            input_source="LEFT_STICK",
-            effective_x=102,
-            effective_y=0,
-        ),
-    }
-
-    refined = semantic_artifacts._refine_outcome_labels_for_definition(
-        definition=definition,
-        outcomes_by_output_id={
-            "left_stick:00001": "F-Smash",
-            "left_stick:00002": "F-Smash",
-            "left_stick:00003": "F-Smash",
-        },
-        effective_output_by_id=outputs,
-    )
-
-    assert refined["left_stick:00001"] == "Upward S-Smash"
-    assert refined["left_stick:00002"] == "Downward S-Smash"
-    assert refined["left_stick:00003"] == "F-Smash"
+    for context, image in (("neutral", "5 - Neutral.png"), ("forward", "6 - Forward.png")):
+        standing = read_png_image(root / image).pixels
+        lookup = next(
+            row for row in lookups["resolved_outcome_lookups"]
+            if row["map_variant_id"] == f"grounded_attacks.standing.{context}"
+        )
+        for point in raw["raw_to_effective"]:
+            x, y = point["raw_x"], point["raw_y"]
+            color = standing[255 - y][x]
+            direction = "Upward" if y > 128 else "Downward"
+            actual = lookup["outcomes_by_output_id"][point["output_id"]]
+            if color == "#CC0000":
+                expected = f"{direction} F-Tilt"
+            elif color == "#FF0000":
+                expected = "F-Tilt"
+            elif color == "#990000":
+                angle_color = smash[255 - y][x]
+                assert angle_color in {"#660000", "#990000"}
+                expected = f"{direction} S-Smash" if angle_color == "#660000" else "F-Smash"
+            else:
+                assert not actual.endswith(("F-Tilt", "S-Smash", "F-Smash"))
+                continue
+            assert actual == expected, (context, x, y)
 
 
 def test_semantic_artifact_audit_reports_failed_invariants_for_candidate_drift(
@@ -2578,16 +2559,16 @@ def _assert_frame_one_special_artifacts(
 
 
 def _assert_preexisting_semantic_artifact_bytes(output_root: Path) -> None:
-    # Snapshotted from the source baseline before F1 promotion.
+    # Non-special baseline, including the standing side-attack angle correction.
     expected = (
         ("map_variants", "map_variant_id", EXPECTED_SPECIAL_MAP_IDS,
          "44950fe110eb60504678ac728fbfd6d8ff16a0dfde45e04729232181b0d61422"),
         ("resolved_outcome_lookups", "map_variant_id", EXPECTED_SPECIAL_MAP_IDS,
-         "e434a71a74273057dade9f8568dce44ce26db7b1915864b1220f755d4064e1bf"),
+         "71adb2ed24d9bdb31f21ffd99e6375b06865f7adea33f2c3770767beb8f34555"),
         ("semantic_sources", "registry_id", EXPECTED_SPECIAL_REGISTRY_IDS,
          "1d1d8423619034c79e61c405c35ceedc9a06ac70739ca19b040959f00c4d4f82"),
         ("semantic_memberships", "registry_id", EXPECTED_SPECIAL_REGISTRY_IDS,
-         "d7c84628431a6af3d764fd80aee586025a3d4965f9b6e8002feddc97a3ff1750"),
+         "c437fd31a8708eda30837fa2703321fa8d7c5c47996d0d5458f4e15b6f0f9ac4"),
         ("semantic_source_candidates", "map_variant_id", EXPECTED_SPECIAL_MAP_IDS,
          "737b74f58e8d0ad855e27c0974390d56f1659b7669ddb30e00b1fa1bf56985ba"),
     )
@@ -3392,7 +3373,7 @@ def _assert_semantic_artifact_audit_invariants(
         "5985f597976b672df08da59d66b9db59a860e3fb39f46d336b554778f810cbbd"
     )
     assert semantic_artifact_audit["promoted_membership_ids_sha256"] == (
-        "33069c1c4f190eb33671cb554459df89ca3f0179047af0f6dff4a7c40de87b83"
+        "c8fc3ca1c119866e1b916cb988b18d7726eaf899440fb355672d8fcb73c06587"
     )
     assert semantic_artifact_audit["no_smash_baseline"] == {
         "registry_id": EXPECTED_NO_SMASH_REGISTRY_ID,

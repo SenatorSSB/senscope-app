@@ -151,7 +151,17 @@ describe("resolveGroundedAttackStandingNeutral", () => {
     expect(straightFTilt.refinement).toBeNull();
   });
 
-  it("keeps absolute-angle mode as runtime default and exposes side-relative mode explicitly for diagnostics", () => {
+  it.each([-1, 1])("measures both side attacks from the pressed horizontal, sign %i", (sign) => {
+    expect(resolveLabel(sign * 55, 23)).toBe("F-Tilt");
+    expect(resolveLabel(sign * 55, 24)).toBe("Upward F-Tilt");
+    expect(resolveLabel(sign * 87, -25)).toBe("F-Tilt");
+    expect(resolveLabel(sign * 87, -27)).toBe("Downward F-Tilt");
+    expect(resolveLabel(sign * 118, 32)).toBe("F-Smash");
+    expect(resolveLabel(sign * 118, 34)).toBe("Upward S-Smash");
+    expect(resolveLabel(sign * 118, -34)).toBe("Downward S-Smash");
+  });
+
+  it("reserves absolute-angle mode for legacy comparisons", () => {
     const absolute = resolveGroundedAttackStandingNeutral(
       {
         effective_x: -127,
@@ -173,7 +183,7 @@ describe("resolveGroundedAttackStandingNeutral", () => {
 
     expect(absolute.sourceLabel).toBe("Upward S-Smash");
     expect(sideRelative.sourceLabel).toBe("F-Smash");
-    expect(defaultMode.sourceLabel).toBe(absolute.sourceLabel);
+    expect(defaultMode.sourceLabel).toBe(sideRelative.sourceLabel);
   });
 
   it("does not encode output_id membership in resolver rows", () => {

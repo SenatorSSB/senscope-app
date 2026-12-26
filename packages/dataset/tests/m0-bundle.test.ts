@@ -248,7 +248,7 @@ describe("committed M0 dataset bundle", () => {
     expect(dataset.resolvedOutcomeLookups).toHaveLength(40);
     expect(dataset.semanticFixtureResults).toHaveLength(37);
     expect(dataset.semanticSources).toHaveLength(40);
-    expect(dataset.semanticMemberships).toHaveLength(227);
+    expect(dataset.semanticMemberships).toHaveLength(230);
     expect(dataset.semanticSourceCandidates).toHaveLength(40);
     expect(dataset.workbookMagnitudeVerification).toMatchObject({
       mismatch_count: 0,
@@ -633,7 +633,7 @@ describe("committed M0 dataset bundle", () => {
         "grounded_attacks_standing_forward_left_stick",
         ...specialRegistryIds
       ],
-      expectedMembershipCount: 227,
+      expectedMembershipCount: 230,
       expectedMembershipCountByRegistryId: {
         standing_grounded_movement_ground_tap_jump_off_left_stick: 5,
         standing_grounded_movement_ground_tap_jump_on_left_stick: 7,
@@ -663,7 +663,7 @@ describe("committed M0 dataset bundle", () => {
         aerial_movement_general_tap_jump_off_left_stick: 4,
         aerial_movement_general_tap_jump_on_left_stick: 5,
         aerial_movement_airborne_run_off_first_4f_left_stick: 6,
-        grounded_attacks_standing_forward_left_stick: 10,
+        grounded_attacks_standing_forward_left_stick: 13,
         ...Object.fromEntries(specialRegistryIds.map((id) => [id, 5]))
       },
       expectedNoSmashOutputIdCount: 3538,
@@ -1024,7 +1024,7 @@ function assertSemanticCandidateInventoryInvariants(dataset: IndexedDataset): vo
 
   expect(candidates).toHaveLength(40);
   expect(dataset.semanticSources).toHaveLength(40);
-  expect(dataset.semanticMemberships).toHaveLength(227);
+  expect(dataset.semanticMemberships).toHaveLength(230);
   expect(promotedCandidates).toHaveLength(40);
   expect(unpromotedCandidates).toHaveLength(0);
 

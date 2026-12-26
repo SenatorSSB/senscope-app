@@ -26,7 +26,7 @@ const pythonHelper = fileURLToPath(new URL("../evaluate_right_stick_aerial.py", 
 const geometryPath = "data/compiled/ssbu-13.0.1-gc-right-stick/geometry.v1.json";
 const pins = {
   [groundedAttackWorkbook]: "0e658673187134150b6bccf0c57da1da6efbbbeaa9ff904c6d64db8e723601d5",
-  [neutralSources[1]]: "fd06c67bce40be6a398c9ba52e72a0f71a853dbf46a8b01b3bd287fc0989bbfb",
+  [neutralSources[1]]: "aacbf51f2f26e282376a9602b7f80575273ee04bd528432f652d623c445781fc",
   [neutralSources[2]]: "219aa444f6225276be4a001ddc1ee26e0f129c350282f0efc6d0dac72f8444f1",
   [neutralSources[3]]: "39c007370e6b74c87711bb419c5eb59ed819e06c82df196edc9940a6334c639b",
   [neutralSources[4]]: "84d0313c58294d7d591980d1b671567e951e3637e4682a0fd64c11bb282e9546",

@@ -135,7 +135,7 @@ describe("groundedAttackStandingNeutralCleanSourceComparison", () => {
 
   it("reports mismatch samples with expected/actual labels and rule metadata", () => {
     const dataset = createDataset({
-      effectiveOutputs: [effectiveOutput("left_stick:00002", -102, 34)]
+      effectiveOutputs: [effectiveOutput("left_stick:00002", -102, 28)]
     });
 
     const comparison = compareGroundedAttackStandingNeutralAgainstCleanExpectedSource({
@@ -167,7 +167,7 @@ describe("groundedAttackStandingNeutralCleanSourceComparison", () => {
     expect(comparison.mismatchSamples[0]).toMatchObject({
       outputId: "left_stick:00002",
       effectiveX: -102,
-      effectiveY: 34,
+      effectiveY: 28,
       expectedFixtureLabel: "Upward S-Smash",
       actualRuleLabel: "F-Smash",
       actualRuleId: "grounded_attacks.standing.neutral.row_18"

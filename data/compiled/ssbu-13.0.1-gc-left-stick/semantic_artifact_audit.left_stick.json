@@ -22,7 +22,7 @@
     },
     {
       "check_id": "promoted_semantic_membership_count_matches_expected_baseline",
-      "message": "Promoted semantic membership count matches expected baseline 227.",
+      "message": "Promoted semantic membership count matches expected baseline 230.",
       "status": "passed"
     },
     {
@@ -134,8 +134,8 @@
     "Audit report is non-authoritative and does not promote semantic sources or memberships.",
     "Any future promotion requires explicit domain/source-authority approval."
   ],
-  "promoted_membership_ids_sha256": "33069c1c4f190eb33671cb554459df89ca3f0179047af0f6dff4a7c40de87b83",
-  "promoted_semantic_membership_count": 227,
+  "promoted_membership_ids_sha256": "c8fc3ca1c119866e1b916cb988b18d7726eaf899440fb355672d8fcb73c06587",
+  "promoted_semantic_membership_count": 230,
   "promoted_semantic_source_count": 40,
   "promoted_source_keys": [
     {

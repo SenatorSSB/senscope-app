@@ -36,6 +36,26 @@ function inputButton(page: Page, id: string) {
   });
 }
 
+test("Standing attacks show the same signed angles as coordinate search", async ({ page }) => {
+  await page.setViewportSize({ width: 1440, height: 900 });
+  await openNewModifierStudy(page, "Side angles");
+  await page.getByLabel("Edit all nine independently").check();
+  const preview = page.locator(".design-point-outcome strong");
+  const point = async (x: number, y: number, outcome: string) => {
+    await page.getByLabel("X offset", { exact: true }).fill(String(x));
+    await page.getByLabel("Y offset", { exact: true }).fill(String(y));
+    await expect(preview).toContainText(outcome);
+  };
+  await point(53, -27, "Downward F-Tilt");
+  await chooseTaxonomyOption(page, "Color map", ["Attacks", "Standing"], "source:grounded_attacks_standing_forward_left_stick");
+  await expect(preview).toContainText("Downward F-Tilt");
+  await point(-66, 30, "Upward S-Smash");
+  await point(-66, -30, "Downward S-Smash");
+  await chooseTaxonomyOption(page, "Goal", forwardAttack, "target-source-backed-grounded-attacks-standing-forward-left-stick-downward-f-tilt");
+  await page.getByRole("button", { name: "Find coordinates", exact: true }).click();
+  await expect(page.getByText(/5,?280 coordinates match this query/)).toBeVisible();
+});
+
 test("Browse map and goal taxonomy and compare complete goal sets", async ({ page }, info) => {
   await page.setViewportSize({ width: 1440, height: 900 });
   await openNewModifierStudy(page, "Tilt");

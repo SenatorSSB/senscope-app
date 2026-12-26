@@ -195,7 +195,7 @@ export function compareGroundedAttackStandingNeutralAgainstCleanExpectedSource(a
       },
       { angleMode: "side_relative" }
     );
-    if (expectedLabel !== null && expectedLabel === absoluteResolved.sourceLabel) {
+    if (expectedLabel !== null && expectedLabel === sideRelativeResolved.sourceLabel) {
       matchedOutputIdCount += 1;
       continue;
     }

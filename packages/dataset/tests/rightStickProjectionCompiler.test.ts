@@ -94,7 +94,14 @@ describe("D-095 compiler approval oracles", () => {
   it("pins and recomputes all 30 partitions and all 21 General Airborne predicate sets from reachable IDs", () => {
     expect(sha256(readFileSync(join(repo, oraclePath)))).toBe("585f441d914c7f2c682d802074b2368ece6973b7d4ca543b0e68008ac85cd468");
     for (const [path, digest] of Object.entries(oracle.source_sha256)) {
-      verifyProjectionReference(repo, path, String(digest));
+      // The dated replay predates the standing-angle correction. Keep its
+      // source pin and verify the replacement resolver separately.
+      if (path === "apps/web/src/realization/groundedAttackStandingNeutralResolver.ts") {
+        expect(digest).toBe("fd06c67bce40be6a398c9ba52e72a0f71a853dbf46a8b01b3bd287fc0989bbfb");
+        verifyProjectionReference(repo, path, "aacbf51f2f26e282376a9602b7f80575273ee04bd528432f652d623c445781fc");
+      } else {
+        verifyProjectionReference(repo, path, String(digest));
+      }
     }
     const settings = rightStickSettingSchema.options;
     const ids = new Set<string>();
@@ -127,6 +134,7 @@ describe("D-095 compiler approval oracles", () => {
         if (p.kind === "CONDITIONAL_LEFT_RULE_PREDICTION") {
           expect(Object.keys(p.winner_by_output_id)).toEqual(outputIds);
           const expected = expectedPartitions(p);
+          const replayLabels = new Map<string, string>();
           const byId = new Map(p.rules.map((rule) => [rule.rule_id, rule]));
           const labels = p.prediction_partitions.map((partition) => partition.label);
           expect(new Set(labels).size).toBe(labels.length);
@@ -137,6 +145,15 @@ describe("D-095 compiler approval oracles", () => {
               throw new Error(`Invalid rule/partition reference at ${p.projection_id} ${x},${y}`);
             }
             if (p.context.family === "STANDING_NEUTRAL_ATTACK") {
+              // Check every projected side tilt against the angular boundary
+              // independently. Reconstruct the old grouping only for comparison
+              // with the pre-correction replay, including its original ID hashes.
+              if (winner.label.endsWith("F-Tilt")) {
+                const angled = Math.abs(y) >= 24 && Math.abs(y) >= Math.abs(x) * Math.tan(0.28);
+                const label = angled ? (y > 0 ? "Upward F-Tilt" : "Downward F-Tilt") : "F-Tilt";
+                expect(winner.label).toBe(label);
+                if (angled && Math.abs(y) < 35) replayLabels.set(outputIds[index]!, "F-Tilt");
+              }
               const pair = { effective_x: x, effective_y: y };
               const withGuard = resolveGroundedAttackStandingNeutral(pair);
               const r = resolveGroundedAttackStandingNeutral(pair, { tiltSideConeGuardEnabled: false });
@@ -174,7 +191,9 @@ describe("D-095 compiler approval oracles", () => {
             const rule = p.rules.find((candidate) => candidate.label === partition.label)!;
             const key = p.context.family === "AERIAL_ATTACK" ? rule.branch : partition.label;
             const metrics = actual(selected);
-            expect(metrics, `${p.projection_id} ${partition.label}`).toEqual(expected[key]);
+            const replay = replayLabels.size === 0 ? metrics : actual(outputIds.filter((id) =>
+              (replayLabels.get(id) ?? p.winner_by_output_id[id]?.label) === partition.label));
+            expect(replay, `${p.projection_id} ${partition.label}`).toEqual(expected[key]);
             expect(selected.every((id) => p.winner_by_output_id[id]?.prediction_partition_id === partition.prediction_partition_id)).toBe(true);
             expect(partition).toMatchObject({
               output_id_count: metrics.output_ids,

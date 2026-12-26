@@ -305,7 +305,7 @@ export function validateGroundedAttackStandingNeutralRuleCompiledLookup(args: {
       },
       sideRelativeResolverOptions
     );
-    const actualRuleLabel = absoluteResolved.sourceLabel;
+    const actualRuleLabel = sideRelativeResolved.sourceLabel;
     const expectedFixtureLabel =
       fixtureLookup?.outcomes_by_output_id[outputId] ?? null;
     const rawSources = rawSourcesByOutputId.get(outputId) ?? [];

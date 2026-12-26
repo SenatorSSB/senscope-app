@@ -13,7 +13,7 @@ import {
 } from "@senscope/domain";
 import { loadRightStickGeometryBundle } from "./rightStickGeometry.js";
 
-const artifactSha256 = "2e302bae6f77b0e5c790bce42d3ace5ef8fc57bd7adee0c109e45dd61cd61361";
+const artifactSha256 = "e45e89d4e5288c27309da45a0b1bfa091df34ad4cb2cc2609685304939edf951";
 
 type Selection = Readonly<{
   setting: RightStickSetting;

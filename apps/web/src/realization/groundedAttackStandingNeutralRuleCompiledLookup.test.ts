@@ -91,7 +91,7 @@ describe("groundedAttackStandingNeutralRuleCompiledLookup", () => {
     const dataset = createDataset({
       effectiveOutputs: [
         effectiveOutput("left_stick:00001", 0, 0),
-        effectiveOutput("left_stick:00002", -102, 34)
+        effectiveOutput("left_stick:00002", -102, 28)
       ],
       mapVariants: [semanticSourceNeutralMapVariant()],
       semanticFixtureResults: [semanticSourceNeutralFixtureResult()],
@@ -126,7 +126,7 @@ describe("groundedAttackStandingNeutralRuleCompiledLookup", () => {
     expect(validation.mismatchSamples[0]).toMatchObject({
       outputId: "left_stick:00002",
       effectiveX: -102,
-      effectiveY: 34,
+      effectiveY: 28,
       expectedFixtureLabel: "Upward S-Smash",
       actualRuleLabel: "F-Smash",
       actualRuleId: "grounded_attacks.standing.neutral.row_18",
@@ -140,14 +140,14 @@ describe("groundedAttackStandingNeutralRuleCompiledLookup", () => {
         yLteNeg35: false,
         absoluteAngleGte028: true,
         absoluteAngleLteNeg028: false,
-        sideRelativeAngleGte028: true,
+        sideRelativeAngleGte028: false,
         sideRelativeAngleLteNeg028: false
       },
       sideRelativeComparison: {
         ruleLabel: "F-Smash",
         ruleId: "grounded_attacks.standing.neutral.row_18",
         predicateKey: "f_smash_abs_x_gte_102",
-        differsFromAbsolute: false,
+        differsFromAbsolute: true,
         matchesExpectedFixture: false
       }
     });
@@ -169,7 +169,7 @@ describe("groundedAttackStandingNeutralRuleCompiledLookup", () => {
     ).toBe(0);
     expect(
       validation.mismatchDiagnostics.sideRelativeComparison.differsFromAbsoluteCount
-    ).toBe(0);
+    ).toBe(1);
     expect(validation.mismatchDiagnostics.sideRelativeComparison.angleGateThresholdRad).toBe(
       0.28
     );

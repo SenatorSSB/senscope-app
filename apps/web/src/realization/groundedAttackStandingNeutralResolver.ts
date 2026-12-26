@@ -277,13 +277,11 @@ function predicateMatches(args: {
     case "upward_f_tilt_angle_gate":
       return (
         decisionLayer === "angle_refinement" &&
-        effectiveY >= 35 &&
         angleFromHorizontalRad >= thresholds.attackS3StickDirHi
       );
     case "downward_f_tilt_angle_gate":
       return (
         decisionLayer === "angle_refinement" &&
-        effectiveY <= -35 &&
         angleFromHorizontalRad <= thresholds.attackS3StickDirLw
       );
     case "f_smash_abs_x_gte_102":
@@ -291,13 +289,11 @@ function predicateMatches(args: {
     case "upward_s_smash_angle_gate":
       return (
         decisionLayer === "angle_refinement" &&
-        effectiveY >= 35 &&
         angleFromHorizontalRad >= thresholds.attackS4StickDirHi
       );
     case "downward_s_smash_angle_gate":
       return (
         decisionLayer === "angle_refinement" &&
-        effectiveY <= -35 &&
         angleFromHorizontalRad <= thresholds.attackS4StickDirLw
       );
   }
@@ -410,9 +406,11 @@ function resolveAngleFromHorizontal(args: {
   absoluteX: number;
   angleMode?: GroundedAttackStandingNeutralAngleMode | undefined;
 }): number {
-  return args.angleMode === "side_relative"
-    ? Math.atan2(args.effectiveY, args.absoluteX)
-    : Math.atan2(args.effectiveY, args.effectiveX);
+  // The angle thresholds apply after the vertical deadzone. Measure from
+  // the side being pressed. Absolute mode is for legacy comparisons only.
+  if (Math.abs(args.effectiveY) < 24) return 0;
+  const horizontal = args.angleMode === "absolute" ? args.effectiveX : args.absoluteX;
+  return Math.atan2(args.effectiveY, horizontal);
 }
 
 function resolveBoundaryMode(

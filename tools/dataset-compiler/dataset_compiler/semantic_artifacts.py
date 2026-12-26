@@ -837,7 +837,7 @@ PROMOTED_SEMANTIC_SOURCE_KEYS: frozenset[tuple[str, str]] = frozenset(
     }
 )
 EXPECTED_PROMOTED_SEMANTIC_SOURCE_COUNT = len(PROMOTED_SEMANTIC_SOURCE_KEYS)
-EXPECTED_PROMOTED_SEMANTIC_MEMBERSHIP_COUNT = 227
+EXPECTED_PROMOTED_SEMANTIC_MEMBERSHIP_COUNT = 230
 WALKING_NON_EDGE_FUSED_LABEL = "Walk / Turnaround"
 WALKING_NON_EDGE_COLOR_LABEL_OVERRIDES: dict[str, str] = {
     "#000000": "Deadzone",
@@ -3053,42 +3053,29 @@ def _refine_outcome_labels_for_definition(
     outcomes_by_output_id: dict[str, str],
     effective_output_by_id: dict[str, EffectiveOutput],
 ) -> dict[str, str]:
-    if definition.map_variant_id != "grounded_attacks.standing.neutral":
+    if definition.map_variant_id not in {
+        "grounded_attacks.standing.neutral",
+        "grounded_attacks.standing.forward",
+    }:
         return outcomes_by_output_id
 
-    # Workbook Standing rows for neutral angled variants use ±0.28 direction
-    # thresholds (effective_y ±35 with angle gate). The PNG legend colors group
-    # only the "upward" labels, so we refine by effective output components.
-    refined: dict[str, str] = {}
-    for output_id, outcome_label in outcomes_by_output_id.items():
+    # Standing selects the base action. The tilt legend uses one color for
+    # both angles, and F-Smash Angle is a separate map. Preserve the base
+    # selected by each context, including Forward's held-stick behavior.
+    refined = outcomes_by_output_id.copy()
+    for output_id, label in outcomes_by_output_id.items():
+        if label not in {"F-Tilt", "Upward F-Tilt", "F-Smash"}:
+            continue
         output = effective_output_by_id[output_id]
-        refined_label = outcome_label
-
-        if outcome_label == "F-Smash":
-            if _is_upward_angled_side_attack(output):
-                refined_label = "Upward S-Smash"
-            elif _is_downward_angled_side_attack(output):
-                refined_label = "Downward S-Smash"
-        elif outcome_label == "Upward F-Tilt":
-            if _is_upward_angled_side_attack(output):
-                refined_label = "Upward F-Tilt"
-            elif _is_downward_angled_side_attack(output):
-                refined_label = "Downward F-Tilt"
-            else:
-                refined_label = "F-Tilt"
-
-        refined[output_id] = refined_label
-
+        x, y = abs(output.effective_x), output.effective_y
+        # Both attack_s3_stick_dir and attack_s4_stick_dir use ±0.28 radians.
+        # Measure from the horizontal on either side, outside the Y deadzone.
+        tilted = abs(y) >= 24 and math.atan2(abs(y), x) >= 0.28
+        if label == "F-Smash":
+            if tilted:
+                refined[output_id] = "Upward S-Smash" if y > 0 else "Downward S-Smash"
+        elif tilted:
+            refined[output_id] = "Upward F-Tilt" if y > 0 else "Downward F-Tilt"
+        else:
+            refined[output_id] = "F-Tilt"
     return refined
-
-
-def _is_upward_angled_side_attack(output: EffectiveOutput) -> bool:
-    return output.effective_y >= 35 and _angle_from_horizontal(output) >= 16.04282
-
-
-def _is_downward_angled_side_attack(output: EffectiveOutput) -> bool:
-    return output.effective_y <= -35 and _angle_from_horizontal(output) <= -16.04282
-
-
-def _angle_from_horizontal(output: EffectiveOutput) -> float:
-    return math.degrees(math.atan2(output.effective_y, output.effective_x))

@@ -325,7 +325,7 @@ describe("deriveNoSmashGroundedAttackOutputIds", () => {
     );
 
     expect(datasetBacked.semanticSources).toHaveLength(40);
-    expect(datasetBacked.semanticMemberships).toHaveLength(227);
+    expect(datasetBacked.semanticMemberships).toHaveLength(230);
     expect(membership?.registry_id).toBe(
       "no_smash_grounded_attacks_standing_neutral_left_stick"
     );

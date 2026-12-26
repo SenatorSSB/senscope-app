@@ -13,36 +13,36 @@ describe("groundedAttackStandingNeutralMismatchDiagnostics", () => {
         effectiveX: -90,
         effectiveY: 40,
         expectedFixtureLabel: "Upward F-Tilt",
-        absoluteLabel: "F-Tilt",
-        absoluteRuleId: "grounded_attacks.standing.neutral.row_15",
-        absolutePredicateKey: "f_tilt_abs_x_gte_30",
-        sideRelativeLabel: "Upward F-Tilt",
-        sideRelativeRuleId: "grounded_attacks.standing.neutral.row_16",
-        sideRelativePredicateKey: "upward_f_tilt_angle_gate"
+        sideRelativeLabel: "F-Tilt",
+        sideRelativeRuleId: "grounded_attacks.standing.neutral.row_15",
+        sideRelativePredicateKey: "f_tilt_abs_x_gte_30",
+        absoluteLabel: "Upward F-Tilt",
+        absoluteRuleId: "grounded_attacks.standing.neutral.row_16",
+        absolutePredicateKey: "upward_f_tilt_angle_gate"
       }),
       createMismatchSample({
         outputId: "left_stick:00011",
         effectiveX: -95,
         effectiveY: 45,
         expectedFixtureLabel: "Upward F-Tilt",
-        absoluteLabel: "F-Tilt",
-        absoluteRuleId: "grounded_attacks.standing.neutral.row_15",
-        absolutePredicateKey: "f_tilt_abs_x_gte_30",
-        sideRelativeLabel: "Upward F-Tilt",
-        sideRelativeRuleId: "grounded_attacks.standing.neutral.row_16",
-        sideRelativePredicateKey: "upward_f_tilt_angle_gate"
+        sideRelativeLabel: "F-Tilt",
+        sideRelativeRuleId: "grounded_attacks.standing.neutral.row_15",
+        sideRelativePredicateKey: "f_tilt_abs_x_gte_30",
+        absoluteLabel: "Upward F-Tilt",
+        absoluteRuleId: "grounded_attacks.standing.neutral.row_16",
+        absolutePredicateKey: "upward_f_tilt_angle_gate"
       }),
       createMismatchSample({
         outputId: "left_stick:00012",
         effectiveX: 102,
         effectiveY: 40,
         expectedFixtureLabel: "Upward S-Smash",
-        absoluteLabel: "F-Smash",
-        absoluteRuleId: "grounded_attacks.standing.neutral.row_18",
-        absolutePredicateKey: "f_smash_abs_x_gte_102",
-        sideRelativeLabel: "Upward S-Smash",
-        sideRelativeRuleId: "grounded_attacks.standing.neutral.row_19",
-        sideRelativePredicateKey: "upward_s_smash_angle_gate"
+        sideRelativeLabel: "F-Smash",
+        sideRelativeRuleId: "grounded_attacks.standing.neutral.row_18",
+        sideRelativePredicateKey: "f_smash_abs_x_gte_102",
+        absoluteLabel: "Upward S-Smash",
+        absoluteRuleId: "grounded_attacks.standing.neutral.row_19",
+        absolutePredicateKey: "upward_s_smash_angle_gate"
       })
     ];
 
@@ -79,7 +79,7 @@ describe("groundedAttackStandingNeutralMismatchDiagnostics", () => {
     expect(diagnostics.sideRelativeComparison).toMatchObject({
       evaluatedMismatchCount: 3,
       differsFromAbsoluteCount: 3,
-      matchesExpectedFixtureCount: 3
+      matchesExpectedFixtureCount: 0
     });
   });
 
@@ -89,12 +89,12 @@ describe("groundedAttackStandingNeutralMismatchDiagnostics", () => {
       effectiveX: -80,
       effectiveY: -40,
       expectedFixtureLabel: "Downward F-Tilt",
-      absoluteLabel: "F-Tilt",
-      absoluteRuleId: "grounded_attacks.standing.neutral.row_15",
-      absolutePredicateKey: "f_tilt_abs_x_gte_30",
-      sideRelativeLabel: "Downward F-Tilt",
-      sideRelativeRuleId: "grounded_attacks.standing.neutral.row_17",
-      sideRelativePredicateKey: "downward_f_tilt_angle_gate"
+      sideRelativeLabel: "F-Tilt",
+      sideRelativeRuleId: "grounded_attacks.standing.neutral.row_15",
+      sideRelativePredicateKey: "f_tilt_abs_x_gte_30",
+      absoluteLabel: "Downward F-Tilt",
+      absoluteRuleId: "grounded_attacks.standing.neutral.row_17",
+      absolutePredicateKey: "downward_f_tilt_angle_gate"
     });
 
     expect(sample).toMatchObject({
@@ -118,11 +118,11 @@ describe("groundedAttackStandingNeutralMismatchDiagnostics", () => {
         sideRelativeAngleLteNeg028: true
       },
       sideRelativeComparison: {
-        ruleLabel: "Downward F-Tilt",
-        ruleId: "grounded_attacks.standing.neutral.row_17",
-        predicateKey: "downward_f_tilt_angle_gate",
+        ruleLabel: "F-Tilt",
+        ruleId: "grounded_attacks.standing.neutral.row_15",
+        predicateKey: "f_tilt_abs_x_gte_30",
         differsFromAbsolute: true,
-        matchesExpectedFixture: true
+        matchesExpectedFixture: false
       }
     });
     expect(sample.absoluteAngleRad).toBeCloseTo(-2.677945044588987, 10);

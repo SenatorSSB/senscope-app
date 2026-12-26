@@ -1,7 +1,7 @@
 import type { GroundedAttackStandingNeutralResolvedOutcome } from "./groundedAttackStandingNeutralResolver";
 
 const ANGLE_GATE_THRESHOLD_RAD = 0.28;
-const SIDE_ATTACK_Y_THRESHOLD = 35;
+const WORKBOOK_Y_REFERENCE = 35;
 const TILT_Y_BOUNDARY = 30;
 const BACK_X_U_TILT_BOUNDARY = -27;
 const BACK_X_D_TILT_BOUNDARY = -40;
@@ -241,9 +241,9 @@ export function buildGroundedAttackStandingNeutralMismatchSample(args: {
     effectiveY: args.effectiveY,
     expectedFixtureLabel: args.expectedFixtureLabel,
     expectedLabelResolution: args.expectedLabelResolution ?? "lookup_majority",
-    actualRuleLabel: args.absoluteResolved.sourceLabel,
-    actualRuleId: args.absoluteResolved.ruleId,
-    actualPredicateKey: args.absoluteResolved.predicateKey,
+    actualRuleLabel: args.sideRelativeResolved.sourceLabel,
+    actualRuleId: args.sideRelativeResolved.ruleId,
+    actualPredicateKey: args.sideRelativeResolved.predicateKey,
     rawSources: args.rawSources ?? [],
     rawOverrideInvolved: args.rawOverrideInvolved ?? false,
     predicateActivation: {
@@ -274,8 +274,8 @@ export function buildGroundedAttackStandingNeutralMismatchSample(args: {
     thresholdComparisons: {
       absXGte30: absX >= SIDE_ATTACK_F_TILT_X_THRESHOLD,
       absXGte102: absX >= SIDE_ATTACK_S_SMASH_X_THRESHOLD,
-      yGte35: args.effectiveY >= SIDE_ATTACK_Y_THRESHOLD,
-      yLteNeg35: args.effectiveY <= -SIDE_ATTACK_Y_THRESHOLD,
+      yGte35: args.effectiveY >= WORKBOOK_Y_REFERENCE,
+      yLteNeg35: args.effectiveY <= -WORKBOOK_Y_REFERENCE,
       absoluteAngleGte028: absoluteAngleRad >= ANGLE_GATE_THRESHOLD_RAD,
       absoluteAngleLteNeg028: absoluteAngleRad <= -ANGLE_GATE_THRESHOLD_RAD,
       sideRelativeAngleGte028: sideRelativeAngleRad >= ANGLE_GATE_THRESHOLD_RAD,
@@ -307,10 +307,10 @@ function classifyXSign(effectiveX: number): GroundedAttackStandingNeutralMismatc
 function classifyEffectiveYBand(
   effectiveY: number
 ): GroundedAttackStandingNeutralMismatchEffectiveYBand {
-  if (effectiveY <= -SIDE_ATTACK_Y_THRESHOLD) {
+  if (effectiveY <= -WORKBOOK_Y_REFERENCE) {
     return "y_lte_neg_35";
   }
-  if (effectiveY >= SIDE_ATTACK_Y_THRESHOLD) {
+  if (effectiveY >= WORKBOOK_Y_REFERENCE) {
     return "y_gte_35";
   }
   return "y_between_neg_34_and_pos_34";
@@ -322,15 +322,10 @@ function classifySideAngleClass(args: {
 }): GroundedAttackStandingNeutralSideAngleClass {
   if (
     args.absX >= SIDE_ATTACK_F_TILT_X_THRESHOLD &&
-    args.effectiveY >= SIDE_ATTACK_Y_THRESHOLD
+    Math.abs(args.effectiveY) >= 24 &&
+    Math.atan2(Math.abs(args.effectiveY), args.absX) >= ANGLE_GATE_THRESHOLD_RAD
   ) {
-    return "upward_side_angle_region";
-  }
-  if (
-    args.absX >= SIDE_ATTACK_F_TILT_X_THRESHOLD &&
-    args.effectiveY <= -SIDE_ATTACK_Y_THRESHOLD
-  ) {
-    return "downward_side_angle_region";
+    return args.effectiveY > 0 ? "upward_side_angle_region" : "downward_side_angle_region";
   }
   return "non_side_angle_region";
 }

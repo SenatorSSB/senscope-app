@@ -271,8 +271,11 @@ describe("target requirement presets", () => {
         )
       ).sort()
     ).toEqual([...dashToRunCandidateMapVariantIds].sort());
-    expect(forwardPresets.length).toBe(10);
-    expect(new Set(forwardOutcomeLabels).size).toBe(10);
+    expect(forwardPresets).toHaveLength(13);
+    expect(new Set(forwardOutcomeLabels).size).toBe(13);
+    expect(forwardOutcomeLabels).toEqual(expect.arrayContaining([
+      "Upward F-Tilt", "Downward F-Tilt", "Upward S-Smash", "Downward S-Smash"
+    ]));
     expect(forwardInclusionPairs).toEqual(
       Array.from(new Set(forwardInclusionPairs))
     );
