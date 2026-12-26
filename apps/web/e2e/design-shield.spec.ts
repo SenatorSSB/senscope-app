@@ -52,7 +52,7 @@ test("Inspect shield equality on each axis and combine two exclusions with separ
   await add.click();
   await chooseGoal(page, "Goal 4", neutralAttack, "F-Tilt");
   await find.click();
-  await expect(page.getByText("2,928 coordinates match this query.", {exact:true})).toBeVisible();
+  await expect(page.getByText("2,448 coordinates match this query.", {exact:true})).toBeVisible();
   await chooseGoal(page, "Goal 2", ["Shield"], "Roll");
   await find.click();
   await expect(page.getByText("No coordinate meets every goal.", {exact:true})).toBeVisible();

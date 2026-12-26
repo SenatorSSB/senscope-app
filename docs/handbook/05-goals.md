@@ -55,7 +55,7 @@ Start on the **left stick** in Design. Choose the modifier direction you want to
 ![The six Shield goals appear together. Avoid both is marked 1 and Find coordinates is marked 2.](images/shield-goals.png)
 
 1. Under **Design from a Smash goal**, choose **Shield → Avoid both**. To avoid just one action, choose **No roll** or **No spot dodge**. The other zone can still match.
-2. Select **Find coordinates**. With all positions available, **Avoid both** finds **22,563**. To narrow that down, leave **Tap Jump** off and add **Grounded movement → Standing → Ground → Walk** and **Attacks → Standing → Neutral stick → F-Tilt**. The same position now has three separate uses. The search finds **2,928** matches.
+2. Select **Find coordinates**. With all positions available, **Avoid both** finds **22,563**. To narrow that down, leave **Tap Jump** off and add **Grounded movement → Standing → Ground → Walk** and **Attacks → Standing → Neutral stick → F-Tilt**. The same position now has three separate uses. The search finds **2,448** matches.
 3. Choose **Shield** in **Color map category** to inspect your candidate. This switches the picture and keeps your goals. Choose **Selected goals → Selected goals together** to go back to the overlap.
 
 To see a point **outside** the search results, type **54** in X offset and **−60** in Y offset. This point is in the overlap between spot dodge and roll. Run **Find coordinates** again to restore a matching preview before applying.

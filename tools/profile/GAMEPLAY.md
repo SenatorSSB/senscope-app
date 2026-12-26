@@ -90,7 +90,7 @@ Use `x` and `y` for signed effective components or `absX` and `absY` for their s
 
 For GameCube-adapter left-stick searches, express the [shield regions](../../docs/dataset/SHIELD_LEFT_CONTRACT_V1.md) using the existing inclusive metric intervals. **No roll** from standing neutral uses `{"metric":"absX","min":0,"max":83}`. **No spot dodge** uses `{"metric":"y","min":-83,"max":120}`. Include both rows for **Avoid both**. These check the effective endpoint only. Input history, competing actions and subsequent rolls are outside this calculation. Shield membership keys are not CLI map IDs.
 
-Run `npm run --silent profile -- solve tools/profile/examples/shield.query.json --limit 1` for the standing Walk and neutral F-Tilt example. The two shield exclusions leave 2,928 positions. Of those, 122 tie at a maximum absolute X of 83.
+Run `npm run --silent profile -- solve tools/profile/examples/shield.query.json --limit 1` for the standing Walk and neutral F-Tilt example. The two shield exclusions leave 2,448 positions. Of those, 102 tie at a maximum absolute X of 83.
 
 For **No jump**, exclude all jump winners present in the selected movement map, including any buffered coyote jump. For **No coyote jump**, exclude only the exact **Buffered Coyote Jump** or **Coyote Jump** label for that context. Keep the settings, surface and animation frames explicit. For **Side-B (either strength)** and **No dash**, see the `anyOf` and `exclude` examples above.
 

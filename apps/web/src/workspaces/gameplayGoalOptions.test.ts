@@ -75,7 +75,7 @@ it("uses the standing-neutral exclusions together with Walk and a neutral F-Tilt
     goals.find(g => g.shortLabel === "Neutral · F-Tilt")!,
   ].map(query);
   const result = solveSingleSlotQuery(buildDesignerQuery(queries)!, base);
-  expect(result.feasible_count).toBe(2928);
+  expect(result.feasible_count).toBe(2448);
 });
 
 it("filters exact per-raw movement winners and unions the two Side-B strengths in each context", () => {

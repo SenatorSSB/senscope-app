@@ -1,5 +1,5 @@
 {
-  "note": "Checked Design point outcomes and the Standing attack goals in chapters 5 and 6. The Up tilt example still has 1,564 results and Mod1A at (59, -31) still gives a downward F-tilt. Existing pictures show unchanged controls and examples.",
+  "note": "Checked Neutral and Forward in Design. The straight F-Tilt, Walk and shield example in chapter 5 now has 2,448 matches. The Up tilt count, chapter 6 Mod1A coordinates and illustrated controls remain the same.",
   "sources": {
     "apps/web/src": "3bf01ee69108916b3de703e598e0833f0261b2f5afaf2165b22e17c91028a94c",
     "packages/controller-targets/src": "c1f7beb73e80d801ae369251e03ff635be136d70022d48c6b0306c9ca5a6f2ca",
