@@ -1,9 +1,9 @@
 {
-  "note": "Checked all 12 chapters and 30 illustrations in the production reader, including search, narrow screens and unsaved edits. Clarified starting layouts, B-Hop, profile backups and recovery.",
+  "note": "Checked Design point outcomes and the Standing attack goals in chapters 5 and 6. The Up tilt example still has 1,564 results and Mod1A at (59, -31) still gives a downward F-tilt. Existing pictures show unchanged controls and examples.",
   "sources": {
-    "apps/web/src": "ff4dae05c363d5a4742935fa214cba4a7ea4e8c736bbfb0325a2b835bdcfa4ae",
+    "apps/web/src": "3bf01ee69108916b3de703e598e0833f0261b2f5afaf2165b22e17c91028a94c",
     "packages/controller-targets/src": "c1f7beb73e80d801ae369251e03ff635be136d70022d48c6b0306c9ca5a6f2ca",
-    "packages/dataset/src": "2a4ce4de5e911f704283561b11807e65dde27a201bb2c1fdd0e00e8bf60737b3",
+    "packages/dataset/src": "76db14ce9d8cfe192c9421fd078a9db1ee256a7025638c04917a143516b3a8e6",
     "packages/domain/src": "8bdcb8fae068117b076770ec7f3c811ae9ab9280f9f2deff97af9e44cad77fbe",
     "packages/export-adapters/src": "8e06e6cf944bd2b47b94b424b7508e84b13dfb3ab156db53f2541ce721e23df8",
     "packages/glyph-device/src": "4b9cbfe845ab21befb0f38f202d04470eab1d49fa6a769731180b75381d7d41a",
