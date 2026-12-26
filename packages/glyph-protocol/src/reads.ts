@@ -156,6 +156,7 @@ export type RuntimeIdentity = Readonly<{
     token: bigint;
     backend: 8;
     context: 'configurator' | 'recovery';
+    wholeSet?: Readonly<{ stickClicks: boolean; animatedKeys: boolean }>;
     persistentIdentity: Readonly<{
         available: false;
         reason: string;
@@ -173,13 +174,18 @@ export function createRuntimeIdentityExchange(value: bigint): ReadExchange<Runti
         check(raw[5] === 2 && raw[6] === 72 && raw[7] === 0, 'Runtime Identity kind/extent mismatch.');
         if (new DataView(raw.buffer, raw.byteOffset, raw.byteLength).getBigUint64(8, true) !== requestToken)
             reject('WRONG_TOKEN', 'Runtime Identity token mismatch.');
-        // Decode historical zero-context captures for offline evidence only.
-        // Contract, Ultimate ABI, management protocol, capability and LE mask.
-        const expanded = [[1, 3, 4, 4, 0xff, 0x3f], [2, 3, 5, 1, 1, 0]].some(marker => marker.every((v,i) => raw[18+i] === v));
+        // Only the listed complete-set contracts authorize an upload. Historical
+        // captures remain readable for offline inspection.
+        const matches = (marker: number[]) => marker.every((v,i) => raw[18+i] === v);
+        const animatedKeys = matches([2, 3, 5, 1, 7, 0]);
+        const stickClicks = animatedKeys || matches([2, 3, 5, 1, 3, 0]);
+        const wholeSet = stickClicks || matches([2, 3, 5, 1, 1, 0]);
+        const expanded = wholeSet || matches([1, 3, 4, 4, 0xff, 0x3f]);
         if (raw[17] !== 8 || (raw[16] !== 2 && raw[16] !== 3) || raw.subarray(expanded ? 24 : 18).some(Boolean))
             reject('WRONG_IDENTITY', 'Unsupported Configurator or recovery identity.');
         return Object.freeze({ kind: 'identity' as const, protocolVersion: 1 as const, token: requestToken,
             backend: 8 as const, context: raw[16] === 2 ? 'configurator' as const : 'recovery' as const,
+            ...(wholeSet ? { wholeSet: Object.freeze({ stickClicks, animatedKeys }) } : {}),
             persistentIdentity: Object.freeze({ available: false as const,
                 reason: 'Configurator context supplies no build/store/active-profile identity.' }), payload: ownBytes(raw) });
     });

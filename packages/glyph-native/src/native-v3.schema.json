@@ -757,10 +757,12 @@
               "start",
               "select",
               "home",
-              "capture"
+              "capture",
+              "leftStickClick",
+              "rightStickClick"
             ]
           },
-          "maxItems": 12,
+          "maxItems": 14,
           "uniqueItems": true
         },
         "modifier": {

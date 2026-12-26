@@ -21,7 +21,7 @@ To send your edits back, choose **Prepare for Glyph** in the profile. On the Gly
 
 A long list can slow down startup, switching profiles and getting into Configurator. After you select the port, Senscope still needs to read the whole list. Keep the cable connected and wait for **Your virtual Glyph**.
 
-For faster everyday use, export a backup and keep just the profiles you play regularly on Glyph. After using Configurator, check overall brightness on the controller. It can revert to an earlier level in this beta.
+For faster everyday use, export a backup and keep just the profiles you play regularly on Glyph.
 
 ## Keep a backup
 
@@ -33,11 +33,20 @@ For faster everyday use, export a backup and keep just the profiles you play reg
 
 Keep the files somewhere private. To restore a complete backup, use [Replace entire set from file](10-apply.md).
 
+## Update Glyph and keep your profiles
+
+Use **Update** if your Mk6 already runs Glyph Ultimate Expanded, starting with the first public Beta 1. The original Senscope cannot connect to firmware with stick clicks. Open the new Senscope first.
+
+1. Choose **Download from Glyph** and **Export saved set** as shown above. If you have an [interrupted upload](10-apply.md), finish it before updating. Choose **Disconnect**.
+2. Get the **-update.uf2** file for your Mk6. **Fresh Install erases all profiles and settings.**
+3. Unplug Glyph. Hold **MB1** while connecting USB and release it when **RPI-RP2** appears. Copy only the Update file to that drive. Keep the cable connected while Glyph restarts.
+4. Check the build in **About**. Return to Configurator and choose **Download from Glyph**. Your profiles, order and startup choices should still be there. You can play without uploading anything.
+
 ## If Glyph does not connect
 
 - **No port appears.** Check the data cable and Configurator mode. Start the Senscope launcher and use the desktop Chrome window it opens. Allow serial access when prompted.
 - **Port busy.** Choose **Disconnect** in the other Senscope tab. Close other configurators or serial tools, then choose **Download from Glyph** again.
-- **Firmware mismatch.** Use the matching Glyph Ultimate Expanded beta. Senscope cannot manage profiles on official Limit Labs firmware or earlier development builds. Export your profiles with their matching tools before switching. Follow the firmware’s installation instructions. **Fresh Install erases profiles and settings.**
+- **Firmware mismatch.** If you just updated Glyph, close the old launcher and open the matching Senscope. Senscope cannot manage profiles on official Limit Labs firmware or earlier development builds. Export your profiles with their matching tools before switching. Follow the firmware’s installation instructions. **Fresh Install erases profiles and settings.**
 - **Storage unavailable.** Open Senscope in a regular Chrome window and allow site storage. Export a backup before clearing any data. Senscope needs space to keep your intended set during an upload.
 - **Recovery or an interrupted upload.** Keep the same browser profile and site. Follow [the recovery steps](10-apply.md) before trying another upload.
 

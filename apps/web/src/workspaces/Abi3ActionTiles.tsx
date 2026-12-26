@@ -50,8 +50,12 @@ export function Abi3ActionTiles({
       <div className="controller-action-tiles" role="group" aria-label="Game button assignments">
         {ABI3_OUTPUTS.map(output => {
           const { glyph, label } = digitalPresentation(output, backends);
+          const selected = bundle.digital.includes(output);
+          const click = output === "leftStickClick" || output === "rightStickClick";
+          const gameCubeOnly = backends.length === 1 && backends[0] === 3;
           return <button key={output} type="button" aria-label={label} title={label}
-            aria-pressed={bundle.digital.includes(output)} onClick={() => toggleDigital(output)}><GameControlIcon glyph={glyph} /></button>;
+            disabled={gameCubeOnly && click && !selected}
+            aria-pressed={selected} onClick={() => toggleDigital(output)}><GameControlIcon glyph={glyph} /></button>;
         })}
         {dpad && <button type="button" aria-label="Left stick → D-pad" title={dpadHelp}
           aria-pressed={dpad.assigned} aria-description={dpadHelp} disabled={dpad.disabled}

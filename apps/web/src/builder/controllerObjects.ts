@@ -28,6 +28,12 @@ function digitalGlyph(output: Abi3DigitalOutput): string {
 }
 
 export function digitalPresentation(output: Abi3DigitalOutput, backends: readonly GlyphProfileBackend[]) {
+  if (output === "leftStickClick" || output === "rightStickClick") {
+    const left = output === "leftStickClick";
+    const glyph = left ? "L3" : "R3";
+    const side = left ? "Left" : "Right";
+    return { glyph, label: `${glyph} · ${side} stick click (USB only)` };
+  }
   if (backends.includes(3)) {
     const switchUsb = backends.includes(7);
     const usb = backends.some(backend => backend !== 3);

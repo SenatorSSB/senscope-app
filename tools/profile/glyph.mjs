@@ -1,7 +1,7 @@
 import {readFile,writeFile} from 'node:fs/promises';
 import {dirname,join} from 'node:path';
 import {downloadWholeSet,uploadWholeSet,wholeSetMatches} from '../../apps/web/src/builder/wholeSet.ts';
-import {readSetJson,setDigest,setInventory,validateSet} from '../../apps/web/src/builder/abi3Set.ts';
+import {lightingWarning,readSetJson,requireSupportedButtons,setDigest,setInventory,validateSet} from '../../apps/web/src/builder/abi3Set.ts';
 import {check} from './inputs.mjs';
 import {withGlyphPort} from './glyph-serial.mjs';
 
@@ -44,27 +44,31 @@ export async function runGlyph(command, file, options, root) {
   }
   return withGlyphPort(root,options.port,async port=>{
     const current = await downloadWholeSet(port);
-    const {version,recovery} = current;
+    const {version,recovery,stickClicks,animatedKeys} = current;
+    const reviewed=set ?? current.set;
+    const features={stickClicks,animatedKeys,
+      ...(reviewed ? {lightingWarning:lightingWarning(reviewed,animatedKeys)} : {})};
     if (download) {
       check(current.set && !recovery, 'Glyph is in recovery. No file was written. Use glyph-status with your retained set.');
       // A downloaded set must have the same digest when reopened by set-validate.
       const saved = await validateSet(current.set);
       await saveNew(options.out,saved);
-      return {status:'downloaded',version,file:options.out,digest:await setDigest(saved),...setInventory(saved)};
+      return {status:'downloaded',version,...features,file:options.out,digest:await setDigest(saved),...setInventory(saved)};
     }
     const matched = Boolean(current.set && !recovery && set && await wholeSetMatches(set,current.set));
     if (!upload) {
-      return {status:recovery?'recovery':!set?'ready':matched?'verified':'different',version,
+      return {status:recovery?'recovery':!set?'ready':matched?'verified':'different',version,...features,
         digest,...(current.set && !recovery ? setInventory(current.set) : {})};
     }
     // A previous attempt may have completed even if the acknowledgement was lost.
-    if (matched) return {status:'verified',version,digest,written:false,...setInventory(current.set)};
+    if (matched) return {status:'verified',version,digest,...features,written:false,...setInventory(current.set)};
     check(version === from && (recovery ? from === 'recovery' : current.set && from !== 'recovery'),
       'Glyph changed. Run glyph-status and review the current set or recovery state before another upload.');
+    requireSupportedButtons(set,stickClicks);
     const retained = await retain(file,set,digest);
     try {
       const result = await uploadWholeSet(port,set,version);
-      return {status:'verified',version:result.version,digest,retained,written:true,...setInventory(result.set)};
+      return {status:'verified',version:result.version,digest,retained,...features,written:true,...setInventory(result.set)};
     } catch (reason) {
       const error = Error(reason.message+' Upload unverified. Reconnect and run glyph-status with the retained file before retrying.');
       error.details = {status:'unverified',digest,retained};

@@ -12,7 +12,9 @@ Save locally keeps a project in this Chrome profile. Use File / Share → Export
 
 Edit your Glyph
 
-Use the matching Glyph Ultimate Expanded beta on a Glyph Mk6. Senscope does not install firmware. Before switching from other firmware, back up using its own tools. Fresh Install erases profiles and settings.
+This Senscope can read the original Glyph Ultimate Expanded Beta 1 and the update on Mk6. Open this version before updating Glyph. Do steps 1–3 below, then disconnect. Choose the Update UF2 to keep your profiles and settings. The original Senscope cannot connect to updated firmware.
+
+For a first install, back up with your current firmware’s tools. Fresh Install erases profiles and settings. Senscope does not install firmware.
 
 1. Plug Glyph into the computer. After startup, press MB1 and choose Connect to Configurator.
 2. In Senscope, choose Glyph → Download from Glyph and select the controller.
@@ -20,7 +22,7 @@ Use the matching Glyph Ultimate Expanded beta on a Glyph Mk6. Senscope does not 
 4. Choose Edit beside a profile. After editing, choose Prepare for Glyph and replace the original or add a copy. To reorder or remove profiles, work directly in the list.
 5. Check the Working copy and Startup defaults. Upload to Glyph replaces the complete list, even for one change. Click once and keep USB connected until Saved to Glyph appears. Disconnect and restart Glyph before playing.
 
-Long lists can slow down startup, switching and transfers. Recheck RGB brightness after Configurator use. It can revert.
+Long lists can slow down startup, switching and transfers. On updated firmware, press MB4 in RGB Brightness to save the level.
 
 If an upload is interrupted, keep the same Chrome profile and any recovery file. Open Handbook and search for “If an upload stops” to check what was saved before retrying.
 

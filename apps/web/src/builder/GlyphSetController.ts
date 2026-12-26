@@ -1,6 +1,6 @@
 import type {Abi3GlyphProject} from '@senscope/glyph-project';
 import type {Abi3Session} from './Abi3Session';
-import {setFormat, setRoutes, validateSet, type Abi3Set} from './abi3Set';
+import {lightingWarning, requireSupportedButtons, setFormat, setRoutes, validateSet, type Abi3Set} from './abi3Set';
 import {compileAbi3WorkingProfile} from './compileGlyphPackage';
 import {withCurrentSavedBundle} from './custody';
 import {connectGlyph, type GlyphConnection} from './glyphSerial';
@@ -68,6 +68,7 @@ export class GlyphSetController {
       connectionOwned:!!this.port,recovery:!!this.baseline?.recovery,
       pending:this.pending,recovering:this.recovering,failed:this.failed,progress:this.progress,
       inventory:this.baseline?.set,authored,compileError:this.compileError,
+      lightingWarning:this.baseline && this.port && lightingWarning(set,this.baseline.animatedKeys),
       verified:this.verified,
       draft:{
         set,changes:this.edits,applying:this.applying,applied:this.applied,
@@ -150,6 +151,7 @@ export class GlyphSetController {
           throw Error('Glyph changed since your last download. Save a copy or discard your draft before downloading again.');
         this.pending=saved;
         if (saved || !this.edits.length) this.accept(observed);
+        else this.baseline=observed; // Same set, possibly a different firmware capability.
         if (saved && matches) {
           this.applied=saved.set.profiles.length;
           this.message='The saved set matches your previous upload. No changes were sent.';
@@ -288,6 +290,7 @@ export class GlyphSetController {
       const port=this.port!,version=this.baseline!.version;
       const {set,local}=this.working;
       const approved=await validateSet(set);
+      requireSupportedButtons(approved,this.baseline!.stickClicks);
       for (const entry of local.values())
         await withCurrentSavedBundle(entry.id,entry.handle,entry.snapshot,async()=>{});
       if (this.port!==port) throw Error('Reconnect Glyph before uploading.');

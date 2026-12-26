@@ -94,7 +94,10 @@ To start with editable modifiers and matching button lighting, [choose a Starter
 
 The app runs locally. No account or hosted site is required. The download includes the editor and handbook. The firmware is a separate [Glyph Ultimate Expanded download](https://github.com/SenatorSSB/glyph-ultimate-expanded/releases).
 
-For controller transfers, use a **Glyph Mk6 running the matching Expanded beta**. This beta works with Ultimate profiles in the [ABI3 format](GLOSSARY.md). Stock and earlier development firmware are unsupported. Senscope cannot install firmware. **The first firmware install erases profiles and settings.** Back up with your current firmware’s tools and read the [installation instructions](https://github.com/SenatorSSB/glyph-ultimate-expanded/blob/main/docs/USAGE.md#which-file-fits) first.
+Senscope works with **Glyph Mk6** running Glyph Ultimate Expanded from the first public Beta 1 onwards. Stick clicks and Reactive or Breathe lighting need the firmware update.
+
+- **Already using Expanded?** Open this Senscope first. [Export your saved set](docs/handbook/09-connect.md#update-glyph-and-keep-your-profiles), then install the **Update UF2** to keep your [ABI3](GLOSSARY.md) profiles and settings. The original Senscope cannot connect after this update.
+- **Coming from another firmware?** Back up with its own tools first. [Fresh Install](https://github.com/SenatorSSB/glyph-ultimate-expanded/blob/main/docs/USAGE.md#which-file-fits) erases all profiles and settings. Senscope cannot convert stock or earlier development profiles.
 
 ## Connect and save safely
 
@@ -113,7 +116,7 @@ For controller transfers, use a **Glyph Mk6 running the matching Expanded beta**
 
 </details>
 
-**Brightness may revert when entering Configurator.** Check it before playing. Your saved button colours are separate.
+On updated firmware, press **MB4** in **RGB Brightness** to save the level for all profiles.
 
 [Glossary](GLOSSARY.md) · [Get help or report a bug](#help-and-licensing) · [Use an AI assistant](#with-an-external-assistant) · [Run from source](#run-from-source) · [For developers](#for-developers)
 

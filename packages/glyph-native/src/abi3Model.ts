@@ -12,6 +12,7 @@ export const ABI3_DIRECTIONS = [
 export const ABI3_OUTPUTS = [
   'buttonA', 'buttonB', 'buttonX', 'buttonY', 'buttonL', 'buttonR',
   'triggerLDigital', 'triggerRDigital', 'start', 'select', 'home', 'capture',
+  'leftStickClick', 'rightStickClick',
 ] as const;
 export const ABI3_GATES = ['leftStickDigital', 'rightStickDigital', 'dpad'] as const;
 export const ABI3_DPAD = ['routeToDpad', 'bypassLeftStick', 'suppressLeftStickDigital'] as const;

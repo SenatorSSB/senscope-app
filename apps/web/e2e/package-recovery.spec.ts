@@ -15,6 +15,9 @@ test('A Glyph needing recovery can accept a complete file even without a retaine
   await page.goto('/#/glyph');
   await button(page,'Download from Glyph').click();
   await expect(page.getByRole('heading',{name:'Glyph needs a complete upload'})).toBeVisible();
+  const recovery=page.getByRole('region',{name:'Upload recovery'});
+  await expect(recovery).toContainText('using its Update UF2');
+  await expect(recovery).toContainText('Fresh Install erases all profiles and settings');
   await page.getByText('Profile sets · backups and agent tools').click();
   await expect(button(page,'Export saved set')).toHaveCount(0);
   await expect(button(page,'Replace entire set from file')).toBeEnabled();

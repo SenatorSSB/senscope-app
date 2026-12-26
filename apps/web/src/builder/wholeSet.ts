@@ -8,7 +8,7 @@ import {
   captureCompleteConfigContent, createRichProfileStoreReadExchange, wholeReadFrame,
 } from '@senscope/glyph-protocol/complete-package';
 import {reconstructObservedAbi3Profile} from './installation/reconstructObservedAbi3Profile';
-import {setFormat, setRoutes, validateForUpload, type Abi3Set} from './abi3Set';
+import {requireSupportedButtons, setFormat, setRoutes, validateForUpload, type Abi3Set} from './abi3Set';
 
 export type WholePort = {exchange(request: Uint8Array): Promise<Uint8Array>};
 const routes = Object.entries(setRoutes);
@@ -35,9 +35,9 @@ function sameState(a: StoreCommon, b: StoreCommon) {
 }
 async function inspect(port: WholePort) {
   const id = await read(port,createRuntimeIdentityExchange(token()));
-  if (!equal(id.payload.slice(18,24), [2,3,5,1,1,0]))
+  if (!id.wholeSet)
     throw Error('Connect a Glyph running the matching Expanded beta firmware.');
-  if (id.context === 'recovery') return {recovery:true, version:'recovery'} as const;
+  if (id.context === 'recovery') return {recovery:true, version:'recovery', ...id.wholeSet} as const;
   const before = await read(port,createProfileStoreStatusExchange(token()));
   if (!before.ready || before.storeGeneration<1n || before.storeGeneration>0xffffffffn)
     throw Error('Glyph storage is unavailable. Reconnect in Configurator mode.');
@@ -65,7 +65,7 @@ async function inspect(port: WholePort) {
   // do not appear in Config or LIST.
   const version = hex(await hash(text.encode(JSON.stringify([facts.rawSha256,directory,before.transactionTokenHighWater],
     (_,v:unknown)=>typeof v==='bigint'?v.toString():v))));
-  return {recovery:false, config, directory, version, before} as const;
+  return {recovery:false, config, directory, version, before, ...id.wholeSet} as const;
 }
 export async function downloadWholeSet(port: WholePort) {
   const state = await inspect(port);
@@ -98,7 +98,7 @@ export async function downloadWholeSet(port: WholePort) {
   if (before.transactionTokenHighWater!==after.transactionTokenHighWater)
     throw Error('Glyph changed while downloading. Download from Glyph again.');
   set.defaults=Object.fromEntries(Object.entries(set.defaults).sort());
-  return {set,version,recovery:false} as const;
+  return {set,version,recovery:false,stickClicks:state.stickClicks,animatedKeys:state.animatedKeys} as const;
 }
 
 // Only the ordered, compiled bytes and startup slots belong on the device.
@@ -109,7 +109,7 @@ async function compileSet(input: Abi3Set) {
   const bytes = Uint8Array.from([bodies.length,...defaults,...bodies.flatMap(b=>[b.length&255,b.length>>8,...b])]);
   const digest = await hash(bytes);
   const key = (new DataView(digest.buffer).getBigUint64(0,true) & 0x3fffffffffffffffn)+1n;
-  return {defaults,bodies,key,digest};
+  return {set,defaults,bodies,key,digest};
 }
 
 export async function wholeSetMatches(a: Abi3Set,b: Abi3Set) {
@@ -124,7 +124,7 @@ async function send(port: WholePort, op: number, key: bigint, index: number, pay
   if (reply.length!==15 || !equal(reply.subarray(0,14),request.subarray(0,14)))
     throw Error('Unexpected Glyph reply. Check the saved set after reconnecting.');
   if (reply[14]!==0) {
-    if (op===1 && payload[0]) throw Error('Glyph cannot restart this upload. Fresh Install clears all saved profiles and settings. Keep your local copy.');
+    if (op===1 && payload[0]) throw Error('Glyph cannot restart this upload. Keep your local copy. If you switched to older firmware, reinstall the version that last saved your profiles using its Update UF2.');
     if (reply[14]===4) throw Error('Glyph changed. Download the saved set before trying again.');
     if (reply[14]===5) throw Error('Glyph has insufficient space for this set.');
     throw Error('Glyph refused upload step '+op+' (status '+reply[14]+'). Reconnect and check the saved set.');
@@ -136,6 +136,7 @@ export async function uploadWholeSet(port: WholePort, set: Abi3Set, version: str
   const planned = await compileSet(set);
   const state = await inspect(port);
   if (version!==state.version) throw Error('Glyph changed. Download the saved set before uploading.');
+  requireSupportedButtons(planned.set,state.stickClicks);
   const start = new Uint8Array(17);
   if (state.recovery) start[0]=1;
   else {

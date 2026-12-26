@@ -120,6 +120,10 @@ Use the [native output identifiers](../../packages/glyph-native/src/abi3Model.ts
 
 Recipe offsets are signed **controller offsets** from −128 through +127. Direction 5 selects the neutral slot, which can have its own offset. Raw center is `[128,128]`. Neither representation measures effective in-game movement. Use **Design** or the [gameplay commands](GAMEPLAY.md) when choosing values for a specific move. In modifier and base direction slots, `{"solve": QUERY}` can replace an offset pair. Each inline query requires an explicit rank. The illustrative numbers in Practice demonstrate controller behavior only.
 
+### Stick clicks
+
+Use `leftStickClick` (L3) or `rightStickClick` (R3) in a bundle’s `digital` list. A click leaves stick movement independent. Switch USB, XInput and DInput can send both. GameCube ignores them. Check `stickClicks` in the output of `glyph-status` or `glyph-download`. If it is false, remove both from every base, override and unused bundle asset before uploading. The CLI checks again on the connected controller before starting the write.
+
 ## Change an existing project
 
 Start with the player’s **Export project backup** file. Preserve the original and the existing behavior tests.
@@ -252,7 +256,9 @@ Keep these three values separate. A version guards against overwriting a changed
 | `digest` | `set-validate FINAL.json` | `--confirm` for the complete replacement |
 | `retained` | `glyph-upload` | File path for [status and recovery](#after-an-interruption) |
 
-Check overall brightness again after Configurator use. [Reference transfer times](https://github.com/SenatorSSB/glyph-ultimate-expanded/blob/main/docs/CAPABILITIES.md) include the initial read for CLI uploads.
+Before a [firmware update](../../docs/handbook/09-connect.md#update-glyph-and-keep-your-profiles), use the new CLI to download a backup. After the player installs the Update UF2, run `glyph-status ORIGINAL.json` to compare profiles, order and startup choices without writing. Overall brightness is a separate controller setting.
+
+Check `animatedKeys` in the status or download result for Breathe and Reactive lighting. On the original Beta 1, these modes stay dark. The CLI reports a `lightingWarning` for the first affected slot and preserves the colours for recovery.
 
 1. Download into a private folder. Keep the original file and the returned **version** of the saved set. Use new file names. These examples use placeholders for paths and values.
 
@@ -293,7 +299,7 @@ npm run --silent profile -- glyph-status RETAINED.json
 | `different` | Download to a new file, review the differences and get approval before replacing that state. Use its new version in the upload command. |
 | `recovery` | If the player wants to restart the interrupted transfer, use the same retained file and digest with `--from-version recovery`. Only the interrupted set can restart this way. |
 | `ready` | No comparison file was supplied. Run status with the retained file. |
-| Error or refusal | Keep the local copy. Close any other app using the port, reconnect in Configurator and check status again. If recovery cannot restart the transfer, see [firmware recovery](https://github.com/SenatorSSB/glyph-ultimate-expanded/blob/main/docs/USAGE.md#recovery). |
+| Error or refusal | Keep the local copy. Close any other app using the port, reconnect in Configurator and check status again. If the player downgraded with L3 or R3 still saved, see [restoring the matching firmware](../../docs/handbook/10-apply.md#if-configurator-cannot-restart-the-transfer). Otherwise see [firmware recovery](https://github.com/SenatorSSB/glyph-ultimate-expanded/blob/main/docs/USAGE.md#recovery). |
 
 **Fresh Install clears all saved profiles and settings.** Only the player should perform it. Afterward download the starter set to a new file and use its version with the retained file and digest to restore the profiles. The CLI never flashes firmware.
 

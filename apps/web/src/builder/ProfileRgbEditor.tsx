@@ -11,10 +11,11 @@ export type ProfileLightingUpdate = (lighting: Lighting) => Lighting;
 export const defaultProfileLighting: Lighting = { buttonColors: [], defaultColor: 0, animation: 1, speed: 0 };
 const enabledTargets = Object.keys(glyphMk6Geometry.centers).filter(id => !id.startsWith("MB") || id === "MB1") as NativePhysicalButton[];
 const animationModes = [
-  [0,"Off"],[1,"Static"],[2,"Breathe · unsupported on this firmware"],
-  [3,"Reactive · unsupported on this firmware"],[4,"Rainbow shift"],[5,"Rainbow wave"],
+  [0,"Off"],[1,"Static"],[2,"Breathe"],
+  [3,"Reactive"],[4,"Rainbow shift"],[5,"Rainbow wave"],
 ] as const;
 
+const usesColors = (mode: number) => mode === 1 || mode === 2 || mode === 3;
 const wordToHex = (word: number) => "#" + (word & 0xffffff).toString(16).padStart(6,"0");
 
 function colorFor(button: number, rows: Lighting["buttonColors"]) {
@@ -71,13 +72,13 @@ export function GlyphProfileLighting({settings, plate, updateSettings, selected,
   const targets = visibleTargets.length ? visibleTargets : enabledTargets;
   const input = targets.includes(selected) ? selected : undefined;
   const rgb = wordToHex(input ? colorFor(physicalButtonNumber(input), lighting.buttonColors) ?? 0 : 0);
-  const staticMode = lighting.animation === 1;
+  const colorMode = usesColors(lighting.animation);
   const rainbow = lighting.animation === 4 || lighting.animation === 5;
   const editingOnPlate = rainbow && expanded && (rainbowOnPlate ?? true);
   const participates = (id: NativePhysicalButton) => (colorFor(physicalButtonNumber(id), lighting.buttonColors) ?? 0) >= 0xffffff;
   const colors = Object.fromEntries(targets.flatMap(id => {
     const hex = wordToHex(colorFor(physicalButtonNumber(id), lighting.buttonColors) ?? 0);
-    if (staticMode && hex !== "#000000") return [[id, hex]];
+    if (colorMode && hex !== "#000000") return [[id, hex]];
     return rainbow && participates(id) ? [[id, "var(--rainbow-ring)"]] : [];
   }));
 
@@ -100,14 +101,14 @@ export function GlyphProfileLighting({settings, plate, updateSettings, selected,
   function setSelectedColor(color: string) {
     if (!input) return;
     const value = Number.parseInt(color.slice(1), 16);
-    update(current => current.animation !== 1 ? current : {
+    update(current => !usesColors(current.animation) ? current : {
       ...current, buttonColors: setColor(current.buttonColors, physicalButtonNumber(input), value),
     });
   }
 
   return renderLayout({
     colors,
-    included: id => editingOnPlate ? !disabled && targets.includes(id) : id !== "MB1" || (expanded && staticMode && !disabled),
+    included: id => editingOnPlate ? !disabled && targets.includes(id) : id !== "MB1" || (expanded && colorMode && !disabled),
     onSelect: id => editingOnPlate ? setParticipation([id]) : onSelect(id),
     ...(editingOnPlate ? { pressed: participates } : {}),
   },
@@ -118,14 +119,16 @@ export function GlyphProfileLighting({settings, plate, updateSettings, selected,
             <small>Button lighting applies to every layer in this profile.</small>
             <small>Brightness is set on Glyph and applies to all profiles.</small>
             <VisibleChoices label="Lighting mode" value={lighting.animation}
-              options={animationModes.filter(([id]) => id !== 2 && id !== 3)}
+              options={animationModes}
               onChange={animation => {
                 onRainbowOnPlateChange?.(false);
                 update(current => ({...current, animation}));
               }} />
             {(lighting.animation === 2 || lighting.animation === 3) &&
-              <small>Current mode · {animationModes.find(([id]) => id === lighting.animation)?.[1]}</small>}
-            {staticMode && <>
+              <small>{lighting.animation === 3
+                ? "Each colored button glows dimly and lights up while held."
+                : "Colored buttons slowly brighten and dim together."} Requires the lighting update. On the original Beta 1 these modes stay dark.</small>}
+            {colorMode && <>
               <label>Lighting button
                 <select aria-label="Lighting button" value={input ?? ""} onChange={event => onSelectLight(event.target.value as NativePhysicalButton)}>
                   {!input && <option value="" disabled>Choose a light</option>}
@@ -138,7 +141,7 @@ export function GlyphProfileLighting({settings, plate, updateSettings, selected,
                   <button type="button" onClick={() => setSelectedColor("#000000")} disabled={rgb === "#000000"}>No light</button>
                   <button type="button" onClick={() => {
                     update(current => {
-                      if (current.animation !== 1) return current;
+                      if (!usesColors(current.animation)) return current;
                       const value = (colorFor(physicalButtonNumber(input), current.buttonColors) ?? 0) & 0xffffff;
                       return { ...current, buttonColors: targets.reduce<Lighting["buttonColors"]>((rows, id) =>
                         setColor(rows, physicalButtonNumber(id), value), current.buttonColors) };
@@ -167,7 +170,7 @@ export function GlyphProfileLighting({settings, plate, updateSettings, selected,
                 <button type="button" onClick={() => setParticipation(targets, true)}>Include all</button>
                 <button type="button" onClick={() => setParticipation(targets, false)}>Exclude all</button>
               </div>
-              <small>Static colors and rainbow participation share the same stored values on Glyph.</small>
+              <small>Button colors and rainbow participation share the same stored values on Glyph.</small>
             </>}
           </fieldset>
         </section>

@@ -1759,7 +1759,15 @@ test("ABI3 visual sublayers bind directions and lights, and independent holds re
   await tile("Left stick left").click();
   await tile("Digital B").click();
   const lighting = page.getByRole("region",{name:"Button lighting",exact:true});
-  await lighting.getByRole("group",{name:"Lighting mode"}).getByRole("button",{name:"Rainbow shift"}).click();
+  const modes = lighting.getByRole("group",{name:"Lighting mode"});
+  for (const name of ["Reactive", "Breathe"]) {
+    const mode = modes.getByRole("button",{name,exact:true});
+    await mode.click();
+    await expect(mode).toHaveAttribute("aria-pressed","true");
+    await expect(lighting.getByText(/Requires the lighting update/)).toBeVisible();
+    await expect(lighting.getByLabel("Lighting button",{exact:true})).toBeVisible();
+  }
+  await modes.getByRole("button",{name:"Rainbow shift"}).click();
   await expect(plate.getByRole("button",{name:"MB2",exact:true})).toBeEnabled();
   await lighting.getByRole("button",{name:"Edit lights on layout"}).click();
   await expect(plate.getByRole("button",{name:"MB2",exact:true})).toBeDisabled();

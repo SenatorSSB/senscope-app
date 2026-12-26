@@ -19,6 +19,8 @@ Open **Controller → Inputs → Base** to see your usual layout. Turn on **Show
 4. To remove an ordinary assignment, turn off the selected functions and clear **Use modifier** if assigned. In a sublayer, **Inherit** and **Disable** have different effects. See [Sublayers](06-layers.md).
 5. Check the plate and test the result. Changes here apply to the open local profile immediately. Use **Undo** if you changed the wrong button.
 
+**L3 and R3** press the left or right stick without moving it. Use them with Switch USB, XInput or DInput. A GameCube adapter ignores stick clicks. If your profile uses both GameCube and USB, any other buttons assigned alongside a click still work on GameCube.
+
 To finish this layout with a coding agent, open **File / Share** and [share your current draft](11-assistant.md). The copy includes unsaved button edits.
 
 ## Assign a modifier
@@ -74,17 +76,19 @@ If you choose **Off** in **Advanced authoring → Axis policies**, you can test 
 
 ## Set button lighting
 
-In **Inputs**, look below the input controls for **Button lighting**. All sublayers share the same lighting. Set overall brightness on Glyph itself. In this beta, that level can revert when you enter Configurator. Check it again before playing. Your profile’s button colours are saved separately.
+In **Inputs**, look below the input controls for **Button lighting**. All sublayers share the same lighting. On updated firmware, set **RGB Brightness** on Glyph and press **MB4** to save it. **MB1** leaves the change temporary. The original Beta 1 can lose brightness changes when you enter Configurator. Your profile’s button colours are saved separately.
 
 ![For a steady color, choose Static (1), check the selected key (2) and choose a color. No light (3) turns off this key.](images/lighting.png)
 
 - **Static** · Select a key on the plate or use **Lighting button**. Choose a color and check its outer ring. **No light** sets that key to black. **Apply color to all supported lights** replaces individual colors with the selected one.
+- **Reactive** · Colored buttons glow dimly until you press them. Hold a button to light it at your chosen brightness.
+- **Breathe** · Colored buttons brighten and dim together over about four seconds.
 - **Rainbow shift** or **Rainbow wave** · Set **Animation speed**. Turn on **Edit lights on layout**, click eligible buttons to toggle participation, then turn it off to resume selecting inputs. **Include all** and **Exclude all** change the whole selection.
 - **Off** · Turn off lighting for this profile. MB2 through MB7 have no per-button lights. MB1 can have a light while keeping its menu symbol.
 
 For an exact color, type a hex value such as `#ff0000` in **Button color**. The sliders start from that color. Drag a slider and release to commit one change, or focus it and use the arrow keys to adjust one step at a time. Press Escape to close the color picker. **Undo** reverses the last change.
 
-Static colors and animation membership share stored values. Export a backup before experimenting if you want to keep a detailed set of colors.
+Reactive and Breathe need the [firmware update](09-connect.md). The original Beta 1 saves those colours but leaves the buttons dark. Set button colors as for Static. Black buttons stay off. Button colors and rainbow membership share stored values. Export a backup before experimenting if you want to keep a detailed set of colors.
 
 ## Output settings and capacity
 

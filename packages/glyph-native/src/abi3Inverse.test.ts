@@ -2,7 +2,8 @@ import { describe, expect, it } from 'vitest';
 import vectors from './abi3InverseVectors.json' with {type: 'json'};
 import { compileNativeAbi3 } from './abi3Compiler.js';
 import { decodeAbi3Body, decodeAbi3Wrapper, unwrapAbi3Body } from './abi3Inverse.js';
-import type { Abi3Preprocessing } from './abi3Model.js';
+import { ABI3_OUTPUTS, type Abi3Preprocessing } from './abi3Model.js';
+import { evaluateAbi3Scenario } from './abi3Scenario.js';
 
 const context: Abi3Preprocessing = { mode: 'MODE_ULTIMATE', remaps: [], socd: [] };
 const bytes = (hex: string) => Uint8Array.from(hex.match(/../g) ?? [], byte => parseInt(byte, 16));
@@ -27,6 +28,38 @@ describe('native ABI3 inverse and target admission', () => {
     expect(reopened.body).toEqual(body);
     expect(await decodeAbi3Wrapper(reopened.wrapper, context)).toEqual(decoded);
     expect(unwrapAbi3Body(reopened.wrapper)).toEqual(body);
+  });
+
+  it('round-trips both stick clicks independently of stick motion, D-pad and sublayers', async () => {
+    const source = await decodeAbi3Body(bytes(vectors.unusedPoolBody), context);
+    source.bundleAssets![0]!.digital = [...ABI3_OUTPUTS];
+    source.predicates = [{name:'Layer', all:['original:LT3'], any:[], none:[]}];
+    source.groups = [
+      {physical:'RF1', base:{directions:[], digital:['leftStickClick'], modifier:null},
+       overrides:[{predicate:'Layer', priority:1, bundle:{directions:[], digital:['rightStickClick'], modifier:null}}]},
+      {physical:'RF2', base:{directions:[], digital:['rightStickClick','buttonA'], modifier:null}, overrides:[]},
+    ];
+    const compiled = await compileNativeAbi3(source);
+    const decoded = await decodeAbi3Wrapper(compiled.wrapper, context);
+    expect((await compileNativeAbi3(decoded)).body).toEqual(compiled.body);
+    const frames = evaluateAbi3Scenario(decoded, [[], ['RF1'], ['RF1','RF2'], ['RF1','LT3'], ['RF2'], []]);
+    expect(frames.map(f=>f.outputs.digital)).toEqual([0,0x1000,0x3001,0x2000,0x2001,0]);
+    expect(frames.map(f=>f.outputs.dpad)).toEqual([0,0,0,0,0,0]);
+    expect(frames[3]!.buttons).toEqual(['rightStickClick']);
+    for (const frame of frames) {
+      expect(frame.outputs.ls).toEqual(frames[0]!.outputs.ls);
+      expect(frame.outputs.rs).toEqual(frames[0]!.outputs.rs);
+    }
+  });
+
+  it('rejects both remaining reserved digital bits', async () => {
+    const offset = vectors.resignedChanges.find(v=>v.label==='digital-bit')!.offset;
+    for (const bit of [0x40,0x80]) {
+      const body = bytes(vectors.base);
+      body[offset] = bit;
+      await resign(body);
+      await expect(decodeAbi3Body(body, context)).rejects.toThrow(/undeclared bits/);
+    }
   });
 
   it('rejects every truncation, trailing data and program digest corruption', async () => {

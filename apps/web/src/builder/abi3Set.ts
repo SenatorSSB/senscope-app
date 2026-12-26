@@ -1,4 +1,4 @@
-import {parseStrictJsonUtf8} from '@senscope/glyph-native';
+import {parseStrictJsonUtf8, type Abi3Bundle} from '@senscope/glyph-native';
 import {abi3ProjectSource, materializeProjectJson, validateAbi3GlyphProject, type Abi3GlyphProject} from '@senscope/glyph-project';
 import {checkAgentProject} from './agentProject';
 import {compileAbi3WorkingProfile} from './compileGlyphPackage';
@@ -63,6 +63,35 @@ async function checkSet(input:unknown,allowEmpty:boolean,bodies?:Uint8Array[]):P
   const result:Abi3Set={format:setFormat,version:1,profiles,defaults};
   if (new TextEncoder().encode(JSON.stringify(result)).length>setLimit) throw Error('Profile set exceeds 16 MiB.');
   return result;
+}
+
+// Beta 1 can store and recover both modes, but leaves these keys dark.
+// A warning must never block an exact recovery or rewrite a saved colour.
+export function lightingWarning(set:Abi3Set,animatedKeys:boolean) {
+  if (animatedKeys) return;
+  const slot=set.profiles.findIndex(project=>{
+    const mode=project.package_settings.rgb?.animation;
+    return mode===2 || mode===3;
+  });
+  if (slot<0) return;
+  return 'Slot '+(slot+1)+' uses Breathe or Reactive. These modes stay dark on this firmware. Update Glyph or choose Static for steady lighting.';
+}
+
+function hasClick(bundle:Abi3Bundle) {
+  return bundle.digital.includes('leftStickClick') || bundle.digital.includes('rightStickClick');
+}
+
+// Check the validated set before retention and again against the live identity
+// before BEGIN. Even inactive overrides and unreferenced assets enter the pool.
+export function requireSupportedButtons(set:Abi3Set, stickClicks:boolean) {
+  if (stickClicks) return;
+  const slot=set.profiles.findIndex(project=>{
+    const source=abi3ProjectSource(project);
+    return source.bundleAssets?.some(hasClick) ||
+      source.groups.some(g=>hasClick(g.base) || g.overrides.some(o=>hasClick(o.bundle)));
+  });
+  if (slot>=0)
+    throw Error('Slot '+(slot+1)+' uses L3 or R3. Update Glyph firmware or remove the stick clicks. No profiles were written.');
 }
 
 export async function setDigest(set:Abi3Set) {

@@ -19,6 +19,8 @@ Keep your editable originals. If the names of controls, modifiers and other desi
 
 Keep between 1 and 30 profiles. At 30, replace or remove one before adding another. To keep pending changes across a reload, choose **Download working copy** before leaving. Saving a local project alone does not save the slot order.
 
+**Using L3 or R3?** The original Beta 1 firmware can’t read stick clicks. Senscope tells you which slot needs them before writing anything. [Update the firmware](09-connect.md) or remove the clicks from that profile, including its sublayers. Before going back to the original Beta 1, use the newer firmware and Senscope to upload a set without stick clicks.
+
 ## Rename or remove an installed profile
 
 - **Rename** changes the displayed name. Enter the new name and choose **Stage rename**. Up to 17 plain English letters fit. Accents and symbols can use more space.
@@ -60,6 +62,8 @@ The upload may have finished even if you missed the confirmation. Reconnect and 
 Use **Forget upload…** and **Remove retained copy** only if you have another copy or no longer need this one. This removes the browser’s recovery copy. It cannot undo writes already sent to Glyph.
 
 ### If Configurator cannot restart the transfer
+
+**Did you go back to older firmware?** A saved set with L3 or R3 can put the original Beta 1 into recovery even when you selected a different profile. Reinstall the version that last saved the set using its **Update UF2**. In the matching Senscope, choose **Download from Glyph**. Once you can see your profiles, export a backup. To return to the original Beta 1, upload a set without stick clicks and wait for **Saved to Glyph** before changing firmware again.
 
 **Fresh Install erases all profiles and settings.** Save your recovery file first. Follow the matching Glyph Ultimate Expanded installation instructions. Hold **MB1** while plugging in USB to open the **RPI-RP2** drive. Use the recessed **BOOTSEL** button only if MB1 fails.
 

@@ -186,6 +186,7 @@ export function ProfileGlyphWorkspace({session,tools,active,onOpenCandidate,onCh
     </header>
     {state.error && <p ref={uploadProblem} tabIndex={-1} role="alert">{state.error}</p>}
     {action && <p role="status">{action}</p>}
+    {!action && !changes.length && state.lightingWarning && <p role="note">{state.lightingWarning}</p>}
     {!action && state.message && <p role="status">{state.message}</p>}
     {draft.applied>0 && !action && <section className="ide-glyph-card" aria-label="Saved to Glyph">
       <h2 ref={successHeading} tabIndex={-1}>Saved to Glyph</h2><p>Verified {draft.applied===1?'1 profile':'all '+draft.applied+' profiles'} and startup defaults. Restart Glyph to play.</p>
@@ -206,8 +207,9 @@ export function ProfileGlyphWorkspace({session,tools,active,onOpenCandidate,onCh
           <button disabled={!!action} onClick={()=>setForget(false)}>Cancel</button>
         </> : <button disabled={!!action} onClick={()=>setForget(true)}>Forget upload…</button>}
       </>}
-      <p>If Configurator cannot accept the complete set, use the matching Expanded Fresh Install through BOOTSEL.
-        Fresh erases profiles and settings. Save your copy first, then reconnect to restore it.</p>
+      {state.recovery && <p>If you switched to older firmware, reinstall the version that last saved your profiles
+        using its Update UF2. Then choose Download from Glyph.</p>}
+      <p>Keep a copy of your profiles. Fresh Install erases all profiles and settings.</p>
     </section>}
     {!pending && !applying && !state.recovery && <section className="ide-glyph-card" aria-label="Write to Glyph">
       {state.authored && working ? <>
@@ -243,6 +245,7 @@ export function ProfileGlyphWorkspace({session,tools,active,onOpenCandidate,onCh
       <h2 ref={pendingHeading} tabIndex={-1}>{applying?'Saving to Glyph':'Pending changes'}</h2>
       <ol>{changes.map((step,index)=><li key={index}>{step.label}</li>)}</ol>
       {applying && state.progress && <progress aria-label="Profiles sent" max={state.progress.total} value={state.progress.done}/>}
+      {state.lightingWarning && !applying && <p>{state.lightingWarning}</p>}
       {draft.invalidDefault && <p role="alert">Choose a compatible {draft.invalidDefault} default or No saved default before uploading.</p>}
       {!count && <p role="alert">Add at least one profile before uploading.</p>}
       {!pending && !applying && <>

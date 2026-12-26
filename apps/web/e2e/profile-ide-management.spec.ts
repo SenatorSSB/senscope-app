@@ -54,6 +54,38 @@ test('Open and edit a downloaded starter with a separate local identity and repl
   await expect(button(page,'Upload to Glyph')).toBeEnabled();
   expect((await trace(page)).requests).toEqual(frames.map(f=>f.request_hex));
 });
+test('Assign stick clicks, revisit the button and keep an unsupported set editable',async({page})=>{
+  const frames=await transcript('download');
+  await emulate(page,frames);
+  await openSet(page);
+  await button(page,'Edit Starter Full').click();
+  await page.getByRole('link',{name:'Controller',exact:true}).click();
+  const key=page.getByRole('group',{name:/plate buttons$/}).getByRole('button',{name:/^RF1(?: ·|$)/});
+  await key.click();
+  const left=button(page,'L3 · Left stick click (USB only)');
+  const right=button(page,'R3 · Right stick click (USB only)');
+  await left.click();
+  await right.press('Space');
+  await button(page,'Save locally').click();
+  await expect(page.locator('.ide-page-head [role=status]')).toHaveText('Saved locally');
+  await page.getByRole('group',{name:/plate buttons$/}).getByRole('button',{name:/^RF2(?: ·|$)/}).click();
+  await key.click();
+  await expect(left).toHaveAttribute('aria-pressed','true');
+  await expect(right).toHaveAttribute('aria-pressed','true');
+  await right.click();
+  await expect(left).toHaveAttribute('aria-pressed','true');
+  await expect(right).toHaveAttribute('aria-pressed','false');
+  await button(page,'Save locally').click();
+  await expect(page.locator('.ide-page-head [role=status]')).toHaveText('Saved locally');
+  await button(page,'Prepare for Glyph').click();
+  await button(page,'Replace Starter Full').click();
+  await button(page,'Upload to Glyph').click();
+  await expect(page.getByText(/Slot 1 uses L3 or R3/)).toBeVisible();
+  expect(await trace(page)).toMatchObject({requests:frames.map(f=>f.request_hex),error:''});
+  await expect(button(page,'Download retained copy')).toHaveCount(0);
+  await button(page,'Undo last change').click();
+  await expect(button(page,'Upload to Glyph')).toHaveCount(0);
+});
 test('Partial set imports retain omitted slots, complete replacement is explicit and supports all 30 slots',async({page})=>{
   const frames=await transcript('download');
   await emulate(page,frames);
