@@ -38,7 +38,7 @@ def mac_app(work, folder, revision):
                 CFBundleIdentifier='io.github.senatorssb.senscope',
                 CFBundleExecutable='Senscope', CFBundleIconFile='Senscope.icns',
                 CFBundlePackageType='APPL', CFBundleInfoDictionaryVersion='6.0',
-                CFBundleShortVersionString='0.1.0', CFBundleVersion='1',
+                CFBundleShortVersionString='0.1.0', CFBundleVersion='2',
                 LSMinimumSystemVersion='13.0', LSUIElement=True,
                 NSHighResolutionCapable=True)
     (contents / 'Info.plist').write_bytes(plistlib.dumps(info))
@@ -75,7 +75,7 @@ def archive(folder, path):
 def package(out):
     def git(*args):
         return sp.check_output(['git', *args], cwd=ROOT, text=True).strip()
-    if git('status', '--porcelain') or VERSION != 'v0.1.0-beta.1':
+    if git('status', '--porcelain') or VERSION != 'v0.1.0-beta.1.1':
         raise ValueError('Use a clean beta checkout and matching version metadata')
     revision = git('rev-parse', 'HEAD')
     out.mkdir(parents=True, exist_ok=False)

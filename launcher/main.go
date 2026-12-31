@@ -13,7 +13,7 @@ import (
 	"time"
 )
 
-const launcherVersion = "v0.1.0-beta.1"
+const launcherVersion = "v0.1.0-beta.1.1"
 
 // Production builds supply the corresponding source ID with -X main.revision.
 var revision = "development"

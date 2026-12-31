@@ -13,6 +13,9 @@ test("About keeps developer support optional and separate from offline editing",
   await expect(guide).toBeHidden();
   await about.press("Enter");
   await expect(guide).toBeVisible();
+  const compatibility = page.getByRole("dialog").locator("p").filter({ hasText: "Senscope v0.1.0-beta.1.1" });
+  await expect(compatibility).toContainText("Glyph Ultimate Expanded Beta 1 or Beta 1, patch 1");
+  await expect(compatibility).toContainText("L3, R3 and Reactive or Breathe lighting need the firmware patch");
   await expect(guide).toHaveAttribute("rel", "noopener noreferrer");
   await expect(page.getByRole("heading", { name: "Support the developer" })).toBeVisible();
   await expect(page.getByText(/free for everyone.*welcome to chip in/)).toBeVisible();

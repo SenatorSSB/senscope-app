@@ -1,7 +1,7 @@
 {
-  "note": "Checked USB stick clicks, lighting, profile backups, updates and recovery. Revised chapters 3, 9 and 10 and refreshed lighting and recovery images.",
+  "note": "Checked About and the update path in chapter 9. Both identify the compatible Glyph Ultimate Expanded releases. The backup and upload steps are unchanged.",
   "sources": {
-    "apps/web/src": "77f4990d4e64cbbfa76b66a048f80650bfc03ca9abdf9582f0eefd74571fbfd2",
+    "apps/web/src": "5d25671b5bf8c6e70ca74dc52aa7c4918c12c55fd5851b22717545e6bd83318a",
     "packages/controller-targets/src": "c1f7beb73e80d801ae369251e03ff635be136d70022d48c6b0306c9ca5a6f2ca",
     "packages/dataset/src": "c6d03a002648b934db6181bdfce838ed32e60a22e20b0d6f9f9989b3db51a585",
     "packages/domain/src": "61c0a5629d7f9cce098a6e7613e53719abbecda59c5e7d637d000560db041d94",

@@ -1,4 +1,4 @@
-Senscope beta 1 for Glyph Mk6
+Senscope Beta 1, patch 1 for Glyph Mk6
 
 Getting started
 
@@ -12,7 +12,7 @@ Save locally keeps a project in this Chrome profile. Use File / Share → Export
 
 Edit your Glyph
 
-This Senscope can read the original Glyph Ultimate Expanded Beta 1 and the update on Mk6. Open this version before updating Glyph. Do steps 1–3 below, then disconnect. Choose the Update UF2 to keep your profiles and settings. The original Senscope cannot connect to updated firmware.
+This Senscope can read the original Glyph Ultimate Expanded Beta 1 and Beta 1, patch 1 on Mk6. Open this version before updating Glyph. Do steps 1–3 below, then disconnect. Choose the Update UF2 to keep your profiles and settings. The original Senscope cannot connect to updated firmware.
 
 For a first install, back up with your current firmware’s tools. Fresh Install erases profiles and settings. Senscope does not install firmware.
 

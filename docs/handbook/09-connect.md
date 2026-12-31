@@ -35,7 +35,7 @@ Keep the files somewhere private. To restore a complete backup, use [Replace ent
 
 ## Update Glyph and keep your profiles
 
-Use **Update** if your Mk6 already runs Glyph Ultimate Expanded, starting with the first public Beta 1. The original Senscope cannot connect to firmware with stick clicks. Open the new Senscope first.
+Open **About** to check your Senscope version. Senscope v0.1.0-beta.1.1 works with Glyph Ultimate Expanded Beta 1 and Beta 1, patch 1. Use **Update** only if your Mk6 already runs a public release of Glyph Ultimate Expanded. The original Senscope cannot connect to firmware with stick clicks. Open the new Senscope first.
 
 1. Choose **Download from Glyph** and **Export saved set** as shown above. If you have an [interrupted upload](10-apply.md), finish it before updating. Choose **Disconnect**.
 2. Get the **-update.uf2** file for your Mk6. **Fresh Install erases all profiles and settings.**

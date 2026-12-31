@@ -94,7 +94,7 @@ To start with editable modifiers and matching button lighting, [choose a Starter
 
 The app runs locally. No account or hosted site is required. The download includes the editor and handbook. The firmware is a separate [Glyph Ultimate Expanded download](https://github.com/SenatorSSB/glyph-ultimate-expanded/releases).
 
-Senscope works with **Glyph Mk6** running Glyph Ultimate Expanded from the first public Beta 1 onwards. Stick clicks and Reactive or Breathe lighting need the firmware update.
+**Senscope v0.1.0-beta.1.1** supports Glyph Mk6 running Glyph Ultimate Expanded Beta 1 or Beta 1, patch 1. Open this version of Senscope before updating your firmware. L3, R3 and Reactive or Breathe lighting need the firmware patch.
 
 - **Already using Expanded?** Open this Senscope first. [Export your saved set](docs/handbook/09-connect.md#update-glyph-and-keep-your-profiles), then install the **Update UF2** to keep your [ABI3](GLOSSARY.md) profiles and settings. The original Senscope cannot connect after this update.
 - **Coming from another firmware?** Back up with its own tools first. [Fresh Install](https://github.com/SenatorSSB/glyph-ultimate-expanded/blob/main/docs/USAGE.md#which-file-fits) erases all profiles and settings. Senscope cannot convert stock or earlier development profiles.
