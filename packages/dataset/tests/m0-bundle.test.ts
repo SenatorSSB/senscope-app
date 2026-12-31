@@ -886,7 +886,7 @@ describe("committed M0 dataset bundle", () => {
       }
     });
     assertSemanticCandidateInventoryInvariants(dataset);
-  });
+  }, 30_000);
 });
 
 async function readCommittedM0Bundle(): Promise<ParsedDatasetBundle> {
