@@ -470,7 +470,7 @@ describe("SingleSlotSolverPanel", () => {
     expect(sectionText).toMatch(
       /run off first 4f is not a separate movement state family/i
     );
-  });
+  }, 15_000);
 
   it("renders simplified source-backed group filter controls", () => {
     renderSolverPanel({

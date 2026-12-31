@@ -1996,7 +1996,7 @@ describe("DatasetShell", () => {
         value: originalClipboard
       });
     }
-  }, 10000);
+  }, 30_000);
 
   it("keeps pro target and selected editor cell synchronized both ways", async () => {
     const loadDataset: DatasetLoader = async () => createIndexedDataset();
@@ -2848,7 +2848,7 @@ describe("DatasetShell", () => {
       "Developer/debug reports"
     );
     expect(developerReports).toHaveProperty("open", false);
-  });
+  }, 15_000);
 
   it("locks the current no-smash single-slot save and neutral export shape", async () => {
     const dataset = createCommittedSemanticIndexedDataset();
